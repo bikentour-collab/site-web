@@ -7,61 +7,93 @@
   const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt !== undefined) e.textContent = txt; return e; };
   let days = 28;
 
-  /* ---------- tuiles chiffrées ---------- */
-  function kpi(label, value, prev, opts = {}) {
+  /* ---------- tuiles chiffrées : valeur actuelle, puis écart avec N-1 et N-2 ---------- */
+  function kpi(label, value, comps, opts = {}) {
     const k = el('div', 'kpi');
-    k.append(el('span', 'kpi-label', label), el('span', 'kpi-value', opts.fmt ? opts.fmt(value) : nf.format(Math.round(value))));
-    if (prev !== undefined && prev !== null) {
+    const f = (v) => (opts.fmt ? opts.fmt(v) : nf.format(Math.round(v)));
+    k.append(el('span', 'kpi-label', label), el('span', 'kpi-value', f(value)));
+    (comps || []).forEach(([name, prev]) => {
+      if (prev === null || prev === undefined) { k.append(el('span', 'kpi-delta', `${name} : indisponible`)); return; }
       let delta, txt;
       if (opts.abs) { delta = value - prev; txt = (delta > 0 ? '+' : '') + delta.toLocaleString('fr-FR', { maximumFractionDigits: 1 }); }
       else if (prev > 0) { delta = (value - prev) / prev; txt = (delta > 0 ? '+' : '') + Math.round(delta * 100) + ' %'; }
-      if (txt) {
-        const good = opts.lowerIsBetter ? delta < 0 : delta > 0;
-        const d = el('span', 'kpi-delta ' + (Math.abs(delta) < 0.005 ? '' : good ? 'up' : 'down'), `${txt} vs période précédente`);
-        k.append(d);
-      } else k.append(el('span', 'kpi-delta', 'pas de comparaison'));
-    }
+      if (!txt) { k.append(el('span', 'kpi-delta', `${name} : ${f(prev)}`)); return; }
+      const good = opts.lowerIsBetter ? delta < 0 : delta > 0;
+      k.append(el('span', 'kpi-delta ' + (Math.abs(delta) < 0.005 ? '' : good ? 'up' : 'down'), `${txt} vs ${name} (${f(prev)})`));
+    });
     if (opts.help) k.append(el('span', 'kpi-help', opts.help));
     return k;
   }
+  const comps = (periods, key) => periods.slice(1).map((p) => [p.label, p.available && p.totals ? p.totals[key] : null]);
 
-  /* ---------- graphique en ligne (une seule série) avec info-bulle ---------- */
-  function lineChart(box, points, label) {
+  /* ---------- graphique : période actuelle, N-1 et N-2 superposées jour par jour ---------- */
+  const COLORS = ['var(--s1)', 'var(--s2)', 'var(--s3)'];
+  const DASH = ['', '6 4', '2 4'];
+  const dlong = (d) => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
+  function seriesOf(periods, key, length) {
+    // aligne chaque période jour par jour sur la période actuelle (jours sans donnée = 0)
+    return periods.map((p) => {
+      if (!p.available) return null;
+      const byDate = Object.fromEntries((p.daily || []).map((r) => [r.date, r[key]]));
+      const out = [];
+      for (let i = 0; i < length; i++) { const d = new Date(p.start + 'T12:00:00'); d.setDate(d.getDate() + i); const k = d.toISOString().slice(0, 10); out.push({ d: k, v: byDate[k] || 0 }); }
+      return out;
+    });
+  }
+  function compareChart(box, periods, key, label) {
     box.textContent = '';
-    if (!points.length) { box.append(el('p', 'tbl empty', 'Pas encore de données sur cette période.')); return; }
-    const W = 1000, H = 220, L = 44, R = 12, T = 12, B = 26;
-    const max = Math.max(1, ...points.map((p) => p.v));
-    const nice = (m) => { const p = Math.pow(10, Math.floor(Math.log10(m))); return Math.ceil(m / p) * p; };
+    const len = Math.round((new Date(periods[0].end) - new Date(periods[0].start)) / 86400000) + 1;
+    const series = seriesOf(periods, key, len);
+    if (!series[0] || !series[0].some((p) => p.v)) { box.append(el('p', 'tbl empty', 'Pas encore de données sur cette période.')); }
+    // légende (toujours présente) avec total de chaque période : l'identité ne repose pas que sur la couleur
+    const lg = el('ul', 'legend');
+    periods.forEach((p, i) => {
+      const li = el('li'); const sw = el('span', 'sw' + (i ? ' sw-dash' + i : '')); sw.style.setProperty('--c', COLORS[i]);
+      const total = series[i] ? series[i].reduce((a, b) => a + b.v, 0) : null;
+      li.append(sw, el('b', '', p.label), ` ${dshort(p.start)} – ${dlong(p.end)}`, el('span', 'lg-val', p.available ? ` · ${nf.format(total)} ${label.toLowerCase()}` : ` · ${p.reason}`));
+      if (!p.available) li.classList.add('off');
+      lg.append(li);
+    });
+    box.append(lg);
+    if (!series[0] || !series[0].some((p) => p.v)) return;
+    const W = 1000, H = 240, L = 44, R = 12, T = 12, B = 26;
+    const max = Math.max(1, ...series.filter(Boolean).flat().map((p) => p.v));
+    const nice = (m) => { const p = Math.pow(10, Math.floor(Math.log10(m))); const n = m / p; return (n <= 2 ? 2 : n <= 5 ? 5 : 10) * p; };
     const top = nice(max);
-    const x = (i) => L + (points.length === 1 ? (W - L - R) / 2 : (i * (W - L - R)) / (points.length - 1));
+    const x = (i) => L + (len === 1 ? (W - L - R) / 2 : (i * (W - L - R)) / (len - 1));
     const y = (v) => T + (H - T - B) * (1 - v / top);
     const ns = 'http://www.w3.org/2000/svg';
     const svg = document.createElementNS(ns, 'svg'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('preserveAspectRatio', 'none');
-    svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', `${label} : ${points.length} jours, maximum ${nf.format(max)}`);
+    svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', `${label} par jour : période actuelle comparée à N-1 et N-2`);
     const mk = (t, a, parent = svg) => { const e = document.createElementNS(ns, t); Object.entries(a).forEach(([k, v]) => e.setAttribute(k, v)); parent.append(e); return e; };
     const g = mk('g', { class: 'grid' }), ax = mk('g', { class: 'axis' });
     [0, 0.5, 1].forEach((f) => { const v = top * f; mk('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), 'vector-effect': 'non-scaling-stroke' }, g); const t = mk('text', { x: L - 8, y: y(v) + 4, 'text-anchor': 'end' }, ax); t.textContent = nf.format(v); });
-    const step = Math.max(1, Math.round(points.length / 6));
-    points.forEach((p, i) => { if (i % step === 0 || i === points.length - 1) { const t = mk('text', { x: x(i), y: H - 6, 'text-anchor': i === 0 ? 'start' : i === points.length - 1 ? 'end' : 'middle' }, ax); t.textContent = dshort(p.d); } });
-    const d = points.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p.v).toFixed(1)}`).join('');
-    mk('path', { class: 'area', d: `${d}L${x(points.length - 1)},${y(0)}L${x(0)},${y(0)}Z` });
-    mk('path', { class: 'line', d, 'vector-effect': 'non-scaling-stroke' });
+    const step = Math.max(1, Math.round(len / 6));
+    series[0].forEach((p, i) => { if (i % step === 0 || i === len - 1) { const t = mk('text', { x: x(i), y: H - 6, 'text-anchor': i === 0 ? 'start' : i === len - 1 ? 'end' : 'middle' }, ax); t.textContent = dshort(p.d); } });
+    // N-2 puis N-1 dessinées d'abord, la période actuelle par-dessus
+    [2, 1, 0].forEach((si) => {
+      const s = series[si]; if (!s) return;
+      const d = s.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p.v).toFixed(1)}`).join('');
+      if (si === 0) mk('path', { class: 'area', d: `${d}L${x(len - 1)},${y(0)}L${x(0)},${y(0)}Z` });
+      mk('path', { class: 'line', d, style: `stroke:${COLORS[si]}`, 'stroke-dasharray': DASH[si], 'vector-effect': 'non-scaling-stroke' });
+    });
     const hv = mk('g', { class: 'hover', visibility: 'hidden' });
     const vl = mk('line', { y1: T, y2: H - B, 'vector-effect': 'non-scaling-stroke' }, hv);
-    box.append(svg);
-    const dot = el('div'); dot.style.cssText = 'position:absolute;width:10px;height:10px;border-radius:50%;background:var(--navy);border:2px solid #fff;transform:translate(-50%,-50%);pointer-events:none;display:none';
-    const tip = el('div', 'tip'); tip.style.display = 'none'; box.append(dot, tip);
+    const wrap = el('div', 'chart-plot'); wrap.append(svg); box.append(wrap);
+    const dots = series.map((s, i) => { if (!s) return null; const d = el('div', 'dot'); d.style.background = COLORS[i]; wrap.append(d); return d; });
+    const tip = el('div', 'tip'); tip.style.display = 'none'; wrap.append(tip);
     const move = (clientX) => {
       const r = svg.getBoundingClientRect(); const fx = ((clientX - r.left) / r.width) * W;
-      const i = Math.max(0, Math.min(points.length - 1, Math.round(((fx - L) / (W - L - R)) * (points.length - 1))));
-      const px = (x(i) / W) * r.width, py = (y(points[i].v) / H) * r.height;
+      const i = Math.max(0, Math.min(len - 1, Math.round(((fx - L) / (W - L - R)) * (len - 1))));
       vl.setAttribute('x1', x(i)); vl.setAttribute('x2', x(i)); hv.setAttribute('visibility', 'visible');
-      dot.style.display = tip.style.display = 'block'; dot.style.left = px + 'px'; dot.style.top = py + 'px';
-      tip.style.left = Math.min(Math.max(px, 70), r.width - 70) + 'px'; tip.style.top = py + 'px';
-      tip.innerHTML = ''; tip.append(dshort(points[i].d) + ' · ', Object.assign(el('b'), { textContent: nf.format(points[i].v) }), ' ' + label.toLowerCase());
+      const px = (x(i) / W) * r.width;
+      series.forEach((s, si) => { if (!s) return; dots[si].style.display = 'block'; dots[si].style.left = px + 'px'; dots[si].style.top = (y(s[i].v) / H) * r.height + 'px'; });
+      tip.style.display = 'block'; tip.style.left = Math.min(Math.max(px, 110), r.width - 110) + 'px'; tip.style.top = '0px';
+      tip.textContent = '';
+      series.forEach((s, si) => { if (!s) return; const row = el('div', 'tip-row'); const sw = el('span', 'sw' + (si ? ' sw-dash' + si : '')); sw.style.setProperty('--c', COLORS[si]); row.append(sw, `${periods[si].label} · ${dshort(s[i].d)} ${s[i].d.slice(0, 4)} : `, Object.assign(el('b'), { textContent: nf.format(s[i].v) })); tip.append(row); });
     };
     svg.addEventListener('pointermove', (e) => move(e.clientX));
-    svg.addEventListener('pointerleave', () => { hv.setAttribute('visibility', 'hidden'); dot.style.display = tip.style.display = 'none'; });
+    svg.addEventListener('pointerleave', () => { hv.setAttribute('visibility', 'hidden'); dots.forEach((d) => d && (d.style.display = 'none')); tip.style.display = 'none'; });
   }
 
   /* ---------- tableaux ---------- */
@@ -122,11 +154,12 @@
         const g = d.gsc; $('sec-gsc').hidden = false;
         $('period-txt').textContent = `Google : du ${new Date(g.start).toLocaleDateString('fr-FR')} au ${new Date(g.end).toLocaleDateString('fr-FR')} (Google publie ses chiffres avec 2 jours de décalage).`;
         const k = $('gsc-kpis'); k.textContent = '';
-        k.append(kpi('Clics depuis Google', g.totals.clicks, g.previous.clicks, { help: 'visiteurs venus de la recherche' }),
-          kpi('Affichages dans Google', g.totals.impressions, g.previous.impressions, { help: 'fois où le site est apparu' }),
-          kpi('Taux de clic', g.totals.ctr, g.previous.ctr, { fmt: pct, help: 'clics ÷ affichages' }),
-          kpi('Position moyenne', g.totals.position, g.previous.position, { fmt: (v) => v ? v.toLocaleString('fr-FR', { maximumFractionDigits: 1 }) : '–', abs: true, lowerIsBetter: true, help: '1 = tout en haut' }));
-        lineChart($('gsc-chart'), g.daily.map((r) => ({ d: r.date, v: r.clicks })), 'Clics');
+        const P = g.periods;
+        k.append(kpi('Clics depuis Google', g.totals.clicks, comps(P, 'clicks'), { help: 'visiteurs venus de la recherche' }),
+          kpi('Affichages dans Google', g.totals.impressions, comps(P, 'impressions'), { help: 'fois où le site est apparu' }),
+          kpi('Taux de clic', g.totals.ctr, comps(P, 'ctr'), { fmt: pct, help: 'clics ÷ affichages' }),
+          kpi('Position moyenne', g.totals.position, comps(P, 'position'), { fmt: (v) => v ? v.toLocaleString('fr-FR', { maximumFractionDigits: 1 }) : '–', abs: true, lowerIsBetter: true, help: '1 = tout en haut' }));
+        compareChart($('gsc-chart'), P, 'clicks', 'Clics');
         const qc = [{ label: 'Requête', k: 'query' }, { label: 'Clics', k: 'clicks', n: 1, f: (v) => nf.format(v) }, { label: 'Affichages', k: 'impressions', n: 1, f: (v) => nf.format(v) }, { label: 'Position', k: 'position', n: 1, f: (v) => v.toLocaleString('fr-FR', { maximumFractionDigits: 1 }) }];
         table($('gsc-queries'), qc, g.queries.slice(0, 15), 'clicks');
         table($('gsc-pages'), [{ label: 'Page', k: 'page', f: path, href: (r) => r.page }, { label: 'Clics', k: 'clicks', n: 1, f: (v) => nf.format(v) }, { label: 'Affichages', k: 'impressions', n: 1, f: (v) => nf.format(v) }], g.pages.slice(0, 15), 'clicks');
@@ -140,11 +173,12 @@
       else {
         const a = d.ga4; $('sec-ga4').hidden = false;
         const k = $('ga-kpis'); k.textContent = '';
-        k.append(kpi('Visiteurs', a.totals.activeUsers, a.previous.activeUsers),
-          kpi('Visites', a.totals.sessions, a.previous.sessions),
-          kpi('Pages vues', a.totals.screenPageViews, a.previous.screenPageViews),
-          kpi('Durée moyenne d\'une visite', a.totals.averageSessionDuration, a.previous.averageSessionDuration, { fmt: dur }));
-        lineChart($('ga-chart'), a.daily.map((r) => ({ d: r.date, v: r.sessions })), 'Visites');
+        const P = a.periods;
+        k.append(kpi('Visiteurs', a.totals.activeUsers, comps(P, 'activeUsers')),
+          kpi('Visites', a.totals.sessions, comps(P, 'sessions')),
+          kpi('Pages vues', a.totals.screenPageViews, comps(P, 'screenPageViews')),
+          kpi('Durée moyenne d\'une visite', a.totals.averageSessionDuration, comps(P, 'averageSessionDuration'), { fmt: dur }));
+        compareChart($('ga-chart'), P, 'sessions', 'Visites');
         const ev = $('ga-events'); ev.textContent = '';
         EVENTS.forEach(([key, label, help]) => ev.append(kpi(label, a.events[key] || 0, undefined, { help })));
         table($('ga-pages'), [{ label: 'Page', k: 'page', f: (v) => (v === '/' ? 'Accueil' : decodeURIComponent(v)), href: (r) => r.page }, { label: 'Vues', k: 'views', n: 1, f: (v) => nf.format(v) }, { label: 'Visiteurs', k: 'users', n: 1, f: (v) => nf.format(v) }], a.pages, 'views');

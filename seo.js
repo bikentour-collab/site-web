@@ -56,27 +56,38 @@ async function gpost(url, body) {
 const iso = d => d.toISOString().slice(0, 10);
 const daysAgo = n => { const d = new Date(); d.setUTCDate(d.getUTCDate() - n); return d; };
 
-// ---------------- Search Console
+// Périodes comparées : la période choisie (7, 28 ou 90 jours), la même période un an avant (N-1) et deux ans avant (N-2).
+// Décalage de 364 et 728 jours pour garder les mêmes jours de la semaine (samedi face à samedi).
+const SHIFT = [0, 364, 728];
+const LABELS = ['Période actuelle', 'N-1', 'N-2'];
+const addDays = (d, n) => { const x = new Date(d); x.setUTCDate(x.getUTCDate() - n); return x; };
+
+// ---------------- Search Console (Google conserve 16 mois de données : N-2 n'est pas disponible)
 async function gsc(days) {
   const site = process.env.GSC_SITE || 'sc-domain:bikentour.com';
   const url = `${GSC_URL()}/sites/${encodeURIComponent(site)}/searchAnalytics/query`;
   // les données Search Console arrivent avec 2 à 3 jours de décalage
-  const end = daysAgo(2), start = daysAgo(days + 1), pEnd = daysAgo(days + 2), pStart = daysAgo(2 * days + 1);
+  const end = daysAgo(2), start = daysAgo(days + 1);
   const q = (s, e, extra) => gpost(url, { startDate: iso(s), endDate: iso(e), dataState: 'all', ...extra });
-  const [tot, prev, daily, queries, pages, devices] = await Promise.all([
-    q(start, end, {}), q(pStart, pEnd, {}),
-    q(start, end, { dimensions: ['date'], rowLimit: 500 }),
+  const row = x => (x.rows && x.rows[0]) || { clicks: 0, impressions: 0, ctr: 0, position: 0 };
+  const map = (x, k) => (x.rows || []).map(r => ({ [k]: r.keys[0], clicks: r.clicks, impressions: r.impressions, ctr: r.ctr, position: r.position }));
+  const LIMIT = daysAgo(16 * 30); // limite de conservation Search Console
+  const periods = await Promise.all(SHIFT.map(async (sh, i) => {
+    const s = addDays(start, sh), e = addDays(end, sh);
+    const base = { label: LABELS[i], start: iso(s), end: iso(e) };
+    if (s < LIMIT) return { ...base, available: false, reason: 'Google Search Console conserve 16 mois de données' };
+    const [tot, daily] = await Promise.all([q(s, e, {}), q(s, e, { dimensions: ['date'], rowLimit: 500 })]);
+    return { ...base, available: true, totals: row(tot), daily: map(daily, 'date') };
+  }));
+  const [queries, pages, devices] = await Promise.all([
     q(start, end, { dimensions: ['query'], rowLimit: 250 }),
     q(start, end, { dimensions: ['page'], rowLimit: 25 }),
     q(start, end, { dimensions: ['device'] }),
   ]);
-  const row = x => (x.rows && x.rows[0]) || { clicks: 0, impressions: 0, ctr: 0, position: 0 };
-  const map = (x, k) => (x.rows || []).map(r => ({ [k]: r.keys[0], clicks: r.clicks, impressions: r.impressions, ctr: r.ctr, position: r.position }));
   const allQ = map(queries, 'query');
   return {
-    site, start: iso(start), end: iso(end),
-    totals: row(tot), previous: row(prev),
-    daily: map(daily, 'date'),
+    site, start: iso(start), end: iso(end), periods,
+    totals: periods[0].totals,
     queries: allQ.slice(0, 25),
     // « quick wins » : requêtes vues souvent mais classées en 2e page ou bas de 1re page
     opportunities: allQ.filter(r => r.position >= 4 && r.position <= 20 && r.impressions >= 20).sort((a, b) => b.impressions - a.impressions).slice(0, 12),
@@ -89,32 +100,37 @@ async function gsc(days) {
 async function ga4(days) {
   const prop = String(process.env.GA4_PROPERTY_ID || '').replace(/\D/g, '');
   const url = `${GA4_URL()}/properties/${prop}:runReport`;
-  const range = { startDate: `${days}daysAgo`, endDate: 'yesterday' };
-  const prevRange = { startDate: `${2 * days}daysAgo`, endDate: `${days + 1}daysAgo` };
   const rep = body => gpost(url, body);
   const M = ['activeUsers', 'sessions', 'screenPageViews', 'engagementRate', 'averageSessionDuration'];
-  const [tot, daily, pages, channels, events, countries] = await Promise.all([
-    rep({ dateRanges: [range, prevRange], metrics: M.map(name => ({ name })) }),
-    rep({ dateRanges: [range], dimensions: [{ name: 'date' }], metrics: [{ name: 'sessions' }, { name: 'activeUsers' }], orderBys: [{ dimension: { dimensionName: 'date' } }], limit: 400 }),
+  const num = v => Number(v || 0);
+  const rows = (x, k, ms) => (x.rows || []).map(r => ({ [k]: r.dimensionValues[0].value, ...Object.fromEntries(ms.map((m, i) => [m, num(r.metricValues[i].value)])) }));
+  const end = daysAgo(1), start = daysAgo(days);
+  const periods = await Promise.all(SHIFT.map(async (sh, i) => {
+    const s = addDays(start, sh), e = addDays(end, sh);
+    const range = { startDate: iso(s), endDate: iso(e) };
+    const [tot, daily] = await Promise.all([
+      rep({ dateRanges: [range], metrics: M.map(name => ({ name })) }),
+      rep({ dateRanges: [range], dimensions: [{ name: 'date' }], metrics: [{ name: 'sessions' }, { name: 'activeUsers' }], orderBys: [{ dimension: { dimensionName: 'date' } }], limit: 400 }),
+    ]);
+    const r = (tot.rows || [])[0];
+    const totals = Object.fromEntries(M.map((m, j) => [m, r ? num(r.metricValues[j].value) : 0]));
+    const d = rows(daily, 'date', ['sessions', 'activeUsers']).map(x => ({ ...x, date: `${x.date.slice(0, 4)}-${x.date.slice(4, 6)}-${x.date.slice(6, 8)}` }));
+    // pas de données du tout = la propriété GA4 n'existait pas encore ou ne mesurait pas le site
+    return { label: LABELS[i], start: iso(s), end: iso(e), available: d.length > 0 || totals.sessions > 0, reason: 'aucune donnée Google Analytics sur cette période', totals, daily: d };
+  }));
+  const range = { startDate: iso(start), endDate: iso(end) };
+  const [pages, channels, events, countries] = await Promise.all([
     rep({ dateRanges: [range], dimensions: [{ name: 'pagePath' }], metrics: [{ name: 'screenPageViews' }, { name: 'activeUsers' }], orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }], limit: 15 }),
     rep({ dateRanges: [range], dimensions: [{ name: 'sessionDefaultChannelGroup' }], metrics: [{ name: 'sessions' }], orderBys: [{ metric: { metricName: 'sessions' }, desc: true }], limit: 8 }),
     rep({ dateRanges: [range], dimensions: [{ name: 'eventName' }], metrics: [{ name: 'eventCount' }],
       dimensionFilter: { filter: { fieldName: 'eventName', inListFilter: { values: EVENTS } } } }),
     rep({ dateRanges: [range], dimensions: [{ name: 'country' }], metrics: [{ name: 'activeUsers' }], orderBys: [{ metric: { metricName: 'activeUsers' }, desc: true }], limit: 8 }),
   ]);
-  const num = v => Number(v || 0);
-  // avec deux périodes, GA4 ajoute la dimension « dateRange » (date_range_0 = période en cours)
-  const totRow = name => {
-    const r = (tot.rows || []).find(x => (x.dimensionValues || [{}])[0].value === name) || (name === 'date_range_0' && (tot.rows || [])[0]);
-    return Object.fromEntries(M.map((m, i) => [m, r ? num(r.metricValues[i].value) : 0]));
-  };
-  const rows = (x, k, ms) => (x.rows || []).map(r => ({ [k]: r.dimensionValues[0].value, ...Object.fromEntries(ms.map((m, i) => [m, num(r.metricValues[i].value)])) }));
   const ev = Object.fromEntries(EVENTS.map(e => [e, 0]));
   rows(events, 'event', ['count']).forEach(r => { ev[r.event] = r.count; });
   return {
-    property: prop,
-    totals: totRow('date_range_0'), previous: totRow('date_range_1'),
-    daily: rows(daily, 'date', ['sessions', 'activeUsers']).map(r => ({ ...r, date: `${r.date.slice(0, 4)}-${r.date.slice(4, 6)}-${r.date.slice(6, 8)}` })),
+    property: prop, start: iso(start), end: iso(end), periods,
+    totals: periods[0].totals,
     pages: rows(pages, 'page', ['views', 'users']),
     channels: rows(channels, 'channel', ['sessions']),
     countries: rows(countries, 'country', ['users']),
