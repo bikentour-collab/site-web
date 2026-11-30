@@ -18,6 +18,10 @@ Waterproof Ortlieb panniers, handlebar bag, phone holder, saddle cover, helmet, 
 
 Accessories are booked together with your bike and are waiting for you at the shop, fitted and adjusted before you set off: panniers attached to the rack, phone holder installed, helmet adjusted. For a multi-day trip on the Loire à Vélo or the Vélodyssée, the pair of Ortlieb rear panniers (2 × 20 L) is enough for two people travelling light; the handlebar bag keeps papers, phone and snacks within reach. Everything is returned to the shop at the end, or at your destination if you choose a one-way hire.
 
+![Pair of waterproof Ortlieb rear panniers (2 × 20 L)](https://www.bikentour.com/assets/img/uploads/sacoches-ortlieb-back-roller.webp)
+
+Best seller
+
 ### Pair of waterproof Ortlieb rear panniers (2 × 20 L)
 
 Two waterproof rear panniers of 20 litres each that clip onto the rear rack: the essential kit for a trip of several days.

@@ -43,7 +43,7 @@ if LANG == 'fr':
 # champs jamais repris d'une traduction (identifiants, liens, photos, prix, niveaux)
 KEEP = {'id', 'url', 'img', 'hero_image', 'color', 'dur', 'iso', 'good', 'level', 'grid', 'oneway', 'day', 'weekend', 'week',
         'extra', 'protect', 'deposit', 'prix', 'google_note', 'google_avis', 'tripadvisor_avis', 'reservation', 'telephone',
-        'telephone_affiche', 'email', 'analytics_ga4', 'matomo_url', 'matomo_id', 'lat', 'lon', 'article', 'image', 'itineraire'}
+        'telephone_affiche', 'email', 'analytics_ga4', 'matomo_url', 'matomo_id', 'lat', 'lon', 'article', 'image', 'itineraire', 'vedette'}
 
 
 def merge(fr, tr, key=None):
@@ -103,6 +103,18 @@ for _b in _v['velos']:
 ACCESSORIES = pairs(_v['accessoires'], 'nom', 'prix')
 ACC_DESC = {x.get('nom', ''): x.get('description') or '' for x in _v['accessoires']}
 ACC_BOOK = {x.get('nom', ''): x.get('reservation') or '' for x in _v['accessoires']}
+# image de chaque accessoire : photo envoyée dans l'admin, sinon illustration par défaut (assets/img/acc/)
+_ACC_ILLU = [('sacoches arri', 'sacoches'), ('guidon', 'guidon'), ('selle', 'housse'), ('smartphone', 'smartphone'), ('siège', 'siege'), ('siege', 'siege'), ('remorque', 'remorque'), ('casque', 'casque')]
+def _acc_img(x):
+    if x.get('image'):
+        return x['image']
+    n = (x.get('nom') or '').lower()
+    for k, f in _ACC_ILLU:
+        if k in n:
+            return f'/assets/img/acc/{f}.svg'
+    return ''
+ACC_IMG = {x.get('nom', ''): _acc_img(x) for x in _v['accessoires']}
+ACC_STAR = next((x.get('nom', '') for x in _v['accessoires'] if x.get('vedette')), _v['accessoires'][0].get('nom', '') if _v['accessoires'] else '')
 INCLUDED = _v['inclus']
 
 TOURS = []

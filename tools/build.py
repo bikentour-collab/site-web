@@ -220,7 +220,18 @@ def _post_title(m):
 # accessoires en location (content/fr/velos.json)
 from content import ACCESSORIES
 _acc = [a for a in ACCESSORIES if not any(k in a[0].lower() for k in ('siège', 'remorque'))]
-page = page.replace('<!--ACCESSOIRES-->', '<ul class="acc-list">' + ''.join(f'<li>{html.escape(n)} <b>{T("{price} € / jour", price=p)}</b></li>' for n, p in _acc) + '</ul>')
+from content import ACC_IMG, ACC_STAR, ACC_BOOK
+from content import webp as _webp
+_star = next(((n, p) for n, p in _acc if n == ACC_STAR), None)
+_star_html = ''
+if _star and ACC_IMG.get(_star[0]):
+    _src = ACC_IMG[_star[0]]
+    _src = _src if _src.endswith('.svg') else '/assets/img/' + _webp(_src.split('/assets/img/')[-1])
+    _book = ACC_BOOK.get(_star[0])
+    _star_html = (f'<div class="acc-star"><div class="acc-star-img"><img src="{html.escape(_src)}" alt="{html.escape(_star[0])}" width="640" height="427" loading="lazy" decoding="async"><span class="acc-badge">{T("Best-seller")}</span></div>'
+                  f'<div class="acc-star-body"><p class="acc-star-name">{html.escape(_star[0])}</p><p class="acc-star-price">{T("{price} € / jour", price=_star[1])}</p>'
+                  + (f'<a class="btn btn-primary btn-sm" href="{html.escape(_book)}">{T("Réserver")}</a>' if _book else '') + '</div></div>')
+page = page.replace('<!--ACCESSOIRES-->', _star_html + '<ul class="acc-list">' + ''.join(f'<li>{html.escape(n)} <b>{T("{price} € / jour", price=p)}</b></li>' for n, p in _acc if not _star_html or n != ACC_STAR) + '</ul>')
 _QM = {'fr': ('« ', ' »'), 'en': ('“', '”'), 'nl': ('“', '”'), 'de': ('„', '“'), 'es': ('«', '»')}.get(_L, ('« ', ' »'))
 _RN = {r['id']: r['name'] for r in ROUTES}
 def _avis(x):

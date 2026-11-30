@@ -18,6 +18,10 @@ Wasserdichte Ortlieb-Packtaschen, Lenkertasche, Smartphone-Halterung, Sattelbezu
 
 Zubehör wird zusammen mit dem Fahrrad reserviert und liegt im Laden für Sie bereit, montiert und eingestellt: Packtaschen am Gepäckträger, Handyhalterung angebracht, Helm angepasst. Für eine mehrtägige Tour auf der Loire à Vélo oder der Vélodyssée reicht das Paar Ortlieb-Hinterradtaschen (2 × 20 l) für zwei Personen mit leichtem Gepäck; die Lenkertasche hält Papiere, Handy und Snacks griffbereit. Alles wird am Ende im Laden zurückgegeben, bei einer Einwegmiete am Zielort.
 
+![Paar wasserdichte Ortlieb-Hinterradtaschen (2 × 20 l)](https://www.bikentour.com/assets/img/uploads/sacoches-ortlieb-back-roller.webp)
+
+Bestseller
+
 ### Paar wasserdichte Ortlieb-Hinterradtaschen (2 × 20 l)
 
 Zwei wasserdichte Hinterradtaschen mit je 20 Litern, die am Gepäckträger eingeklickt werden: die Grundausstattung für eine mehrtägige Reise.
@@ -41,6 +45,8 @@ Ein gepolsterter Sattelbezug für mehr Komfort auf langen Etappen.
 1 € pro Tag
 
 [Buchen (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/housse-de-selle-65ddbcfcc44a66003bc1c656?c=os)
+
+![](https://www.bikentour.com/assets/img/acc/smartphone.svg)
 
 ### Smartphone-Halterung
 

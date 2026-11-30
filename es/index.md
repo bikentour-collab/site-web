@@ -289,7 +289,14 @@ Desde 20 € / día
 
 Para alquilar con su bici
 
-- Par de alforjas traseras impermeables Ortlieb (2 × 20 L) **5 € / día**
+![Par de alforjas traseras impermeables Ortlieb (2 × 20 L)](https://www.bikentour.com/assets/img/uploads/sacoches-ortlieb-back-roller.webp)Más vendido
+
+Par de alforjas traseras impermeables Ortlieb (2 × 20 L)
+
+5 € / día
+
+[Reservar (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os)
+
 - Bolsa de manillar (6 L) **5 € / día**
 - Funda de sillín confort **1 € / día**
 - Soporte para smartphone **1 € / día**

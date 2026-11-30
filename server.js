@@ -13,7 +13,7 @@ const TYPES = {
   '.webp': 'image/webp', '.md': 'text/markdown; charset=utf-8', '.yml': 'text/yaml; charset=utf-8', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.pdf': 'application/pdf'
 };
 const COMPRESS = new Set(['.md', '.html', '.css', '.js', '.json', '.xml', '.txt', '.svg', '.webmanifest']);
-const HIDDEN = new Set(['server.js', 'package.json', 'package-lock.json', 'README.md', 'redirects.json']);
+const HIDDEN = new Set(['server.js', 'seo.js', 'package.json', 'package-lock.json', 'README.md', 'redirects.json']);
 // Redirections 301 (anciennes adresses → nouvelles)
 const load = f => fs.existsSync(path.join(ROOT, f)) ? JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')) : {};
 const REDIRECTS = load('redirects.json');
@@ -157,7 +157,7 @@ ${error ? `<p class="err" role="alert">${esc(error)}</p>` : ''}
 <label>Mot de passe<input name="password" type="password" autocomplete="current-password" required></label>
 <input type="hidden" name="next" value="${esc(next)}">
 <button type="submit">Se connecter</button>
-<p><a href="/admin/guide/">Revoir le tutoriel de l'administration</a> · <a href="/admin/newsletter/">Écrire une newsletter</a></p>
+<p><a href="/admin/guide/">Revoir le tutoriel de l'administration</a> · <a href="/admin/newsletter/">Newsletter</a> · <a href="/admin/seo/">Tableau de bord SEO</a></p>
 </form></body></html>`);
 }
 
@@ -466,6 +466,101 @@ async function handleNewsletterAdmin(req, res, u) {
   return json(404, { ok: false });
 }
 
+// ---------- Abonnés de la newsletter : liste, désabonnement/réabonnement, suppression, import CSV/Excel ----------
+// Les fichiers sont lus dans le navigateur (CSV ou Excel) ; le serveur reçoit seulement la liste d'adresses.
+// Resend limite le débit de l'API : les appels sont espacés et l'import tourne en tâche de fond (progression consultable).
+const pause = ms => new Promise(r => setTimeout(r, ms));
+const EMAIL_RE = /^[^\s@,;<>"]+@[^\s@,;<>"]+\.[a-z]{2,}$/i;
+let importJob = null;
+async function resendThrottled(method, p, body, tries = 4) {
+  for (let i = 0; ; i++) {
+    try { return await resendApi(method, p, body); }
+    catch (e) {
+      if (i < tries && /resend 429/.test(e.message)) { await pause(1200 * (i + 1)); continue; }
+      throw e;
+    }
+  }
+}
+async function listSubscribers() {
+  const seg = NL_SEGMENT();
+  const base = seg ? `/segments/${encodeURIComponent(seg)}/contacts` : '/contacts';
+  const all = []; let after = '';
+  for (let page = 0; page < 50; page++) {
+    const r = await resendThrottled('GET', `${base}?limit=100${after ? '&after=' + encodeURIComponent(after) : ''}`);
+    const data = r.data || [];
+    all.push(...data.map(c => ({ id: c.id, email: c.email, prenom: c.first_name || '', nom: c.last_name || '', desabonne: !!c.unsubscribed, date: c.created_at || '' })));
+    if (!r.has_more || !data.length) break;
+    after = data[data.length - 1].id;
+    await pause(550);
+  }
+  return all;
+}
+async function runImport(rows, job) {
+  const seg = NL_SEGMENT();
+  for (const r of rows) {
+    try {
+      const body = { email: r.email, unsubscribed: false };
+      if (r.prenom) body.first_name = r.prenom.slice(0, 80);
+      if (r.nom) body.last_name = r.nom.slice(0, 80);
+      try { await resendThrottled('POST', '/contacts', body); job.crees++; }
+      catch (e) { if (/resend (409|422)/.test(e.message)) job.existants++; else throw e; }
+      await pause(550);
+      if (seg) { await resendThrottled('POST', `/contacts/${encodeURIComponent(r.email)}/segments/${encodeURIComponent(seg)}`); await pause(550); }
+    } catch (e) { job.erreurs++; job.dernierErreur = e.message.slice(0, 160); }
+    job.traites++;
+  }
+  job.fini = true; job.finLe = new Date().toISOString();
+}
+async function handleSubscribersAdmin(req, res, u) {
+  const json = (code, obj) => { res.writeHead(code, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...SECURITY_HEADERS }); res.end(JSON.stringify(obj)); };
+  if (!process.env.RESEND_API_KEY) return json(501, { ok: false, message: "Resend n'est pas configuré (RESEND_API_KEY)." });
+  const host = req.headers['x-forwarded-host'] || req.headers.host || '';
+  if (req.method !== 'GET') {
+    const origin = req.headers.origin || '';
+    if (!/application\/json/.test(req.headers['content-type'] || '') || (origin && new URL(origin).host !== host)) return json(403, { ok: false });
+  }
+  const action = u.pathname.replace(/^\/admin\/api\/newsletter\/abonnes\/?/, '') || 'liste';
+  try {
+    if (req.method === 'GET' && action === 'liste') return json(200, { ok: true, segment: !!NL_SEGMENT(), abonnes: await listSubscribers() });
+    if (req.method === 'GET' && action === 'import') return json(200, { ok: true, job: importJob });
+    if (req.method === 'GET' && action === 'export') {
+      const list = await listSubscribers();
+      const csv = 'email;prenom;nom;statut;inscription\n' + list.map(c => [c.email, c.prenom, c.nom, c.desabonne ? 'désabonné' : 'abonné', c.date.slice(0, 10)].map(v => `"${String(v).replace(/"/g, '""')}"`).join(';')).join('\n');
+      res.writeHead(200, { 'Content-Type': 'text/csv; charset=utf-8', 'Content-Disposition': 'attachment; filename="abonnes-newsletter-bikentour.csv"', 'Cache-Control': 'no-store', ...SECURITY_HEADERS });
+      return res.end('﻿' + csv);
+    }
+    const d = await readJson(req, 3 * 1024 * 1024);
+    if (!d) return json(400, { ok: false });
+    if (action === 'statut') {
+      if (!EMAIL_RE.test(d.email || '')) return json(400, { ok: false });
+      await resendThrottled('PATCH', `/contacts/${encodeURIComponent(d.email)}`, { unsubscribed: !!d.desabonne });
+      return json(200, { ok: true });
+    }
+    if (action === 'supprimer') {
+      if (!d.id || !/^[\w-]{2,80}$/.test(d.id)) return json(400, { ok: false });
+      await resendThrottled('DELETE', `/contacts/${encodeURIComponent(d.id)}`);
+      return json(200, { ok: true });
+    }
+    if (action === 'import') {
+      if (importJob && !importJob.fini) return json(409, { ok: false, message: 'Un import est déjà en cours.' });
+      if (d.consentement !== true) return json(400, { ok: false, message: "Confirmez que ces personnes ont accepté de recevoir la newsletter." });
+      const seen = new Set(), rows = [];
+      for (const r of (Array.isArray(d.lignes) ? d.lignes : []).slice(0, 5000)) {
+        const email = String(r.email || '').trim().toLowerCase();
+        if (EMAIL_RE.test(email) && !seen.has(email)) { seen.add(email); rows.push({ email, prenom: String(r.prenom || '').trim(), nom: String(r.nom || '').trim() }); }
+      }
+      if (!rows.length) return json(400, { ok: false, message: 'Aucune adresse email valide dans le fichier.' });
+      importJob = { total: rows.length, traites: 0, crees: 0, existants: 0, erreurs: 0, fini: false, debut: new Date().toISOString() };
+      runImport(rows, importJob).catch(e => { importJob.fini = true; importJob.erreurs++; importJob.dernierErreur = e.message; });
+      return json(202, { ok: true, job: importJob });
+    }
+  } catch (e) {
+    console.error('Abonnés newsletter :', e.message);
+    return json(502, { ok: false, message: "Resend n'a pas répondu correctement. Réessayez dans un instant." });
+  }
+  return json(404, { ok: false });
+}
+
 // Connexion en une étape : avec GITHUB_TOKEN, la session Sveltia est préparée dans le navigateur après le mot de passe
 // (même format que lorsque Sveltia enregistre une connexion par jeton). En cas d'échec, l'écran de connexion habituel s'affiche.
 let ghUser = null, ghUserAt = 0;
@@ -528,12 +623,15 @@ http.createServer((req, res) => {
     if (u.pathname === '/admin' || u.pathname.startsWith('/admin/')) {
       if (!loggedIn(req)) {
         if (u.pathname === '/admin' || u.pathname.endsWith('/') || u.pathname.endsWith('.html')) {
-          const back = u.pathname.startsWith('/admin/guide') ? '?next=' + encodeURIComponent('/admin/guide/') : u.pathname.startsWith('/admin/newsletter') ? '?next=' + encodeURIComponent('/admin/newsletter/') : '';
+          const sect = (u.pathname.match(/^\/admin\/(guide|newsletter|seo)\b/) || [])[1];
+          const back = sect ? '?next=' + encodeURIComponent(`/admin/${sect}/`) : '';
           res.writeHead(303, { Location: '/admin/login' + back, 'Cache-Control': 'no-store', ...SECURITY_HEADERS }); return res.end();
         }
         res.writeHead(401, { 'Cache-Control': 'no-store', ...SECURITY_HEADERS }); return res.end();
       }
+      if (u.pathname.startsWith('/admin/api/newsletter/abonnes')) return void handleSubscribersAdmin(req, res, u);
       if (u.pathname.startsWith('/admin/api/newsletter/')) return void handleNewsletterAdmin(req, res, u);
+      if (u.pathname.startsWith('/admin/api/seo/')) return void require('./seo').handleSeoAdmin(req, res, u, SECURITY_HEADERS);
       if (u.pathname === '/admin/config.yml') return adminConfig(res);
       if ((u.pathname === '/admin/' || u.pathname === '/admin/index.html') && (process.env.GITHUB_TOKEN || process.env.TRANSLATE_API_KEY)) return void adminIndex(res);
       if (u.pathname === '/admin') { res.writeHead(301, { Location: '/admin/', ...SECURITY_HEADERS }); return res.end(); }

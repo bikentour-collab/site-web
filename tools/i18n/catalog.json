@@ -217,7 +217,8 @@
   "Dès 35 € / jour",
   "Dès 22 € / jour",
   "Dès 20 € / jour",
-  "Paire de sacoches arrière Ortlieb étanches (2 × 20 L) <b>5 € / jour</b>",
+  "Best-seller",
+  "5 € / jour",
   "Sacoche de guidon (6 L) <b>5 € / jour</b>",
   "Housse de selle confort <b>1 € / jour</b>",
   "Porte-smartphone <b>1 € / jour</b>",
@@ -352,7 +353,6 @@
   "Des vélos récents et entretenus après chaque location : vélos de voyage Velo de Ville, vélos électriques et gravels Sunn fabriqués en Loire-Atlantique, vélos enfant. Tous réglés à votre taille avant le départ.",
   "Tarifs détaillés",
   "Accessoires en option",
-  "5 € / jour",
   "1 € / jour",
   "15 € / jour",
   "Aller simple (One Way)",
@@ -592,9 +592,11 @@
  "t": {
   "Facile": [],
   "Modéré": [],
+  "Best-seller": [],
   "{price} € / jour": [
    "price"
   ],
+  "Réserver": [],
   "Fiche itinéraire": [],
   "Distance": [],
   "Durée conseillée": [],
@@ -870,7 +872,6 @@
   "Pour louer un vélo à Nantes et partir en voyage, Bike'N Tour (27 quai de Versailles, au bord de l'Erdre) loue {list} la journée, avec aller simple sur devis et annulation gratuite jusqu'à 48 h. Six véloroutes partent de la boutique, dont la Loire à Vélo (165 km jusqu'à Saumur).": [
    "list"
   ],
-  "Réserver": [],
   "Peut-on louer des accessoires sans vélo ?": [],
   "Les accessoires se louent avec un vélo Bike'N Tour. Si vous avez votre propre vélo, appelez-nous : on regarde ensemble ce qui est possible.": [],
   "Les sacoches s'adaptent-elles à tous les vélos ?": [],

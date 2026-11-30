@@ -15,6 +15,11 @@
 </header>
 
 <main class="nl">
+  <nav class="nl-tabs" aria-label="Newsletter">
+    <a href="#ecrire" class="nl-tab" data-tab="ecrire">Écrire une newsletter</a>
+    <a href="#abonnes" class="nl-tab" data-tab="abonnes">Abonnés <span class="nl-count" id="tab-count"></span></a>
+  </nav>
+  <div id="panel-ecrire" data-panel="ecrire">
   <div class="nl-intro">
     <h1>Écrire une newsletter</h1>
     <p>Rédigez à gauche, l'aperçu se met à jour à droite. Envoyez-vous d'abord un test, puis envoyez à tous les abonnés. Chaque email contient un lien de désinscription.</p>
@@ -92,6 +97,56 @@
     <h2>Newsletters déjà envoyées</h2>
     <ul id="history"><li class="nl-hint">Chargement…</li></ul>
   </section>
+  </div>
+
+  <div id="panel-abonnes" data-panel="abonnes" hidden>
+    <div class="nl-intro">
+      <h1>Abonnés de la newsletter</h1>
+      <p>Les inscriptions du site arrivent ici automatiquement. Vous pouvez désabonner ou réabonner une personne, la supprimer, importer une liste (CSV ou Excel) et exporter la liste.</p>
+    </div>
+    <div class="sb-stats">
+      <div class="sb-stat"><span class="sb-num" id="st-actifs">–</span><span>abonnés actifs</span></div>
+      <div class="sb-stat"><span class="sb-num" id="st-desab">–</span><span>désabonnés</span></div>
+      <div class="sb-stat sb-actions"><a class="g-btn" href="/admin/api/newsletter/abonnes/export" id="btn-export">Exporter (CSV)</a><button class="g-btn" type="button" id="btn-reload">Actualiser</button></div>
+    </div>
+
+    <section class="sb-import">
+      <h2>Importer une liste</h2>
+      <p class="nl-hint">Fichier CSV ou Excel (.xlsx, .xls) avec une colonne email (et si possible prénom et nom). Les doublons et adresses invalides sont ignorés ; les personnes déjà inscrites ne sont pas modifiées.</p>
+      <label class="sb-drop" for="file">
+        <input type="file" id="file" accept=".csv,.txt,.xlsx,.xls,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel">
+        <span id="file-label"><strong>Choisir un fichier</strong> ou le glisser ici</span>
+      </label>
+      <div id="import-preview" hidden>
+        <p id="import-summary"></p>
+        <div class="sb-map">
+          <label>Colonne email <select id="col-email"></select></label>
+          <label>Colonne prénom <select id="col-prenom"></select></label>
+          <label>Colonne nom <select id="col-nom"></select></label>
+        </div>
+        <div class="sb-table-wrap"><table class="sb-table" id="import-table"></table></div>
+        <label class="sb-consent"><input type="checkbox" id="import-consent"> Je confirme que ces personnes ont accepté de recevoir la newsletter de Bike'N Tour (clients, inscrits en boutique…). Elles pourront se désabonner à chaque envoi.</label>
+        <button class="g-btn g-btn-primary" type="button" id="btn-import" disabled>Importer les adresses</button>
+      </div>
+      <div class="sb-progress" id="import-progress" hidden><div class="sb-bar"><span id="import-bar"></span></div><p id="import-status" role="status" aria-live="polite"></p></div>
+    </section>
+
+    <section class="sb-list">
+      <div class="sb-list-head">
+        <h2>Liste des abonnés</h2>
+        <div class="sb-filters">
+          <input type="search" id="sb-search" placeholder="Rechercher un email ou un nom" aria-label="Rechercher un abonné">
+          <select id="sb-filter" aria-label="Filtrer"><option value="">Tous</option><option value="actifs">Abonnés actifs</option><option value="desab">Désabonnés</option></select>
+        </div>
+      </div>
+      <p class="nl-msg" id="sb-msg" role="status" aria-live="polite"></p>
+      <div class="sb-table-wrap"><table class="sb-table">
+        <thead><tr><th scope="col">Email</th><th scope="col">Nom</th><th scope="col">Inscription</th><th scope="col">Statut</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead>
+        <tbody id="sb-body"><tr><td colspan="5" class="nl-hint">Chargement…</td></tr></tbody>
+      </table></div>
+      <p class="nl-hint" id="sb-more"></p>
+    </section>
+  </div>
 </main>
 
 <dialog id="confirm" class="nl-dialog">
@@ -107,5 +162,6 @@
   </form>
 </dialog>
 <script src="/admin/newsletter/newsletter.js"></script>
+<script src="/admin/newsletter/abonnes.js"></script>
 </body>
 </html>

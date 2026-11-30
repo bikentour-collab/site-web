@@ -739,7 +739,16 @@ def pricing():
 # =================================================================== accessoires
 def accessories_page():
     url = '/fr/location-accessoires-velo'
-    cards = ''.join(f'<article class="acc-card"><h3>{esc(n)}</h3><p>{esc(ACC_DESC.get(n) or "")}</p><p class="price">{T("{price} € / jour", price=p)}</p>{f'<a class="arrow-link" href="{esc(ACC_BOOK[n])}">{T("Réserver")}</a>' if ACC_BOOK.get(n) else ''}</article>' for n, p in ACCESSORIES)
+    def acc_fig(n):
+        src = ACC_IMG.get(n) or ''
+        if not src:
+            return ''
+        if src.endswith('.svg'):
+            return f'<div class="acc-fig acc-fig-illu"><img src="{esc(src)}" alt="" width="160" height="120" loading="lazy"></div>'
+        key = webp(src.split('/assets/img/')[-1])
+        return f'<div class="acc-fig"><img src="/assets/img/{esc(key)}" alt="{esc(n)}" width="640" height="480" loading="lazy" decoding="async"></div>'
+    star = lambda n: f'<span class="acc-badge">{T("Best-seller")}</span>' if n == ACC_STAR else ''
+    cards = ''.join(f'<article class="acc-card">{acc_fig(n)}{star(n)}<h3>{esc(n)}</h3><p>{esc(ACC_DESC.get(n) or "")}</p><p class="price">{T("{price} € / jour", price=p)}</p>{f'<a class="arrow-link" href="{esc(ACC_BOOK[n])}">{T("Réserver")}</a>' if ACC_BOOK.get(n) else ''}</article>' for n, p in ACCESSORIES)
     qas = [(T("Peut-on louer des accessoires sans vélo ?"), T("Les accessoires se louent avec un vélo Bike'N Tour. Si vous avez votre propre vélo, appelez-nous : on regarde ensemble ce qui est possible.")),
            (T("Les sacoches s'adaptent-elles à tous les vélos ?"), T("Oui, les sacoches Ortlieb se fixent sur le porte-bagages de nos vélos de voyage et électriques.")),
            (T("Comment réserver les accessoires ?"), T("En même temps que votre vélo, sur notre site de réservation, ou par téléphone."))]
@@ -751,7 +760,7 @@ def accessories_page():
 {reviews_block('accessoires')}
 {cta_band()}'''
     lst = {"@type": "OfferCatalog", "name": T("Accessoires de vélo à louer à Nantes"), "itemListElement": [
-        {"@type": "Offer", "itemOffered": {"@type": "Product", "name": n}, "price": str(p), "priceCurrency": "EUR", "unitText": "DAY", "seller": {"@id": BIZ}, **({"url": ACC_BOOK[n]} if ACC_BOOK.get(n) else {})} for n, p in ACCESSORIES]}
+        {"@type": "Offer", "itemOffered": {"@type": "Product", "name": n, **({"image": SITE + ACC_IMG[n]} if ACC_IMG.get(n) and not ACC_IMG[n].endswith('.svg') else {})}, "price": str(p), "priceCurrency": "EUR", "unitText": "DAY", "seller": {"@id": BIZ}, **({"url": ACC_BOOK[n]} if ACC_BOOK.get(n) else {})} for n, p in ACCESSORIES]}
     page(url, T("Location d'accessoires vélo à Nantes : sacoches | Bike'N Tour"),
          T("Louez vos accessoires de vélo à Nantes : sacoches Ortlieb étanches 2 × 20 L, sacoche de guidon, porte-smartphone, housse de selle, casque, siège bébé, remorque. Dès 1 € par jour."),
          [CRUMB_HOME, (T('Nos vélos'), '/fr/nos-velos-location'), (T('Accessoires'), None)], body, [lst, faq_ld(qas)], img='photo-sacoches.webp', priority='0.6')

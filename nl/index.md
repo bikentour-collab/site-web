@@ -289,7 +289,14 @@ Vanaf € 20 per dag
 
 Te huur bij je fiets
 
-- Set waterdichte Ortlieb-achtertassen (2 × 20 l) **€ 5 per dag**
+![Set waterdichte Ortlieb-achtertassen (2 × 20 l)](https://www.bikentour.com/assets/img/uploads/sacoches-ortlieb-back-roller.webp)Bestseller
+
+Set waterdichte Ortlieb-achtertassen (2 × 20 l)
+
+€ 5 per dag
+
+[Reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os)
+
 - Stuurtas (6 l) **€ 5 per dag**
 - Comfortabele zadelhoes **€ 1 per dag**
 - Telefoonhouder **€ 1 per dag**

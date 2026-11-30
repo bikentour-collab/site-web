@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tableau de bord SEO · Administration Bike'N Tour</title>
+<link rel="stylesheet" href="/admin/guide/guide.css">
+<link rel="stylesheet" href="/admin/seo/seo.css">
+</head>
+<body>
+<header class="g-top">
+  <a class="g-brand" href="/admin/"><img src="/assets/img/logo-texte.png" alt="Bike'N Tour"><span>Tableau de bord SEO</span></a>
+  <div class="g-top-right"><a class="g-btn" href="/admin/newsletter/">Newsletter</a><a class="g-btn" href="/admin/">Retour à l'administration</a></div>
+</header>
+
+<main class="seo">
+  <div class="seo-head">
+    <div>
+      <h1>Votre visibilité sur Google</h1>
+      <p class="seo-sub" id="period-txt">Données Google Search Console et Google Analytics.</p>
+    </div>
+    <div class="seo-controls">
+      <div class="seo-seg" role="group" aria-label="Période">
+        <button type="button" data-days="7">7 jours</button>
+        <button type="button" data-days="28" aria-pressed="true">28 jours</button>
+        <button type="button" data-days="90">90 jours</button>
+      </div>
+      <button type="button" class="g-btn" id="refresh">Actualiser</button>
+    </div>
+  </div>
+
+  <div id="setup" hidden></div>
+  <p class="seo-msg" id="msg" role="status" aria-live="polite"></p>
+
+  <section id="sec-gsc" class="seo-sec" hidden aria-labelledby="h-gsc">
+    <h2 id="h-gsc">Recherche Google <span class="seo-src">Search Console</span></h2>
+    <div class="kpis" id="gsc-kpis"></div>
+    <div class="seo-card">
+      <h3>Clics depuis Google, par jour</h3>
+      <div class="chart" id="gsc-chart"></div>
+    </div>
+    <div class="seo-grid">
+      <div class="seo-card"><h3>Requêtes qui vous amènent des visiteurs</h3><div class="tbl" id="gsc-queries"></div></div>
+      <div class="seo-card"><h3>Pages les plus vues dans Google</h3><div class="tbl" id="gsc-pages"></div></div>
+    </div>
+    <div class="seo-card seo-tip">
+      <h3>Opportunités : vous êtes presque en haut</h3>
+      <p class="seo-hint">Recherches où le site apparaît souvent mais en position 4 à 20. Un article de blog ou une section sur ce sujet peut vous faire gagner des places.</p>
+      <div class="tbl" id="gsc-opps"></div>
+    </div>
+  </section>
+
+  <section id="sec-ga4" class="seo-sec" hidden aria-labelledby="h-ga4">
+    <h2 id="h-ga4">Visiteurs du site <span class="seo-src">Google Analytics</span></h2>
+    <div class="kpis" id="ga-kpis"></div>
+    <div class="seo-card">
+      <h3>Visites par jour</h3>
+      <div class="chart" id="ga-chart"></div>
+    </div>
+    <div class="seo-card">
+      <h3>Ce que font les visiteurs</h3>
+      <div class="kpis kpis-events" id="ga-events"></div>
+    </div>
+    <div class="seo-grid">
+      <div class="seo-card"><h3>Pages les plus consultées</h3><div class="tbl" id="ga-pages"></div></div>
+      <div class="seo-card"><h3>D'où viennent les visiteurs</h3><div class="tbl" id="ga-channels"></div><h3 class="mt">Pays</h3><div class="tbl" id="ga-countries"></div></div>
+    </div>
+  </section>
+  <p class="seo-foot" id="foot"></p>
+</main>
+<script src="/admin/seo/seo-app.js"></script>
+</body>
+</html>

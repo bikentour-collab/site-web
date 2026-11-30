@@ -333,6 +333,7 @@
         .then((r) => {
           if (!r.ok) throw new Error(String(r.status));
           if (status) status.textContent = form.dataset.ok || '';
+          if (window.bntTrack) window.bntTrack('demande_fiche_gpx', { route: (form.querySelector('[name=route_id]') || {}).value || '' });
           form.reset();
         })
         .catch(mailto)
@@ -437,6 +438,7 @@
         const r = await fetch(form.dataset.formApi, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
         if (r.status === 501) { mailto(); return; }
         if (!r.ok) throw new Error(String(r.status));
+        if (window.bntTrack) window.bntTrack(data.kind === 'newsletter' ? 'sign_up' : data.kind === 'candidature' ? 'candidature' : 'generate_lead');
         form.reset();
         say(form.dataset.ok);
       } catch (err) {
@@ -474,4 +476,18 @@
       cats.forEach((c) => io.observe(c));
     }
   }
+})();
+
+/* Mesure d'audience (GA4, seulement après accord des cookies) : clics « Réserver », téléphone, WhatsApp */
+(() => {
+  const track = (name, params) => { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); };
+  window.bntTrack = track;
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    const h = a.getAttribute('href') || '';
+    if (/lokki\.rent/.test(h)) track('reservation_lokki', { link_url: a.href, link_text: (a.textContent || '').trim().slice(0, 60) });
+    else if (/^tel:/.test(h)) track('clic_telephone');
+    else if (/wa\.me|whatsapp/.test(h)) track('clic_whatsapp');
+  }, true);
 })();

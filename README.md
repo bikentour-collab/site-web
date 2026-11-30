@@ -94,3 +94,19 @@ L'admin fonctionne aussi en local avec « Travailler avec un dépôt local » (C
 
 - Inscription : formulaire du pied de page (consentement obligatoire) → contact Resend, ajouté au segment `RESEND_SEGMENT_ID`.
 - Envoi : **Administration → Newsletter** (`/admin/newsletter/`, protégé par le mot de passe admin). Objet, texte d'aperçu, photo du site, titre, texte (gras, listes, liens, intertitres), bouton. Aperçu en direct, envoi de test, puis envoi à tous les abonnés (confirmation « ENVOYER »). L'envoi passe par Resend Broadcasts ; le lien de désinscription est ajouté et géré par Resend. Historique des envois affiché en bas de page.
+
+## Tableau de bord SEO (admin → Tableau de bord SEO, `/admin/seo/`)
+
+Search Console (clics, affichages, taux de clic, position, requêtes, pages, opportunités en positions 4 à 20) et Google Analytics 4 (visiteurs, visites, pages vues, durée, sources, pays, actions : clics « Réserver » vers Lokki, appels, WhatsApp, messages, fiches GPX, inscriptions newsletter). Période 7, 28 ou 90 jours, comparaison avec la période précédente, cache 30 minutes.
+
+| Variable | Rôle |
+|---|---|
+| `GOOGLE_SERVICE_ACCOUNT` | contenu du fichier JSON de la clé d'un compte de service Google Cloud (API « Google Search Console API » et « Google Analytics Data API » activées). Accepté aussi encodé en base64. |
+| `GSC_SITE` | facultatif. Propriété Search Console, par défaut `sc-domain:bikentour.com` (propriété Domaine) ; sinon `https://www.bikentour.com/`. |
+| `GA4_PROPERTY_ID` | identifiant numérique de la propriété GA4. |
+
+Le compte de service doit être ajouté en lecture dans Search Console (Utilisateurs, accès restreint) et dans GA4 (Gestion des accès, Lecteur). Le site n'envoie des données à GA4 que si l'identifiant de mesure (G-…) est renseigné dans l'admin (Coordonnées) et que le visiteur accepte les cookies de mesure. Événements envoyés : `reservation_lokki`, `clic_telephone`, `clic_whatsapp`, `generate_lead`, `candidature`, `sign_up`, `demande_fiche_gpx`.
+
+## Abonnés de la newsletter (admin → Newsletter → onglet Abonnés)
+
+Liste des abonnés (segment Resend), recherche, désabonner / réabonner, supprimer, export CSV, import d'un fichier CSV ou Excel (.xlsx, .xls lus dans le navigateur avec SheetJS, licence Apache 2.0, `admin/newsletter/vendor/`). L'import ignore doublons et adresses invalides, ne modifie pas les personnes déjà inscrites, exige l'attestation de consentement et tourne en tâche de fond (débit de l'API Resend respecté).

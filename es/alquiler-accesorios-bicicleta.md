@@ -18,6 +18,10 @@ Alforjas impermeables Ortlieb, bolsa de manillar, soporte para smartphone, funda
 
 Los accesorios se reservan junto con la bicicleta y le esperan en la tienda, montados y ajustados antes de salir: alforjas fijadas en el portaequipajes, soporte de móvil instalado y casco ajustado. Para un viaje de varios días por la Loire à Vélo o la Vélodyssée, el par de alforjas traseras Ortlieb (2 × 20 L) basta para dos personas que viajan ligeras; la bolsa de manillar mantiene a mano documentos, móvil y algo de comer. Todo se devuelve en la tienda al final, o en el destino si elige el alquiler solo de ida.
 
+![Par de alforjas traseras impermeables Ortlieb (2 × 20 L)](https://www.bikentour.com/assets/img/uploads/sacoches-ortlieb-back-roller.webp)
+
+Más vendido
+
 ### Par de alforjas traseras impermeables Ortlieb (2 × 20 L)
 
 Dos alforjas traseras impermeables de 20 litros cada una, que se enganchan al portaequipajes: el equipo básico para un viaje de varios días.
@@ -41,6 +45,8 @@ Una funda de sillín acolchada para ganar comodidad en las etapas largas.
 1 € / día
 
 [Reservar (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour/produit/housse-de-selle-65ddbcfcc44a66003bc1c656?c=os)
+
+![](https://www.bikentour.com/assets/img/acc/smartphone.svg)
 
 ### Soporte para smartphone
 

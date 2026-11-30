@@ -290,7 +290,14 @@ Dès 20 € / jour
 
 En location avec votre vélo
 
-- Paire de sacoches arrière Ortlieb étanches (2 × 20 L) **5 € / jour**
+![Paire de sacoches arrière Ortlieb étanches (2 × 20 L)](https://www.bikentour.com/assets/img/uploads/sacoches-ortlieb-back-roller.webp)Best-seller
+
+Paire de sacoches arrière Ortlieb étanches (2 × 20 L)
+
+5 € / jour
+
+[Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os)
+
 - Sacoche de guidon (6 L) **5 € / jour**
 - Housse de selle confort **1 € / jour**
 - Porte-smartphone **1 € / jour**

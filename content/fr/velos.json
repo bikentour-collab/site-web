@@ -204,7 +204,9 @@
       "nom": "Paire de sacoches arrière Ortlieb étanches (2 × 20 L)",
       "prix": 5,
       "description": "Deux sacoches arrière étanches de 20 litres chacune, qui se clipsent sur le porte-bagages : l'équipement de base pour un voyage de plusieurs jours.",
-      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os"
+      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os",
+      "image": "/assets/img/uploads/sacoches-ortlieb-back-roller.webp",
+      "vedette": true
     },
     {
       "nom": "Sacoche de guidon (6 L)",

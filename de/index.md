@@ -289,7 +289,14 @@ Ab 20 € pro Tag
 
 Zu Ihrem Mietrad dazu
 
-- Paar wasserdichte Ortlieb-Hinterradtaschen (2 × 20 l) **5 € pro Tag**
+![Paar wasserdichte Ortlieb-Hinterradtaschen (2 × 20 l)](https://www.bikentour.com/assets/img/uploads/sacoches-ortlieb-back-roller.webp)Bestseller
+
+Paar wasserdichte Ortlieb-Hinterradtaschen (2 × 20 l)
+
+5 € pro Tag
+
+[Buchen (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os)
+
 - Lenkertasche (6 l) **5 € pro Tag**
 - Komfort-Sattelbezug **1 € pro Tag**
 - Smartphone-Halterung **1 € pro Tag**

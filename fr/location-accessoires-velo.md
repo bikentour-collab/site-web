@@ -18,6 +18,10 @@ Sacoches étanches Ortlieb, sacoche de guidon, porte-smartphone, housse de selle
 
 Les accessoires se réservent en même temps que le vélo et vous attendent à la boutique, montés et réglés au départ : sacoches fixées sur le porte-bagages, support de téléphone installé, casque ajusté. Pour un voyage de plusieurs jours sur la Loire à Vélo ou la Vélodyssée, la paire de sacoches arrière Ortlieb (2 × 20 L) suffit pour deux personnes en itinérance légère ; la sacoche de guidon garde à portée de main papiers, téléphone et en-cas. Tout est rendu à la boutique au retour, ou à l'arrivée en cas d'aller simple.
 
+![Paire de sacoches arrière Ortlieb étanches (2 × 20 L)](https://www.bikentour.com/assets/img/uploads/sacoches-ortlieb-back-roller.webp)
+
+Best-seller
+
 ### Paire de sacoches arrière Ortlieb étanches (2 × 20 L)
 
 Deux sacoches arrière étanches de 20 litres chacune, qui se clipsent sur le porte-bagages : l'équipement de base pour un voyage de plusieurs jours.
@@ -25,6 +29,8 @@ Deux sacoches arrière étanches de 20 litres chacune, qui se clipsent sur le po
 5 € / jour
 
 [Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os)
+
+![](https://www.bikentour.com/assets/img/acc/guidon.svg)
 
 ### Sacoche de guidon (6 L)
 
@@ -34,6 +40,8 @@ Une sacoche de 6 litres fixée au guidon, pour garder à portée de main télép
 
 [Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/sacoche-de-guidon-65ddbc1e2ea1a2003a44c616?c=os)
 
+![](https://www.bikentour.com/assets/img/acc/housse.svg)
+
 ### Housse de selle confort
 
 Une housse de selle rembourrée pour gagner en confort sur les longues étapes.
@@ -41,6 +49,8 @@ Une housse de selle rembourrée pour gagner en confort sur les longues étapes.
 1 € / jour
 
 [Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/housse-de-selle-65ddbcfcc44a66003bc1c656?c=os)
+
+![](https://www.bikentour.com/assets/img/acc/smartphone.svg)
 
 ### Porte-smartphone
 
@@ -50,6 +60,8 @@ Un support solide pour suivre la trace GPX sur votre téléphone sans vous arrê
 
 [Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/porte-smartphone-65ddbb0e20e31f0039c2c1b5?c=os)
 
+![](https://www.bikentour.com/assets/img/acc/siege.svg)
+
 ### Siège bébé (dès 1 an)
 
 Un siège bébé homologué, pour les enfants à partir de 1 an, monté sur le porte-bagages.
@@ -58,6 +70,8 @@ Un siège bébé homologué, pour les enfants à partir de 1 an, monté sur le p
 
 [Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/siege-enfant-65ddba17e471aa0037d8c6db?c=os)
 
+![](https://www.bikentour.com/assets/img/acc/remorque.svg)
+
 ### Remorque enfant (dès 1 an)
 
 Une remorque pour transporter un ou deux enfants à partir de 1 an, à l'abri du vent et du soleil.
@@ -65,6 +79,8 @@ Une remorque pour transporter un ou deux enfants à partir de 1 an, à l'abri du
 15 € / jour
 
 [Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/remorque-enfant-65fc3961ce1b35003a84b765?c=os)
+
+![](https://www.bikentour.com/assets/img/acc/casque.svg)
 
 ### Casque
 

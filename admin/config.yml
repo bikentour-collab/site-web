@@ -77,13 +77,26 @@ singletons:
   file: content/newsletter.json
   fields:
   - name: ouvrir
-    label: Écrire et envoyer une newsletter
+    label: Écrire une newsletter et gérer les abonnés
     widget: boolean
     required: false
     default: false
     before_input: '**[✉ Ouvrir l''éditeur de newsletter](/admin/newsletter/)**'
     after_input: Je sais où écrire ma newsletter
-    hint: 'Rédigez votre email avec une photo et un bouton, envoyez-vous un test, puis envoyez à tous les inscrits du pied de page du site. Chaque email contient un lien de désinscription.'
+    hint: 'Rédigez votre email avec une photo et un bouton, envoyez-vous un test, puis envoyez à tous les abonnés. Onglet « Abonnés » : liste, désabonnements, import d''un fichier CSV ou Excel, export.'
+- name: seo
+  label: Tableau de bord SEO
+  icon: monitoring
+  file: content/seo.json
+  fields:
+  - name: ouvrir
+    label: Visibilité Google et visiteurs
+    widget: boolean
+    required: false
+    default: false
+    before_input: '**[📈 Ouvrir le tableau de bord SEO](/admin/seo/)**'
+    after_input: Je sais où suivre mes visites
+    hint: 'Clics et positions dans Google (Search Console), visiteurs, pages vues et clics « Réserver » (Google Analytics), sur 7, 28 ou 90 jours.'
 - name: d0
   divider: true
 - name: accueil
@@ -427,6 +440,19 @@ singletons:
       widget: text
       required: false
       i18n: true
+    - name: image
+      label: Photo de l'accessoire
+      widget: image
+      required: false
+      i18n: duplicate
+      hint: Photo carrée ou horizontale, sur fond clair de préférence. Sans photo, une illustration s'affiche.
+    - name: vedette
+      label: Best-seller (mis en avant sur l'accueil)
+      widget: boolean
+      required: false
+      default: false
+      i18n: duplicate
+      hint: Cochez un seul accessoire.
     - name: reservation
       label: Lien Lokki de l'accessoire
       widget: string

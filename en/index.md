@@ -290,7 +290,14 @@ From €20 a day
 
 Hire them with your bike
 
-- Pair of waterproof Ortlieb rear panniers (2 × 20 L) **€5 a day**
+![Pair of waterproof Ortlieb rear panniers (2 × 20 L)](https://www.bikentour.com/assets/img/uploads/sacoches-ortlieb-back-roller.webp)Best seller
+
+Pair of waterproof Ortlieb rear panniers (2 × 20 L)
+
+€5 a day
+
+[Book (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os)
+
 - Handlebar bag (6 L) **€5 a day**
 - Comfort saddle cover **€1 a day**
 - Phone holder **€1 a day**

@@ -18,6 +18,10 @@ Waterdichte Ortlieb-fietstassen, stuurtas, telefoonhouder, zadelhoes, helm, kind
 
 Accessoires reserveer je samen met de fiets. Ze liggen klaar in de winkel en worden bij vertrek gemonteerd en afgesteld: fietstassen op de bagagedrager, telefoonhouder geplaatst, helm op maat. Voor een meerdaagse tocht over de Loire à Vélo of de Vélodyssée is het paar Ortlieb-achtertassen (2 × 20 l) genoeg voor twee personen die licht reizen; de stuurtas houdt papieren, telefoon en snacks binnen handbereik. Alles lever je na afloop weer in bij de winkel, of op de eindbestemming bij een enkele reis.
 
+![Set waterdichte Ortlieb-achtertassen (2 × 20 l)](https://www.bikentour.com/assets/img/uploads/sacoches-ortlieb-back-roller.webp)
+
+Bestseller
+
 ### Set waterdichte Ortlieb-achtertassen (2 × 20 l)
 
 Twee waterdichte achtertassen van elk 20 liter, die je op de bagagedrager vastklikt: de basisuitrusting voor een meerdaagse reis.
