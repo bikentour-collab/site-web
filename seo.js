@@ -79,10 +79,14 @@ async function gsc(days) {
     const [tot, daily] = await Promise.all([q(s, e, {}), q(s, e, { dimensions: ['date'], rowLimit: 500 })]);
     return { ...base, available: true, totals: row(tot), daily: map(daily, 'date') };
   }));
-  const [queries, pages, devices] = await Promise.all([
+  const TYPES = ['web', 'image', 'video', 'news', 'discover'];
+  const [queries, pages, devices, countries, ...types] = await Promise.all([
     q(start, end, { dimensions: ['query'], rowLimit: 250 }),
     q(start, end, { dimensions: ['page'], rowLimit: 25 }),
     q(start, end, { dimensions: ['device'] }),
+    q(start, end, { dimensions: ['country'], rowLimit: 12 }),
+    // d'où viennent les clics Google : recherche web, Images, Vidéos, Actualités, Discover (type indisponible = 0)
+    ...TYPES.map(t => q(start, end, { type: t }).catch(() => ({}))),
   ]);
   const allQ = map(queries, 'query');
   return {
@@ -93,6 +97,8 @@ async function gsc(days) {
     opportunities: allQ.filter(r => r.position >= 4 && r.position <= 20 && r.impressions >= 20).sort((a, b) => b.impressions - a.impressions).slice(0, 12),
     pages: map(pages, 'page'),
     devices: map(devices, 'device'),
+    countries: map(countries, 'country').sort((a, b) => b.clicks - a.clicks || b.impressions - a.impressions),
+    sources: TYPES.map((t, i) => ({ type: t, ...row(types[i]) })).filter(r => r.clicks || r.impressions),
   };
 }
 
@@ -124,7 +130,7 @@ async function ga4(days) {
     rep({ dateRanges: [range], dimensions: [{ name: 'sessionDefaultChannelGroup' }], metrics: [{ name: 'sessions' }], orderBys: [{ metric: { metricName: 'sessions' }, desc: true }], limit: 8 }),
     rep({ dateRanges: [range], dimensions: [{ name: 'eventName' }], metrics: [{ name: 'eventCount' }],
       dimensionFilter: { filter: { fieldName: 'eventName', inListFilter: { values: EVENTS } } } }),
-    rep({ dateRanges: [range], dimensions: [{ name: 'country' }], metrics: [{ name: 'activeUsers' }], orderBys: [{ metric: { metricName: 'activeUsers' }, desc: true }], limit: 8 }),
+    rep({ dateRanges: [range], dimensions: [{ name: 'countryId' }], metrics: [{ name: 'activeUsers' }], orderBys: [{ metric: { metricName: 'activeUsers' }, desc: true }], limit: 8 }),
   ]);
   const ev = Object.fromEntries(EVENTS.map(e => [e, 0]));
   rows(events, 'event', ['count']).forEach(r => { ev[r.event] = r.count; });

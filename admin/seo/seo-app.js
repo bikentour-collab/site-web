@@ -118,6 +118,11 @@
   const path = (u) => { try { const p = new URL(u).pathname; return p === '/' ? 'Accueil' : decodeURIComponent(p); } catch (e) { return u; } };
   const CHANNELS = { 'Organic Search': 'Recherche Google (naturel)', Direct: 'Accès direct', Referral: 'Autres sites', 'Organic Social': 'Réseaux sociaux', 'Paid Search': 'Annonces', Email: 'Email', Unassigned: 'Non attribué', 'Organic Maps': 'Google Maps', 'Organic Shopping': 'Shopping', 'Paid Social': 'Réseaux (payant)', Display: 'Display', 'Organic Video': 'Vidéo' };
   const DEVICES = { DESKTOP: 'Ordinateur', MOBILE: 'Mobile', TABLET: 'Tablette' };
+  const SEARCH_TYPES = { web: 'Recherche Google', image: 'Google Images', video: 'Google Vidéos', news: 'Google Actualités', discover: 'Google Discover' };
+  // codes pays Search Console (ISO 3 lettres) → nom en français
+  const A3 = { fra: 'FR', deu: 'DE', gbr: 'GB', nld: 'NL', bel: 'BE', che: 'CH', esp: 'ES', ita: 'IT', usa: 'US', can: 'CA', irl: 'IE', lux: 'LU', aut: 'AT', prt: 'PT', dnk: 'DK', swe: 'SE', nor: 'NO', fin: 'FI', pol: 'PL', cze: 'CZ', aus: 'AU', nzl: 'NZ', jpn: 'JP', chn: 'CN', ind: 'IN', bra: 'BR', mar: 'MA', dza: 'DZ', tun: 'TN', isr: 'IL', rus: 'RU', ukr: 'UA', rou: 'RO', hun: 'HU', grc: 'GR', tur: 'TR', mex: 'MX', arg: 'AR', zaf: 'ZA', sgp: 'SG', kor: 'KR', twn: 'TW', hkg: 'HK', are: 'AE', sau: 'SA', isl: 'IS', est: 'EE', lva: 'LV', ltu: 'LT', svk: 'SK', svn: 'SI', hrv: 'HR', srb: 'RS', bgr: 'BG', mco: 'MC', reu: 'RE', glp: 'GP', mtq: 'MQ', guf: 'GF', ncl: 'NC', pyf: 'PF', sen: 'SN', civ: 'CI', cmr: 'CM' };
+  const regionNames = (() => { try { return new Intl.DisplayNames(['fr'], { type: 'region' }); } catch (e) { return null; } })();
+  const countryName = (c) => { const a2 = A3[String(c).toLowerCase()] || (String(c).length === 2 ? String(c).toUpperCase() : ''); return (a2 && regionNames && regionNames.of(a2)) || String(c).toUpperCase(); };
   const EVENTS = [['reservation_lokki', 'Clics « Réserver »', 'vers Lokki'], ['clic_telephone', 'Appels', 'clic sur le téléphone'], ['clic_whatsapp', 'WhatsApp', 'conversations ouvertes'], ['generate_lead', 'Messages', 'formulaire de contact'], ['demande_fiche_gpx', 'Fiches GPX', 'demandées par email'], ['sign_up', 'Inscriptions', 'à la newsletter'], ['candidature', 'Candidatures', 'reçues']];
 
   function setup(d) {
@@ -164,8 +169,11 @@
         table($('gsc-queries'), qc, g.queries.slice(0, 15), 'clicks');
         table($('gsc-pages'), [{ label: 'Page', k: 'page', f: path, href: (r) => r.page }, { label: 'Clics', k: 'clicks', n: 1, f: (v) => nf.format(v) }, { label: 'Affichages', k: 'impressions', n: 1, f: (v) => nf.format(v) }], g.pages.slice(0, 15), 'clicks');
         table($('gsc-opps'), [{ label: 'Requête', k: 'query' }, { label: 'Affichages', k: 'impressions', n: 1, f: (v) => nf.format(v) }, { label: 'Position', k: 'position', n: 1, f: (v) => v.toLocaleString('fr-FR', { maximumFractionDigits: 1 }) }, { label: 'Clics', k: 'clicks', n: 1, f: (v) => nf.format(v) }], g.opportunities, 'impressions');
-        const dev = (g.devices || []).map((r) => `${DEVICES[r.device] || r.device} ${nf.format(r.clicks)}`).join(' · ');
-        if (dev) $('foot').textContent = `Clics Google par appareil : ${dev}.`;
+        const num = (v) => nf.format(v || 0);
+        table($('gsc-countries'), [{ label: 'Pays', k: 'country', f: countryName }, { label: 'Clics', k: 'clicks', n: 1, f: num }, { label: 'Affichages', k: 'impressions', n: 1, f: num }], (g.countries || []).slice(0, 10), 'impressions');
+        const totalClicks = (g.sources || []).reduce((a, r) => a + r.clicks, 0) || 1;
+        table($('gsc-sources'), [{ label: 'Source', k: 'type', f: (v) => SEARCH_TYPES[v] || v }, { label: 'Clics', k: 'clicks', n: 1, f: num }, { label: 'Part', k: 'clicks', n: 1, f: (v) => Math.round((v / totalClicks) * 100) + ' %' }, { label: 'Affichages', k: 'impressions', n: 1, f: num }], g.sources || [], 'clicks');
+        table($('gsc-devices'), [{ label: 'Appareil', k: 'device', f: (v) => DEVICES[v] || v }, { label: 'Clics', k: 'clicks', n: 1, f: num }, { label: 'Affichages', k: 'impressions', n: 1, f: num }], g.devices || [], 'clicks');
       }
     }
     if (d.ga4) {
@@ -183,7 +191,7 @@
         EVENTS.forEach(([key, label, help]) => ev.append(kpi(label, a.events[key] || 0, undefined, { help })));
         table($('ga-pages'), [{ label: 'Page', k: 'page', f: (v) => (v === '/' ? 'Accueil' : decodeURIComponent(v)), href: (r) => r.page }, { label: 'Vues', k: 'views', n: 1, f: (v) => nf.format(v) }, { label: 'Visiteurs', k: 'users', n: 1, f: (v) => nf.format(v) }], a.pages, 'views');
         table($('ga-channels'), [{ label: 'Source', k: 'channel', f: (v) => CHANNELS[v] || v }, { label: 'Visites', k: 'sessions', n: 1, f: (v) => nf.format(v) }], a.channels, 'sessions');
-        table($('ga-countries'), [{ label: 'Pays', k: 'country' }, { label: 'Visiteurs', k: 'users', n: 1, f: (v) => nf.format(v) }], a.countries, 'users');
+        table($('ga-countries'), [{ label: 'Pays', k: 'country', f: countryName }, { label: 'Visiteurs', k: 'users', n: 1, f: (v) => nf.format(v) }], a.countries, 'users');
       }
     }
     const when = new Date(d.generatedAt).toLocaleString('fr-FR', { hour: '2-digit', minute: '2-digit', day: 'numeric', month: 'short' });
