@@ -1,15 +1,15 @@
 {
-  "reservation": "https://www.lokki.rent/loueur/bike-n-tour?c=os",
-  "telephone": "+33652629464",
   "telephone_affiche": "06 52 62 94 64",
-  "email": "contact@bikentour.com",
-  "analytics_ga4": "",
-  "matomo_url": "",
-  "matomo_id": "",
-  "lien_google_avis": "https://search.google.com/local/reviews?placeid=ChIJs4a_MafuBUgRJSCn_bCr_W0",
-  "lien_tripadvisor": "https://www.tripadvisor.fr/Attraction_Review-g187198-d12280776-Reviews-Bike_N_Tour-Nantes_Loire_Atlantique_Pays_de_la_Loire.html",
+  "telephone": "+33652629464",
   "whatsapp": "33652629464",
+  "email": "contact@bikentour.com",
+  "reservation": "https://www.lokki.rent/loueur/bike-n-tour?c=os",
+  "lien_laisser_avis": "https://g.page/r/CSUgp_2wq_1tEBM/review",
   "google_place_id": "ChIJs4a_MafuBUgRJSCn_bCr_W0",
+  "lien_google_avis": "https://search.google.com/local/reviews?placeid=ChIJs4a_MafuBUgRJSCn_bCr_W0",
   "lien_fiche_google": "https://www.google.com/maps/place/?q=place_id:ChIJs4a_MafuBUgRJSCn_bCr_W0",
-  "lien_laisser_avis": "https://g.page/r/CSUgp_2wq_1tEBM/review"
+  "lien_tripadvisor": "https://www.tripadvisor.fr/Attraction_Review-g187198-d12280776-Reviews-Bike_N_Tour-Nantes_Loire_Atlantique_Pays_de_la_Loire.html",
+  "analytics_ga4": "G-FX7CE77YWX",
+  "matomo_url": "",
+  "matomo_id": ""
 }
