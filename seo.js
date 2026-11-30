@@ -45,7 +45,9 @@ async function gpost(url, body) {
   const j = await r.json().catch(() => ({}));
   if (!r.ok) {
     const msg = (j.error && j.error.message) || '';
-    const e = new Error(r.status === 403 ? 'accès refusé : ajoutez le compte de service comme utilisateur' : `erreur Google ${r.status}`);
+    const disabled = /has not been used|is disabled|SERVICE_DISABLED|accessNotConfigured/i.test(msg);
+    const e = new Error(disabled ? "API non activée dans le projet Google Cloud (bouton « Activer » sur la page indiquée)"
+      : r.status === 403 ? 'accès refusé : ajoutez le compte de service comme utilisateur (lecture)' : `erreur Google ${r.status}`);
     e.detail = msg.slice(0, 200); throw e;
   }
   return j;
