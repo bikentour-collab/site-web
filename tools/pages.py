@@ -1006,7 +1006,7 @@ def write_seo_files():
          f"- Adresse : 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre, face à l'île de Versailles (tram ligne 2, arrêt Saint-Mihiel)",
          f"- Contact : téléphone {PHONE_TXT} · WhatsApp https://wa.me/{SITE_CFG.get('whatsapp') or ''} · {EMAIL} · réservation en ligne : {BOOK}",
          "- Langues du site : français, anglais, néerlandais, allemand, espagnol",
-         "- Pas de livraison des vélos : retrait et retour à la boutique (aller simple possible sur devis)",
+         "- Retrait et retour des vélos à la boutique (aller simple possible sur devis) ; pour les groupes et séminaires, livraison et récupération sur le lieu de l'événement, sur devis",
          "- Inclus : antivol, kit anti-crevaison, pompe, porte-bagages, éclairage, chargeur (électrique)",
          "- Aller simple : sur devis · annulation gratuite jusqu'à 48 h",
          '', '## Tarifs de location']
