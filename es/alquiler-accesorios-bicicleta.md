@@ -30,6 +30,8 @@ Dos alforjas traseras impermeables de 20 litros cada una, que se enganchan al po
 
 [Reservar (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os)
 
+![Bolsa de manillar (6 L)](https://www.bikentour.com/assets/img/uploads/sacoche-guidon-ortlieb.webp)
+
 ### Bolsa de manillar (6 L)
 
 Una bolsa de 6 litros fijada al manillar, para tener a mano el teléfono, la documentación, la crema solar y algo de picar.
@@ -37,6 +39,8 @@ Una bolsa de 6 litros fijada al manillar, para tener a mano el teléfono, la doc
 5 € / día
 
 [Reservar (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour/produit/sacoche-de-guidon-65ddbc1e2ea1a2003a44c616?c=os)
+
+![Funda de sillín confort](https://www.bikentour.com/assets/img/uploads/housse-de-selle.webp)
 
 ### Funda de sillín confort
 
@@ -46,7 +50,7 @@ Una funda de sillín acolchada para ganar comodidad en las etapas largas.
 
 [Reservar (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour/produit/housse-de-selle-65ddbcfcc44a66003bc1c656?c=os)
 
-![](https://www.bikentour.com/assets/img/acc/smartphone.svg)
+![Soporte para smartphone](https://www.bikentour.com/assets/img/uploads/porte-smartphone.webp)
 
 ### Soporte para smartphone
 
@@ -56,6 +60,8 @@ Un soporte resistente para seguir el track GPX en su teléfono sin tener que par
 
 [Reservar (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour/produit/porte-smartphone-65ddbb0e20e31f0039c2c1b5?c=os)
 
+![Sillita de bebé (desde 1 año)](https://www.bikentour.com/assets/img/uploads/siege-bebe.webp)
+
 ### Sillita de bebé (desde 1 año)
 
 Una silla de bebé homologada, para niños a partir de 1 año, montada en el portaequipajes.
@@ -64,6 +70,8 @@ Una silla de bebé homologada, para niños a partir de 1 año, montada en el por
 
 [Reservar (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour/produit/siege-enfant-65ddba17e471aa0037d8c6db?c=os)
 
+![Remolque infantil (desde 1 año)](https://www.bikentour.com/assets/img/uploads/remorque-enfant-hamax.webp)
+
 ### Remolque infantil (desde 1 año)
 
 Un remolque para llevar a uno o dos niños a partir de 1 año, protegidos del viento y del sol.
@@ -71,6 +79,8 @@ Un remolque para llevar a uno o dos niños a partir de 1 año, protegidos del vi
 15 € / día
 
 [Reservar (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour/produit/remorque-enfant-65fc3961ce1b35003a84b765?c=os)
+
+![Casco](https://www.bikentour.com/assets/img/uploads/casque-adulte.webp)
 
 ### Casco
 

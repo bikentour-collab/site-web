@@ -30,6 +30,8 @@ Zwei wasserdichte Hinterradtaschen mit je 20 Litern, die am Gepäckträger einge
 
 [Buchen (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os)
 
+![Lenkertasche (6 l)](https://www.bikentour.com/assets/img/uploads/sacoche-guidon-ortlieb.webp)
+
 ### Lenkertasche (6 l)
 
 Eine 6-Liter-Tasche am Lenker, damit Handy, Papiere, Sonnencreme und Snacks immer griffbereit sind.
@@ -37,6 +39,8 @@ Eine 6-Liter-Tasche am Lenker, damit Handy, Papiere, Sonnencreme und Snacks imme
 5 € pro Tag
 
 [Buchen (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/sacoche-de-guidon-65ddbc1e2ea1a2003a44c616?c=os)
+
+![Komfort-Sattelbezug](https://www.bikentour.com/assets/img/uploads/housse-de-selle.webp)
 
 ### Komfort-Sattelbezug
 
@@ -46,7 +50,7 @@ Ein gepolsterter Sattelbezug für mehr Komfort auf langen Etappen.
 
 [Buchen (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/housse-de-selle-65ddbcfcc44a66003bc1c656?c=os)
 
-![](https://www.bikentour.com/assets/img/acc/smartphone.svg)
+![Smartphone-Halterung](https://www.bikentour.com/assets/img/uploads/porte-smartphone.webp)
 
 ### Smartphone-Halterung
 
@@ -56,6 +60,8 @@ Eine stabile Halterung, damit Sie dem GPX-Track auf Ihrem Handy folgen können, 
 
 [Buchen (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/porte-smartphone-65ddbb0e20e31f0039c2c1b5?c=os)
 
+![Kindersitz (ab 1 Jahr)](https://www.bikentour.com/assets/img/uploads/siege-bebe.webp)
+
 ### Kindersitz (ab 1 Jahr)
 
 Ein zugelassener Kindersitz für Kinder ab 1 Jahr, montiert auf dem Gepäckträger.
@@ -64,6 +70,8 @@ Ein zugelassener Kindersitz für Kinder ab 1 Jahr, montiert auf dem Gepäckträg
 
 [Buchen (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/siege-enfant-65ddba17e471aa0037d8c6db?c=os)
 
+![Kinderanhänger (ab 1 Jahr)](https://www.bikentour.com/assets/img/uploads/remorque-enfant-hamax.webp)
+
 ### Kinderanhänger (ab 1 Jahr)
 
 Ein Anhänger für ein oder zwei Kinder ab 1 Jahr, geschützt vor Wind und Sonne.
@@ -71,6 +79,8 @@ Ein Anhänger für ein oder zwei Kinder ab 1 Jahr, geschützt vor Wind und Sonne
 15 € pro Tag
 
 [Buchen (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/remorque-enfant-65fc3961ce1b35003a84b765?c=os)
+
+![Helm](https://www.bikentour.com/assets/img/uploads/casque-adulte.webp)
 
 ### Helm
 

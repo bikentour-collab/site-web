@@ -30,6 +30,8 @@ Two waterproof rear panniers of 20 litres each that clip onto the rear rack: the
 
 [Book (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os)
 
+![Handlebar bag (6 L)](https://www.bikentour.com/assets/img/uploads/sacoche-guidon-ortlieb.webp)
+
 ### Handlebar bag (6 L)
 
 A 6-litre bag fixed to the handlebars, to keep your phone, papers, sun cream and snacks within easy reach.
@@ -37,6 +39,8 @@ A 6-litre bag fixed to the handlebars, to keep your phone, papers, sun cream and
 €5 a day
 
 [Book (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/sacoche-de-guidon-65ddbc1e2ea1a2003a44c616?c=os)
+
+![Comfort saddle cover](https://www.bikentour.com/assets/img/uploads/housse-de-selle.webp)
 
 ### Comfort saddle cover
 
@@ -46,6 +50,8 @@ A padded saddle cover for extra comfort on long stages.
 
 [Book (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/housse-de-selle-65ddbcfcc44a66003bc1c656?c=os)
 
+![Phone holder](https://www.bikentour.com/assets/img/uploads/porte-smartphone.webp)
+
 ### Phone holder
 
 A sturdy mount so you can follow the GPX track on your phone without stopping.
@@ -53,6 +59,8 @@ A sturdy mount so you can follow the GPX track on your phone without stopping.
 €1 a day
 
 [Book (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/porte-smartphone-65ddbb0e20e31f0039c2c1b5?c=os)
+
+![Baby seat (from 1 year)](https://www.bikentour.com/assets/img/uploads/siege-bebe.webp)
 
 ### Baby seat (from 1 year)
 
@@ -62,6 +70,8 @@ An approved baby seat for children aged 1 and over, mounted on the rear rack.
 
 [Book (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/siege-enfant-65ddba17e471aa0037d8c6db?c=os)
 
+![Child trailer (from 1 year)](https://www.bikentour.com/assets/img/uploads/remorque-enfant-hamax.webp)
+
 ### Child trailer (from 1 year)
 
 A trailer to carry one or two children aged 1 and over, sheltered from the wind and sun.
@@ -69,6 +79,8 @@ A trailer to carry one or two children aged 1 and over, sheltered from the wind 
 €15 a day
 
 [Book (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour/produit/remorque-enfant-65fc3961ce1b35003a84b765?c=os)
+
+![Helmet](https://www.bikentour.com/assets/img/uploads/casque-adulte.webp)
 
 ### Helmet
 

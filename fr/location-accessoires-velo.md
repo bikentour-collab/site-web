@@ -30,7 +30,7 @@ Deux sacoches arrière étanches de 20 litres chacune, qui se clipsent sur le po
 
 [Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os)
 
-![](https://www.bikentour.com/assets/img/acc/guidon.svg)
+![Sacoche de guidon (6 L)](https://www.bikentour.com/assets/img/uploads/sacoche-guidon-ortlieb.webp)
 
 ### Sacoche de guidon (6 L)
 
@@ -40,7 +40,7 @@ Une sacoche de 6 litres fixée au guidon, pour garder à portée de main télép
 
 [Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/sacoche-de-guidon-65ddbc1e2ea1a2003a44c616?c=os)
 
-![](https://www.bikentour.com/assets/img/acc/housse.svg)
+![Housse de selle confort](https://www.bikentour.com/assets/img/uploads/housse-de-selle.webp)
 
 ### Housse de selle confort
 
@@ -50,7 +50,7 @@ Une housse de selle rembourrée pour gagner en confort sur les longues étapes.
 
 [Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/housse-de-selle-65ddbcfcc44a66003bc1c656?c=os)
 
-![](https://www.bikentour.com/assets/img/acc/smartphone.svg)
+![Porte-smartphone](https://www.bikentour.com/assets/img/uploads/porte-smartphone.webp)
 
 ### Porte-smartphone
 
@@ -60,7 +60,7 @@ Un support solide pour suivre la trace GPX sur votre téléphone sans vous arrê
 
 [Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/porte-smartphone-65ddbb0e20e31f0039c2c1b5?c=os)
 
-![](https://www.bikentour.com/assets/img/acc/siege.svg)
+![Siège bébé (dès 1 an)](https://www.bikentour.com/assets/img/uploads/siege-bebe.webp)
 
 ### Siège bébé (dès 1 an)
 
@@ -70,7 +70,7 @@ Un siège bébé homologué, pour les enfants à partir de 1 an, monté sur le p
 
 [Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/siege-enfant-65ddba17e471aa0037d8c6db?c=os)
 
-![](https://www.bikentour.com/assets/img/acc/remorque.svg)
+![Remorque enfant (dès 1 an)](https://www.bikentour.com/assets/img/uploads/remorque-enfant-hamax.webp)
 
 ### Remorque enfant (dès 1 an)
 
@@ -80,7 +80,7 @@ Une remorque pour transporter un ou deux enfants à partir de 1 an, à l'abri du
 
 [Réserver (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour/produit/remorque-enfant-65fc3961ce1b35003a84b765?c=os)
 
-![](https://www.bikentour.com/assets/img/acc/casque.svg)
+![Casque](https://www.bikentour.com/assets/img/uploads/casque-adulte.webp)
 
 ### Casque
 

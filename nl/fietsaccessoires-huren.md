@@ -30,6 +30,8 @@ Twee waterdichte achtertassen van elk 20 liter, die je op de bagagedrager vastkl
 
 [Reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour/produit/paire-de-sacoches-arrieres-ortlieb-etanches-65ddb94b2ea1a2003a4474cb?c=os)
 
+![Stuurtas (6 l)](https://www.bikentour.com/assets/img/uploads/sacoche-guidon-ortlieb.webp)
+
 ### Stuurtas (6 l)
 
 Een tas van 6 liter aan het stuur, om telefoon, papieren, zonnebrandcrème en snacks binnen handbereik te houden.
@@ -37,6 +39,8 @@ Een tas van 6 liter aan het stuur, om telefoon, papieren, zonnebrandcrème en sn
 € 5 per dag
 
 [Reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour/produit/sacoche-de-guidon-65ddbc1e2ea1a2003a44c616?c=os)
+
+![Comfortabele zadelhoes](https://www.bikentour.com/assets/img/uploads/housse-de-selle.webp)
 
 ### Comfortabele zadelhoes
 
@@ -46,6 +50,8 @@ Een gevoerde zadelhoes voor meer comfort tijdens lange etappes.
 
 [Reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour/produit/housse-de-selle-65ddbcfcc44a66003bc1c656?c=os)
 
+![Telefoonhouder](https://www.bikentour.com/assets/img/uploads/porte-smartphone.webp)
+
 ### Telefoonhouder
 
 Een stevige houder om de GPX-track op je telefoon te volgen zonder te stoppen.
@@ -53,6 +59,8 @@ Een stevige houder om de GPX-track op je telefoon te volgen zonder te stoppen.
 € 1 per dag
 
 [Reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour/produit/porte-smartphone-65ddbb0e20e31f0039c2c1b5?c=os)
+
+![Kinderzitje (vanaf 1 jaar)](https://www.bikentour.com/assets/img/uploads/siege-bebe.webp)
 
 ### Kinderzitje (vanaf 1 jaar)
 
@@ -62,6 +70,8 @@ Een goedgekeurd kinderzitje voor kinderen vanaf 1 jaar, gemonteerd op de bagaged
 
 [Reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour/produit/siege-enfant-65ddba17e471aa0037d8c6db?c=os)
 
+![Fietskar voor kinderen (vanaf 1 jaar)](https://www.bikentour.com/assets/img/uploads/remorque-enfant-hamax.webp)
+
 ### Fietskar voor kinderen (vanaf 1 jaar)
 
 Een fietskar voor een of twee kinderen vanaf 1 jaar, beschut tegen wind en zon.
@@ -69,6 +79,8 @@ Een fietskar voor een of twee kinderen vanaf 1 jaar, beschut tegen wind en zon.
 € 15 per dag
 
 [Reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour/produit/remorque-enfant-65fc3961ce1b35003a84b765?c=os)
+
+![Helm](https://www.bikentour.com/assets/img/uploads/casque-adulte.webp)
 
 ### Helm
 

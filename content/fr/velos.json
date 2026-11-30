@@ -212,37 +212,43 @@
       "nom": "Sacoche de guidon (6 L)",
       "prix": 5,
       "description": "Une sacoche de 6 litres fixée au guidon, pour garder à portée de main téléphone, papiers, crème solaire et en-cas.",
-      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/sacoche-de-guidon-65ddbc1e2ea1a2003a44c616?c=os"
+      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/sacoche-de-guidon-65ddbc1e2ea1a2003a44c616?c=os",
+      "image": "/assets/img/uploads/sacoche-guidon-ortlieb.webp"
     },
     {
       "nom": "Housse de selle confort",
       "prix": 1,
       "description": "Une housse de selle rembourrée pour gagner en confort sur les longues étapes.",
-      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/housse-de-selle-65ddbcfcc44a66003bc1c656?c=os"
+      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/housse-de-selle-65ddbcfcc44a66003bc1c656?c=os",
+      "image": "/assets/img/uploads/housse-de-selle.webp"
     },
     {
       "nom": "Porte-smartphone",
       "prix": 1,
       "description": "Un support solide pour suivre la trace GPX sur votre téléphone sans vous arrêter.",
-      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/porte-smartphone-65ddbb0e20e31f0039c2c1b5?c=os"
+      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/porte-smartphone-65ddbb0e20e31f0039c2c1b5?c=os",
+      "image": "/assets/img/uploads/porte-smartphone.webp"
     },
     {
       "nom": "Siège bébé (dès 1 an)",
       "prix": 5,
       "description": "Un siège bébé homologué, pour les enfants à partir de 1 an, monté sur le porte-bagages.",
-      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/siege-enfant-65ddba17e471aa0037d8c6db?c=os"
+      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/siege-enfant-65ddba17e471aa0037d8c6db?c=os",
+      "image": "/assets/img/uploads/siege-bebe.webp"
     },
     {
       "nom": "Remorque enfant (dès 1 an)",
       "prix": 15,
       "description": "Une remorque pour transporter un ou deux enfants à partir de 1 an, à l'abri du vent et du soleil.",
-      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/remorque-enfant-65fc3961ce1b35003a84b765?c=os"
+      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/remorque-enfant-65fc3961ce1b35003a84b765?c=os",
+      "image": "/assets/img/uploads/remorque-enfant-hamax.webp"
     },
     {
       "nom": "Casque",
       "prix": 1,
       "description": "Un casque réglable, conseillé pour toute la famille.",
-      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/casque-adulte-65ddb83a1d6df6003adbaec5?c=os"
+      "reservation": "https://www.lokki.rent/loueur/bike-n-tour/produit/casque-adulte-65ddb83a1d6df6003adbaec5?c=os",
+      "image": "/assets/img/uploads/casque-adulte.webp"
     }
   ],
   "inclus": [
