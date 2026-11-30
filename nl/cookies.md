@@ -21,6 +21,7 @@ Mijn cookies beheren
 | Naam | Uitgever | Doel | Duur | Status |
 | --- | --- | --- | --- | --- |
 | bnt\_consent | Bike'N Tour | Onthoudt je cookiekeuze (geaccepteerd of geweigerd). | 6 maanden | Noodzakelijk |
+| \_ga, \_ga\_\* | Google Analytics | Mesure d'audience : pages vues, durée de visite, provenance. Adresse IP anonymisée. | 13 mois | Avec votre accord |
 
 ## Online reserveren
 

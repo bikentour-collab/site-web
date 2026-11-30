@@ -21,6 +21,7 @@ Gestionar mis cookies
 | Nombre | Proveedor | Finalidad | Duración | Estado |
 | --- | --- | --- | --- | --- |
 | bnt\_consent | Bike'N Tour | Memoriza su elección sobre las cookies (aceptadas o rechazadas). | 6 meses | Necesaria |
+| \_ga, \_ga\_\* | Google Analytics | Mesure d'audience : pages vues, durée de visite, provenance. Adresse IP anonymisée. | 13 mois | Avec votre accord |
 
 ## Reserva en línea
 

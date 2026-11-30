@@ -21,6 +21,7 @@ Cookie-Einstellungen
 | Name | Anbieter | Zweck | Dauer | Status |
 | --- | --- | --- | --- | --- |
 | bnt\_consent | Bike'N Tour | Speichert Ihre Cookie-Auswahl (akzeptiert oder abgelehnt). | 6 Monate | Notwendig |
+| \_ga, \_ga\_\* | Google Analytics | Mesure d'audience : pages vues, durée de visite, provenance. Adresse IP anonymisée. | 13 mois | Avec votre accord |
 
 ## Online-Buchung
 
