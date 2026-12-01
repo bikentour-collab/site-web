@@ -21,7 +21,7 @@ Themen
 - [Die Miete 5](#faq-die-miete)
 - [Buchung und Services 3](#faq-buchung-und-services)
 - [Kaution, Schäden und Hilfe unterwegs 3](#faq-kaution-schaden-und-hilfe-unterwegs)
-- [Anfahrt zum Laden 3](#faq-anfahrt-zum-laden)
+- [Anfahrt zum Laden 4](#faq-anfahrt-zum-laden)
 
 **Keine Antwort gefunden?**
 
@@ -82,6 +82,10 @@ Ein Bruch- und Diebstahlschutz ist optional erhältlich (2 € pro Tag für ein
 Ja, eine telefonische Hotline an 7 Tagen pro Woche. Ist eine Reparatur vor Ort nötig, erstellen wir einen Kostenvoranschlag oder finden mit Ihnen eine Werkstatt in der Nähe.
 
 ## Anfahrt zum Laden
+
+### Wann ist der Laden geöffnet? Und im Winter?
+
+Der Laden von Bike'N Tour, 27 quai de Versailles in Nantes, ist von April bis Oktober geöffnet, dienstags bis sonntags (im Juli und August täglich), von 9:30 bis 12 Uhr und von 14 bis 18:30 Uhr. Von November bis März ist der Laden geschlossen: Sie können Ihre Räder bereits online für die nächste Saison buchen oder uns per E-Mail oder WhatsApp schreiben.
 
 ### Wo befindet sich der Laden?
 

@@ -778,7 +778,14 @@
   "Diane B. · Google": "Diane B. · Google",
   "Clem J. · Google": "Clem J. · Google",
   "Corinne S. · Google": "Corinne S. · Google",
-  "Best-seller": "Bestseller"
+  "Best-seller": "Bestseller",
+  "_ga, _ga_*": "_ga, _ga_*",
+  "Google Analytics": "Google Analytics",
+  "Mesure d'audience : pages vues, durée de visite, provenance. Adresse IP anonymisée.": "Bezoekersmeting: bekeken pagina's, bezoekduur, herkomst. IP-adres geanonimiseerd.",
+  "Mesure d'audience : pages vues, durée de visite, provenance.": "Bezoekersmeting: bekeken pagina's, bezoekduur, herkomst.",
+  "13 mois": "13 maanden",
+  "Avec votre accord": "Met uw toestemming",
+  "Monday": "Monday"
  },
  "t": {
   "Location de vélo de voyage, à partir de {price} € la journée": "Trekkingfiets huren, vanaf € {price} per dag",

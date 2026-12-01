@@ -23,7 +23,7 @@ Schleusen, Schleusenwärterhäuser und topfebene Treidelpfade: Der Kanal von Nan
 
 **Kurz gesagt.** Der Kanal von Nantes nach Brest ab Nantes: 360 km bis Châteaulin ab dem Laden von Bike'N Tour (27 quai de Versailles), empfohlene Dauer 6 bis 8 Tage, Schwierigkeit leicht. Wichtigste Etappen: Nantes → Nort-sur-Erdre → Redon → Josselin → Pontivy → Carhaix → Châteaulin. Verleih: Reiserad ab 22 € pro Tag oder Gravelbike ab 35 € pro Tag, wasserdichte Packtaschen optional (5 € pro Tag); Einweg-Miete nach Angebot möglich (Räder werden am Ziel abgeholt). GPX-Track und Routenblatt per E-Mail.
 
-Aktualisiert am 24. November 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Aktualisiert am 1. Dezember 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Empfohlene Etappen
 
@@ -148,7 +148,7 @@ Von Nantes nach Saint-Brevin-les-Pins, rund 63 km mit dem Rad entlang der Mündu
 
 ### Erste Radreise ab Nantes: gut vorbereitet
 
-Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)
+Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug zurückfahren.…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)
 
 Verifizierte Bewertungen
 

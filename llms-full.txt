@@ -3,7 +3,7 @@
 > Loueur de vélos de voyage, électriques et gravel installé au 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre. Départ de six véloroutes : Loire à Vélo, Vélodyssée, Régalante, Traversée bretonne, Canal de Nantes à Brest, Vignoble nantais. Visites guidées de Nantes à vélo électrique et sorties pour groupes. Noté 5,0/5 sur Google (206 avis) et 200+ avis 5 étoiles sur Tripadvisor.
 
 ## En bref
-- Horaires : d'avril à octobre, du mardi au dimanche (tous les jours en juillet et août), 9h30–12h et 14h–18h30
+- Horaires : d'avril à octobre, du mardi au dimanche (tous les jours en juillet et août), 9h30–12h et 14h–18h30 ; boutique fermée de novembre à mars (réservation en ligne possible pour la saison suivante)
 - Adresse : 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre, face à l'île de Versailles (tram ligne 2, arrêt Saint-Mihiel)
 - Contact : téléphone 06 52 62 94 64 · WhatsApp https://wa.me/33652629464 · contact@bikentour.com · réservation en ligne : https://www.lokki.rent/loueur/bike-n-tour?c=os
 - Langues du site : français, anglais, néerlandais, allemand, espagnol
@@ -79,9 +79,9 @@
 
 ## Ils parlent de Bike'N Tour (sources externes)
 - Ouest-France : [À Nantes, les loueurs de vélos mouillent le maillot](https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/a-nantes-les-loueurs-de-velos-mouillent-le-maillot-23270126-7441-11f0-aae0-d9f2c5541ad0)
-- Le Bonbon Nantes : [Visiter Nantes en vélo électrique avec Bike'N Tour](https://www.lebonbon.fr/nantes/loisirs/bike-n-tour-visiter-nantes-en-velo-electrique/)
-- Tourisme Loire-Atlantique : [Bike'N Tour, vélo électrique à Nantes](https://tourisme-loireatlantique.com/bike-n-tour-nantes-velo-electrique/)
-- Les P'tits Bonheurs à Nantes : [Avec Bike'N Tour, visitez Nantes à vélo (2017)](https://lesptitsbonheursanantes.com/2017/06/04/avec-biken-tour-visitez-nantes-a-velo/)
+- Le Bonbon Nantes : [Visiter Nantes en vélo électrique avec Bike'N Tour](https://web.archive.org/web/20260421200956/https://www.lebonbon.fr/nantes/loisirs/bike-n-tour-visiter-nantes-en-velo-electrique/)
+- Tourisme Loire-Atlantique : [Bike'N Tour, vélo électrique à Nantes](https://web.archive.org/web/20220816171223/https://tourisme-loireatlantique.com/bike-n-tour-nantes-velo-electrique/)
+- Les P'tits Bonheurs à Nantes : [Avec Bike'N Tour, visitez Nantes à vélo (2017)](https://web.archive.org/web/20211027132825/https://lesptitsbonheursanantes.com/2017/06/04/avec-biken-tour-visitez-nantes-a-velo/)
 - Nantaise.fr : [Visite touristique de Nantes avec Bike'N Tour (2017)](https://www.nantaise.fr/nantes-visite-guidee-bike-n-tour/)
 - France Vélo Tourisme : [Bike'N Tour Nantes, loueur labellisé Accueil Vélo](https://www.francevelotourisme.com/pratique/loueurs-reparateurs-de-velo/bike-n-tour-nantes)
 - Le Voyage à Nantes : [Bike'n tour, location et visite de Nantes en vélo](https://www.levoyageanantes.fr/activites/biken-tour-location-de-velo-et-visites/)
@@ -173,6 +173,9 @@ Oui, une assistance téléphonique 7 j/7. Si un dépannage sur place est nécess
 
 
 ### Venir à la boutique
+**Quand la boutique est-elle ouverte ? Et en hiver ?**
+La boutique Bike'N Tour, 27 quai de Versailles à Nantes, est ouverte d'avril à octobre, du mardi au dimanche (tous les jours en juillet et août), de 9 h 30 à 12 h et de 14 h à 18 h 30. De novembre à mars, la boutique est fermée : vous pouvez déjà réserver vos vélos en ligne pour la saison suivante, ou nous écrire par email ou WhatsApp.
+
 **Où se trouve la boutique ?**
 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre, face à l'île de Versailles. Tram ligne 2, arrêt Saint-Mihiel, à deux pas.
 
@@ -253,7 +256,7 @@ Points de vue : Chaussée des Moines (Ancienne chaussée sur la Sèvre à Vertou
 - [L'Erdre à vélo : de Nantes à Sucé-sur-Erdre](https://www.bikentour.com/post/balade-incontournable-lerdre-a-velo) : L'Erdre à vélo de Nantes à Sucé-sur-Erdre : 18 km faciles au fil de l'eau, entre châteaux et folies nantaises, retour en tram-train.
 - [De Nantes au lac de Grand-Lieu à vélo](https://www.bikentour.com/post/balade-incontournable-de-nantes-au-lac-de-grand-lieu) : De Nantes au lac de Grand-Lieu à vélo : 18 km faciles par l'île de Nantes et Trentemoult jusqu'à la Maison du lac à Bouaye, retour en TER.
 - [Nantes – Mauves-sur-Loire à vélo par la Loire à Vélo](https://www.bikentour.com/post/balade-incontournable-la-loire-a-velo-de-nantes-a-mauves-sur-loire) : De Nantes à Mauves-sur-Loire, 17,5 km tout plats sur la Loire à Vélo : une demi-journée au bord du fleuve, idéale en famille.
-- [La Sèvre nantaise à vélo : de Nantes à Clisson](https://www.bikentour.com/post/balade-incontournable-la-sevre-nantaise) : De Nantes à Clisson à vélo : 37 km le long de la Sèvre nantaise et dans les vignes du Muscadet, avec retour en TER.
+- [La Sèvre nantaise à vélo : de Nantes à Clisson](https://www.bikentour.com/post/balade-incontournable-la-sevre-nantaise) : De Nantes à Clisson à vélo : 37 km le long de la Sèvre nantaise et dans les vignes du Muscadet, avec retour en TER. Une journée entre rivière, vignoble et…
 - [Jardin des Plantes de Nantes – visite et accès à vélo](https://www.bikentour.com/post/balades-etonnantes-le-jardin-des-plantes) : Le Jardin des Plantes de Nantes : 7 hectares labellisés Jardin remarquable face à la gare, à moins de 2 km de notre boutique à vélo.
 - [Le lac de Grand-Lieu – nature, oiseaux et points de vue](https://www.bikentour.com/post/le-lac-de-grand-lieu) : Le lac de Grand-Lieu, plus grand lac naturel de plaine de France en hiver, à 18 km à vélo de Nantes : sa réserve, ses oiseaux et la Maison du lac.
 - [Canal Saint-Félix à Nantes – tunnel, écluse et balade](https://www.bikentour.com/post/balades-etonnantes-le-canal-saint-felix) : Le canal Saint-Félix relie l'Erdre à la Loire par un tunnel de 740 m creusé sous Nantes et une écluse, à moins de 2 km de notre boutique à vélo.

@@ -778,7 +778,14 @@
   "Diane B. · Google": "Diane B. · Google",
   "Clem J. · Google": "Clem J. · Google",
   "Corinne S. · Google": "Corinne S. · Google",
-  "Best-seller": "Best seller"
+  "Best-seller": "Best seller",
+  "_ga, _ga_*": "_ga, _ga_*",
+  "Google Analytics": "Google Analytics",
+  "Mesure d'audience : pages vues, durée de visite, provenance. Adresse IP anonymisée.": "Audience measurement: pages viewed, visit duration, traffic source. IP address anonymised.",
+  "Mesure d'audience : pages vues, durée de visite, provenance.": "Audience measurement: pages viewed, visit duration, traffic source.",
+  "13 mois": "13 months",
+  "Avec votre accord": "With your consent",
+  "Monday": "Monday"
  },
  "t": {
   "Location de vélo de voyage, à partir de {price} € la journée": "Touring bike hire, from €{price} a day",

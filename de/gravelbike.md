@@ -22,7 +22,7 @@ Ab **35 €** pro Tag
 
 **Kurz gesagt.** Bike'N Tour vermietet in Nantes das Modell Sunn Venture S1 (Gravelbike): 35 € pro Tag, 62 € pro Wochenende und 172 € pro Woche, Staffelpreise, Kaution 1.000 €. Schloss, Pannenset, Pumpe und Beleuchtung sind inklusive, und das Rad wird auf Ihre Größe eingestellt. Empfohlen für Die Weinberge von Nantes und Der Kanal von Nantes nach Brest. Abholung im Laden, 27 quai de Versailles in Nantes.
 
-Aktualisiert am 24. November 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Aktualisiert am 1. Dezember 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Technische Daten
 
@@ -147,4 +147,4 @@ Von Nantes nach Saint-Brevin-les-Pins, rund 63 km mit dem Rad entlang der Mündu
 
 ### Erste Radreise ab Nantes: gut vorbereitet
 
-Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)
+Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug zurückfahren.…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)

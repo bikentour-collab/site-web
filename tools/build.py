@@ -147,9 +147,15 @@ for n in data['@graph']:
         n['description'] = "Loueur de vélos de voyage, électriques et gravel à Nantes, au départ de la Loire à Vélo, de la Vélodyssée, de la Régalante, de la Traversée bretonne et du Canal de Nantes à Brest. Location en aller simple (One Way), accessoires (sacoches Ortlieb, casque), visites guidées et animations à vélo pour les groupes."
         import datetime as _dt
         _y = _dt.date.today().year + (1 if _dt.date.today() > _dt.date(_dt.date.today().year, 10, 31) else 0)
-        for _o in n.get('openingHoursSpecification') or []:  # boutique ouverte d'avril à octobre
+        _ohs = [o for o in (n.get('openingHoursSpecification') or []) if o.get('dayOfWeek') != ['Monday']]
+        for _o in _ohs:  # boutique ouverte d'avril à octobre, du mardi au dimanche
             _o['validFrom'], _o['validThrough'] = f'{_y}-04-01', f'{_y}-10-31'
-        n['hasMap'] = 'https://www.google.com/maps/search/?api=1&query=Bike%27N+Tour+27+quai+de+Versailles+Nantes'
+        # en juillet et août, ouverte aussi le lundi
+        _ohs += [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday"], "opens": o, "closes": c, "validFrom": f'{_y}-07-01', "validThrough": f'{_y}-08-31'}
+                 for o, c in (("09:30", "12:00"), ("14:00", "18:30"))]
+        n['openingHoursSpecification'] = _ohs
+        n['hasMap'] = (f"https://www.google.com/maps/place/?q=place_id:{_SC['google_place_id']}" if _SC.get('google_place_id')
+                       else 'https://www.google.com/maps/search/?api=1&query=Bike%27N+Tour+27+quai+de+Versailles+Nantes')
         _wa = _SC.get('whatsapp')
         n['contactPoint'] = [{"@type": "ContactPoint", "telephone": _SC.get('telephone') or '+33652629464', "email": _SC.get('email'), "contactType": "customer service",
                               "availableLanguage": ["French", "English"]}] + ([{"@type": "ContactPoint", "contactType": "customer service", "name": "WhatsApp",

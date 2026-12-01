@@ -1,6 +1,6 @@
 # E-bike hire in Nantes: why try one? | Bike'N Tour
 
-> Hire an e-bike in Nantes to try it out: how it works, real-world range, who it suits and our tips for riding well.
+> Hire an e-bike in Nantes to try it out: how it works, real-world range, who it suits and our tips for riding well. An e-bike opens up the city and its…
 
 Page : https://www.bikentour.com/en/blog/e-bike-hire-nantes · Bike'N Tour, 27 quai de Versailles, 44000 Nantes · 06 52 62 94 64 · contact@bikentour.com
 

@@ -88,7 +88,7 @@ Oui pour les enfants qui ont l'habitude de rouler. Restez vigilant sur le quai d
 
 Pour découvrir le centre de la boucle plus en détail, lisez notre article sur [l'île de Nantes à vélo](https://www.bikentour.com/post/balade-incontournable-lile-de-nantes).
 
-[Voir l'itinéraire sur Geovelo](https://www.geovelo.fr/nantes/route?b=49.239765,2.495375,45.099604,-5.698796&from=-1.553060,47.218110&to=-1.671120,47.198570)
+[Voir la Loire à Vélo au départ de Nantes](https://www.bikentour.com/fr/itineraires-velo-depart-nantes/loire-a-velo)
 
 [Voir le parcours sur Google Maps](https://www.google.com/maps/dir/Nantes/Indre/@47.2071969,-1.6473337,13z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x4805ee81f0a8aead:0x40d37521e0ded30!2m2!1d-1.553621!2d47.218371!1m5!1m1!1s0x4805949c35e37fc7:0x40d37521e0def60!2m2!1d-1.6717693!2d47.1996412!3e1?hl=FR)
 

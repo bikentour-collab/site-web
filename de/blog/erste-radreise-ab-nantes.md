@@ -1,6 +1,6 @@
 # Erste Radreise ab Nantes: gut vorbereitet | Bike'N Tour
 
-> Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug zurückfahren.
+> Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug zurückfahren. Unsere Tipps als Fahrradverleih für einen…
 
 Page : https://www.bikentour.com/de/blog/erste-radreise-ab-nantes · Bike'N Tour, 27 quai de Versailles, 44000 Nantes · 06 52 62 94 64 · contact@bikentour.com
 

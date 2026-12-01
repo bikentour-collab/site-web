@@ -21,7 +21,7 @@ Topics
 - [Bike hire 5](#faq-bike-hire)
 - [Booking and services 3](#faq-booking-and-services)
 - [Deposit, damage and assistance 3](#faq-deposit-damage-and-assistance)
-- [Getting to the shop 3](#faq-getting-to-the-shop)
+- [Getting to the shop 4](#faq-getting-to-the-shop)
 
 **Can't find your answer?**
 
@@ -82,6 +82,10 @@ Damage and theft cover is available as an option (€2 a day for a touring or ki
 Yes, phone assistance 7 days a week. If an on-the-spot repair is needed, we'll give you a quote or help you find a bike repairer nearby.
 
 ## Getting to the shop
+
+### When is the shop open? And in winter?
+
+The Bike'N Tour shop, 27 quai de Versailles in Nantes, is open from April to October, Tuesday to Sunday (every day in July and August), 9:30 am–12 pm and 2 pm–6:30 pm. From November to March the shop is closed: you can already book your bikes online for the next season, or contact us by email or WhatsApp.
 
 ### Where is the shop?
 

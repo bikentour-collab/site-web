@@ -54,7 +54,7 @@ Les nuitées dans le tourisme rural représentent 1/3 du marché national et le 
 
 - Bienvenue à la ferme est un regroupement d’agriculteurs qui proposent une multitude prestations liées au plaisir de vivre à la campagne. Les agriculteurs invitent les touristes à participer à des activités variées afin de découvrir les pratiques agricoles et de permettre l’expérience de la vie rurale. [www.bienvenue-a-la-ferme.com](http://www.bienvenue-a-la-ferme.com/)
 
-- Chouette nature est un label interne de Cap France, réseau de villages de vacances. Les adhérents sensibilisent leurs clients sur le respect du patrimoine naturel, culturel et humain au sein des villages. [www.capfrance-vacances.com](http://www.capfrance-vacances.com/)
+- Chouette nature est un label interne de Cap France, réseau de villages de vacances. Les adhérents sensibilisent leurs clients sur le respect du patrimoine naturel, culturel et humain au sein des villages. Cap France
 
 - Hôtels au naturel est un label qui concerne les hôtels 2 et 3 étoiles localisés dans les parcs naturels. Les établissements hôteliers s’engagent à sensibiliser les hôtes sur une consommation énergétique modérée, respect de l’environnement, à valoriser le patrimoine les savoir-faire régionaux. [www.hotels-au-naturel.com](http://www.hotels-au-naturel.com/)
 

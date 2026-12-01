@@ -80,7 +80,7 @@ Oui : prenez le TER jusqu'à la gare de Couëron avec vos vélos, et commencez l
 
 Pour aller plus loin vers l'estuaire, découvrez aussi [la Villa Cheminée](/post/les-bords-de-loire-la-villa-cheminee).
 
-[Voir l'itinéraire sur Geovelo](https://www.geovelo.fr/nantes/route?b=47.221218,-1.666418,47.188185,-1.731793&from=-1.671120,47.198570&to=-1.727310,47.210860)
+[Voir la Loire à Vélo au départ de Nantes](/fr/itineraires-velo-depart-nantes/loire-a-velo)
 
 [Voir le parcours sur Google Maps](https://www.google.fr/maps/dir/Indre/Cou%C3%ABron/@47.206009,-1.7183218,14z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x4805949c35e37fc7:0x40d37521e0def60!2m2!1d-1.6717693!2d47.1996412!1m5!1m1!1s0x48059158824ec0d9:0x46b1050dff64a67f!2m2!1d-1.72885!2d47.210999!3e1)
 

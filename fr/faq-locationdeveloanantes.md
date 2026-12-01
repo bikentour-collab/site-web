@@ -21,7 +21,7 @@ Rubriques
 - [La location 5](#faq-la-location)
 - [Réservation et services 3](#faq-reservation-et-services)
 - [Caution, casse et assistance 3](#faq-caution-casse-et-assistance)
-- [Venir à la boutique 3](#faq-venir-a-la-boutique)
+- [Venir à la boutique 4](#faq-venir-a-la-boutique)
 
 **Vous ne trouvez pas votre réponse ?**
 
@@ -82,6 +82,10 @@ La protection casse et vol est proposée en option (2 € par jour pour un vél
 Oui, une assistance téléphonique 7 j/7. Si un dépannage sur place est nécessaire, nous établissons un devis ou trouvons avec vous un réparateur à proximité.
 
 ## Venir à la boutique
+
+### Quand la boutique est-elle ouverte ? Et en hiver ?
+
+La boutique Bike'N Tour, 27 quai de Versailles à Nantes, est ouverte d'avril à octobre, du mardi au dimanche (tous les jours en juillet et août), de 9 h 30 à 12 h et de 14 h à 18 h 30. De novembre à mars, la boutique est fermée : vous pouvez déjà réserver vos vélos en ligne pour la saison suivante, ou nous écrire par email ou WhatsApp.
 
 ### Où se trouve la boutique ?
 

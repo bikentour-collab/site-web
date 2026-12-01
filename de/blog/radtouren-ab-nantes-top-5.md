@@ -171,7 +171,7 @@ Sechs Radrouten starten an unserem Laden im Zentrum von Nantes: Wir bereiten Rad
 
 ### Erste Radreise ab Nantes: gut vorbereitet
 
-Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)[![](https://www.bikentour.com/assets/img/blog-pornic-a-velo-1.webp)Radtouren
+Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug zurückfahren.…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)[![](https://www.bikentour.com/assets/img/blog-pornic-a-velo-1.webp)Radtouren
 
 ### Pornic mit dem Rad: ab Nantes über die Vélodyssée
 

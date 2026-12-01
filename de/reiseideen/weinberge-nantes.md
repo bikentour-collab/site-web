@@ -23,7 +23,7 @@ Das ideale Wochenende direkt vor den Toren von Nantes: die Ufer der Sèvre nanta
 
 **Kurz gesagt.** Die Weinberge von Nantes ab Nantes: 80 km als Rundtour ab dem Laden von Bike'N Tour (27 quai de Versailles), empfohlene Dauer 2 Tage, Schwierigkeit leicht. Wichtigste Etappen: Nantes → Vertou → Clisson → Vallet. Verleih: Gravelbike ab 35 € pro Tag oder Kinderrad ab 20 € pro Tag, wasserdichte Packtaschen optional (5 € pro Tag); Rundtour mit Rückkehr nach Nantes. GPX-Track und Routenblatt per E-Mail.
 
-Aktualisiert am 24. November 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Aktualisiert am 1. Dezember 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Empfohlene Etappen
 
@@ -128,7 +128,7 @@ Von Nantes nach Saint-Brevin-les-Pins, rund 63 km mit dem Rad entlang der Mündu
 
 ### Erste Radreise ab Nantes: gut vorbereitet
 
-Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)
+Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug zurückfahren.…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)
 
 Verifizierte Bewertungen
 

@@ -21,7 +21,7 @@ Manage my cookies
 | Name | Provider | Purpose | Duration | Status |
 | --- | --- | --- | --- | --- |
 | bnt\_consent | Bike'N Tour | Remembers your cookie choice (accepted or refused). | 6 months | Necessary |
-| \_ga, \_ga\_\* | Google Analytics | Mesure d'audience : pages vues, durée de visite, provenance. Adresse IP anonymisée. | 13 mois | Avec votre accord |
+| \_ga, \_ga\_\* | Google Analytics | Audience measurement: pages viewed, visit duration, traffic source. IP address anonymised. | 13 months | With your consent |
 
 ## Online booking
 

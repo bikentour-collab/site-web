@@ -1,6 +1,6 @@
 # La Sèvre nantaise à vélo : de Nantes à Clisson | Bike'N Tour
 
-> De Nantes à Clisson à vélo : 37 km le long de la Sèvre nantaise et dans les vignes du Muscadet, avec retour en TER.
+> De Nantes à Clisson à vélo : 37 km le long de la Sèvre nantaise et dans les vignes du Muscadet, avec retour en TER. Une journée entre rivière, vignoble et…
 
 Page : https://www.bikentour.com/post/balade-incontournable-la-sevre-nantaise · Bike'N Tour, 27 quai de Versailles, 44000 Nantes · 06 52 62 94 64 · contact@bikentour.com
 

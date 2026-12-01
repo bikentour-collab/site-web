@@ -21,7 +21,7 @@ Rubrieken
 - [Huren 5](#faq-huren)
 - [Reserveren en diensten 3](#faq-reserveren-en-diensten)
 - [Borg, schade en hulp onderweg 3](#faq-borg-schade-en-hulp-onderweg)
-- [Naar de winkel komen 3](#faq-naar-de-winkel-komen)
+- [Naar de winkel komen 4](#faq-naar-de-winkel-komen)
 
 **Geen antwoord gevonden?**
 
@@ -82,6 +82,10 @@ Schade- en diefstalbescherming is optioneel (€ 2 per dag voor een trekkingfie
 Ja, telefonische hulp 7 dagen per week. Is reparatie ter plaatse nodig, dan maken we een offerte of zoeken we samen met jou een fietsenmaker in de buurt.
 
 ## Naar de winkel komen
+
+### Wanneer is de winkel open? En in de winter?
+
+De winkel van Bike'N Tour, 27 quai de Versailles in Nantes, is open van april tot oktober, van dinsdag tot zondag (in juli en augustus elke dag), van 9.30 tot 12.00 uur en van 14.00 tot 18.30 uur. Van november tot maart is de winkel gesloten: u kunt uw fietsen al online reserveren voor het volgende seizoen, of ons mailen of een WhatsApp-bericht sturen.
 
 ### Waar is de winkel?
 

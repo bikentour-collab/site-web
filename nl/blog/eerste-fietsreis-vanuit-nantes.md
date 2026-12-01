@@ -1,6 +1,6 @@
 # Eerste fietsreis vanuit Nantes: onze tips | Bike'N Tour
 
-> Uw eerste fietsreis vanuit Nantes voorbereiden: route kiezen, etappes doseren, bagage inpakken en met de trein terug.
+> Uw eerste fietsreis vanuit Nantes voorbereiden: route kiezen, etappes doseren, bagage inpakken en met de trein terug. Onze tips als fietsverhuurder om…
 
 Page : https://www.bikentour.com/nl/blog/eerste-fietsreis-vanuit-nantes · Bike'N Tour, 27 quai de Versailles, 44000 Nantes · 06 52 62 94 64 · contact@bikentour.com
 

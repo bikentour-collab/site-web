@@ -21,7 +21,7 @@ Temas
 - [El alquiler 5](#faq-el-alquiler)
 - [Reserva y servicios 3](#faq-reserva-y-servicios)
 - [Fianza, daños y asistencia 3](#faq-fianza-danos-y-asistencia)
-- [Cómo llegar a la tienda 3](#faq-como-llegar-a-la-tienda)
+- [Cómo llegar a la tienda 4](#faq-como-llegar-a-la-tienda)
 
 **¿No encuentra su respuesta?**
 
@@ -82,6 +82,10 @@ La protección contra daños y robo se ofrece como opción (2 € al día por u
 Sí, asistencia telefónica los 7 días de la semana. Si hace falta una reparación in situ, le hacemos un presupuesto o le ayudamos a encontrar un taller cercano.
 
 ## Cómo llegar a la tienda
+
+### ¿Cuándo abre la tienda? ¿Y en invierno?
+
+La tienda de Bike'N Tour, 27 quai de Versailles en Nantes, abre de abril a octubre, de martes a domingo (todos los días en julio y agosto), de 9:30 a 12:00 y de 14:00 a 18:30. De noviembre a marzo la tienda está cerrada: ya puede reservar sus bicicletas en línea para la próxima temporada o escribirnos por email o WhatsApp.
 
 ### ¿Dónde está la tienda?
 

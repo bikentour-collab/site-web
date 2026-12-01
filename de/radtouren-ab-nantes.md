@@ -16,7 +16,7 @@ Ein Tag oder ein Wochenende: unsere Ideen für Radausflüge auf eigene Faust ab 
 
 **Kurz gesagt.** 11 Ideen für Radausflüge von einem Tag oder einem Wochenende ab dem Laden von Bike'N Tour in Nantes: Die Sèvre nantaise bis Clisson (37 km (einfache Strecke)), Die Loire-Ufer bis Oudon (30 km), Die Loire à Vélo bis Cordemais (46 km), Der Lac de Grand-Lieu (18 km), Rundtour Panorama von Nantes (20 km), Die Erdre bis Sucé-sur-Erdre (18 km), Mauves-sur-Loire (17,5 km), Le Pellerin über das Südufer (24 km), Nantes – Pornic in zwei Tagen (100 km), Nantes – Angers in zwei Tagen (110 km), Nantes – Saint-Nazaire über die Vélidéale (90 km). Fahrradverleih ab 22 € pro Tag, E-Bike ab 35 €.
 
-Aktualisiert am 24. November 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Aktualisiert am 1. Dezember 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Die Sèvre nantaise bis Clisson
 
@@ -136,7 +136,7 @@ Rückfahrt im Regionalzug (TER) oder TGV (40 Min.)
 
 ### Erste Radreise ab Nantes: gut vorbereitet
 
-Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)[![](https://www.bikentour.com/assets/img/blog-le-top-5-des-balades-incontournables-a-velo.webp)Radtouren
+Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug zurückfahren.…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)[![](https://www.bikentour.com/assets/img/blog-le-top-5-des-balades-incontournables-a-velo.webp)Radtouren
 
 ### Radtouren ab Nantes: unsere Top 5
 

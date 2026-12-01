@@ -23,7 +23,7 @@ La Loire à Vélo (EuroVelo 6) ist der meistbefahrene Radfernweg Frankreichs. Ab
 
 **Kurz gesagt.** La Loire à Vélo ab Nantes: 165 km bis Saumur ab dem Laden von Bike'N Tour (27 quai de Versailles), empfohlene Dauer 3 bis 4 Tage, Schwierigkeit leicht. Wichtigste Etappen: Nantes → Ancenis → Angers → Saumur. Verleih: Reiserad ab 22 € pro Tag oder E-Bike ab 35 € pro Tag, wasserdichte Packtaschen optional (5 € pro Tag); Einweg-Miete nach Angebot möglich (Räder werden am Ziel abgeholt). GPX-Track und Routenblatt per E-Mail.
 
-Aktualisiert am 24. November 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Aktualisiert am 1. Dezember 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Empfohlene Etappen
 
@@ -139,7 +139,7 @@ Von Nantes nach Clisson mit dem Rad: 37 km entlang der Sèvre nantaise und durch
 
 ### Erste Radreise ab Nantes: gut vorbereitet
 
-Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)
+Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug zurückfahren.…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)
 
 Verifizierte Bewertungen
 

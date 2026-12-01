@@ -97,7 +97,7 @@ def trunc(d, limit=158):
     if len(d) > limit:
         cut = d[:limit]
         end = cut.rfind('. ')
-        d = cut[:end + 1] if end > 90 else cut[:cut.rfind(' ')].rstrip(',;:') + '…'
+        d = cut[:end + 1] if end > 118 else cut[:cut.rfind(' ')].rstrip(',;:') + '…'
     return d
 
 

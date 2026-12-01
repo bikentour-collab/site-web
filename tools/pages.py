@@ -1011,7 +1011,7 @@ def write_seo_files():
     L = [f"# Bike'N Tour", '',
          f"> Loueur de vélos de voyage, électriques et gravel installé au 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre. Départ de six véloroutes : Loire à Vélo, Vélodyssée, Régalante, Traversée bretonne, Canal de Nantes à Brest, Vignoble nantais. Visites guidées de Nantes à vélo électrique et sorties pour groupes. Noté {HOME['google_note']}/5 sur Google ({HOME['google_avis']} avis) et {HOME['tripadvisor_avis']} avis 5 étoiles sur Tripadvisor.",
          '', '## En bref',
-         "- Horaires : d'avril à octobre, du mardi au dimanche (tous les jours en juillet et août), 9h30–12h et 14h–18h30",
+         "- Horaires : d'avril à octobre, du mardi au dimanche (tous les jours en juillet et août), 9h30–12h et 14h–18h30 ; boutique fermée de novembre à mars (réservation en ligne possible pour la saison suivante)",
          f"- Adresse : 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre, face à l'île de Versailles (tram ligne 2, arrêt Saint-Mihiel)",
          f"- Contact : téléphone {PHONE_TXT} · WhatsApp https://wa.me/{SITE_CFG.get('whatsapp') or ''} · {EMAIL} · réservation en ligne : {BOOK}",
          "- Langues du site : français, anglais, néerlandais, allemand, espagnol",

@@ -12,7 +12,7 @@ Preise, Radwahl, Routen ab Nantes, Einweg-Miete, Zubehör, Kaution: alles, was S
 
 **Kurz gesagt.** Um in Nantes ein Fahrrad für eine Radreise zu mieten: Bike'N Tour (27 quai de Versailles, an der Erdre) vermietet Reiserad ab 22 €, E-Bike ab 35 €, Gravelbike ab 35 € und Kinderrad ab 20 € pro Tag, mit Einweg-Miete nach Angebot und kostenloser Stornierung bis 48 Std. vorher. Sechs Radrouten starten am Laden, darunter die Loire à Vélo (165 km bis Saumur).
 
-Aktualisiert am 24. November 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Aktualisiert am 1. Dezember 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Wo kann man in Nantes ein Fahrrad für eine Radreise mieten?
 
@@ -133,7 +133,7 @@ Inhalt
 
 ### Erste Radreise ab Nantes: gut vorbereitet
 
-Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)[![](https://www.bikentour.com/assets/img/blog-le-top-5-des-balades-incontournables-a-velo.webp)Radtouren
+Ihre erste Radreise ab Nantes vorbereiten: Route wählen, Etappen planen, packen und mit dem Zug zurückfahren.…](https://www.bikentour.com/de/blog/erste-radreise-ab-nantes)[![](https://www.bikentour.com/assets/img/blog-le-top-5-des-balades-incontournables-a-velo.webp)Radtouren
 
 ### Radtouren ab Nantes: unsere Top 5
 
