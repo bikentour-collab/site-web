@@ -24,7 +24,7 @@
     if (opts.help) k.append(el('span', 'kpi-help', opts.help));
     return k;
   }
-  const comps = (periods, key) => periods.slice(1).map((p) => [p.label, p.available && p.totals ? p.totals[key] : null]);
+  const comps = (periods, key) => periods.slice(1).filter((p) => p.available && p.totals).map((p) => [p.label, p.totals[key]]);
 
   /* ---------- graphique : période actuelle, N-1 et N-2 superposées jour par jour ---------- */
   const COLORS = ['var(--s1)', 'var(--s2)', 'var(--s3)'];
@@ -48,6 +48,7 @@
     // légende (toujours présente) avec total de chaque période : l'identité ne repose pas que sur la couleur
     const lg = el('ul', 'legend');
     periods.forEach((p, i) => {
+      if (!p.available) return;
       const li = el('li'); const sw = el('span', 'sw' + (i ? ' sw-dash' + i : '')); sw.style.setProperty('--c', COLORS[i]);
       const total = series[i] ? series[i].reduce((a, b) => a + b.v, 0) : null;
       li.append(sw, el('b', '', p.label), ` ${dshort(p.start)} – ${dlong(p.end)}`, el('span', 'lg-val', p.available ? ` · ${nf.format(total)} ${label.toLowerCase()}` : ` · ${p.reason}`));
@@ -125,23 +126,7 @@
   const countryName = (c) => { const a2 = A3[String(c).toLowerCase()] || (String(c).length === 2 ? String(c).toUpperCase() : ''); return (a2 && regionNames && regionNames.of(a2)) || String(c).toUpperCase(); };
   const EVENTS = [['reservation_lokki', 'Clics « Réserver »', 'vers Lokki'], ['clic_telephone', 'Appels', 'clic sur le téléphone'], ['clic_whatsapp', 'WhatsApp', 'conversations ouvertes'], ['generate_lead', 'Messages', 'formulaire de contact'], ['demande_fiche_gpx', 'Fiches GPX', 'demandées par email'], ['sign_up', 'Inscriptions', 'à la newsletter'], ['candidature', 'Candidatures', 'reçues']];
 
-  function setup(d) {
-    const box = $('setup'); box.textContent = '';
-    const c = d.configured || {};
-    if (c.gsc && c.ga4) { box.hidden = true; return; }
-    box.hidden = false;
-    const s = el('div', 'seo-setup');
-    s.append(el('h2', '', 'Brancher Google (une seule fois, environ 15 minutes)'));
-    s.append(el('p', 'seo-hint', 'À faire par la personne qui gère le site. Ensuite, le tableau de bord se remplit tout seul.'));
-    const ol = el('ol');
-    const li = (html) => { const l = el('li'); l.innerHTML = html; ol.append(l); };
-    li(`Dans <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">Google Cloud</a>, créez un projet, activez les API <b>Google Search Console API</b> et <b>Google Analytics Data API</b>, puis créez un <b>compte de service</b> et téléchargez sa clé (format JSON). ${c.serviceAccount ? '<span class="ok">Fait ✓</span>' : '<span class="ko">À faire</span>'}`);
-    li('Dans Railway (Variables), ajoutez <code>GOOGLE_SERVICE_ACCOUNT</code> avec le contenu du fichier JSON.');
-    li(`Dans <a href="https://search.google.com/search-console" target="_blank" rel="noopener">Search Console</a> → Paramètres → Utilisateurs, ajoutez ${d.email ? `<code>${d.email.replace(/</g, '')}</code>` : "l'adresse du compte de service"} avec l'accès « Restreint ». Si la propriété n'est pas « Domaine », ajoutez aussi <code>GSC_SITE</code> (ex. <code>https://www.bikentour.com/</code>).`);
-    li(`Dans <a href="https://analytics.google.com/" target="_blank" rel="noopener">Google Analytics</a> → Administration → Gestion des accès à la propriété, ajoutez la même adresse en « Lecteur ». Ajoutez dans Railway <code>GA4_PROPERTY_ID</code> (Administration → Détails de la propriété, nombre à 9 chiffres). ${c.ga4 ? '<span class="ok">Fait ✓</span>' : '<span class="ko">À faire</span>'}`);
-    li('Dans l\'administration du site → Coordonnées et liens, renseignez l\'<b>identifiant de mesure GA4</b> (G-XXXXXXX) pour que les visites soient comptées (après accord des visiteurs sur les cookies).');
-    s.append(ol); box.append(s);
-  }
+  function setup() { $('setup').hidden = true; }
 
   function err(boxId, e) {
     const sec = $(boxId); sec.hidden = false;
