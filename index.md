@@ -436,7 +436,7 @@ C'est conseillé de mai à septembre, surtout pour les vélos électriques. La r
 
 ### Accueillez-vous les voyageurs étrangers ?
 
-Oui. L'équipe accueille en français et en anglais, et le site existe en français, anglais, néerlandais, allemand et espagnol. La boutique est à une dizaine de minutes de la gare de Nantes, en tram ou à vélo.
+Oui. L'équipe accueille en français, en anglais et espagnol, et le site existe en français, anglais, néerlandais, allemand et espagnol. La boutique est à une dizaine de minutes de la gare de Nantes, en tram ou à vélo.
 
 [Toutes les questions](https://www.bikentour.com/fr/faq-locationdeveloanantes)
 

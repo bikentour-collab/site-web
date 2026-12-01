@@ -437,7 +437,7 @@ Se lo recomendamos de mayo a septiembre, sobre todo para las bicicletas eléctri
 
 ### ¿Reciben a viajeros extranjeros?
 
-Sí. El equipo le atiende en francés y en inglés, y la web está disponible en español, francés, inglés, neerlandés y alemán. La tienda está a unos diez minutos de la estación de Nantes en tranvía o en bicicleta.
+Sí. El equipo atiende en francés, inglés y español, y el sitio web está disponible en francés, inglés, holandés, alemán y español. La tienda está a unos diez minutos de la estación de Nantes, en tranvía o en bicicleta.
 
 [Todas las preguntas](https://www.bikentour.com/es/preguntas-frecuentes)
 
