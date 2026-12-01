@@ -20,7 +20,7 @@ Einfache Preise mit Staffelrabatt, Schloss, Pannenset und Beleuchtung inklusive.
 
 **Kurz gesagt.** Preise 2026 für den Fahrradverleih bei Bike'N Tour, 27 quai de Versailles in Nantes: Reiserad: 22 € pro Tag, 110 € pro Woche; E-Bike: 35 € pro Tag, 172 € pro Woche; Gravelbike: 35 € pro Tag, 172 € pro Woche; Kinderrad: 20 € pro Tag, 88 € pro Woche. Schloss, Pannenset und Beleuchtung inklusive. Einweg-Miete nach Angebot, kostenlose Stornierung bis 48 Std. vor Abfahrt.
 
-Aktualisiert am 24. November 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Aktualisiert am 1. Dezember 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Location de vélos
 
@@ -71,7 +71,7 @@ Ja, kostenlos bis 48 Std. vor Abfahrt.
 
 ### Gibt es Rabatte für Gruppen?
 
-Ja: 10 % Rabatt ab 10 Personen sowie eigene Preise für Unternehmen (ab 16,67 € zzgl. MwSt. pro Rad).
+Ja: 10 % Rabatt ab 10 Personen sowie eigene Preise für Unternehmen (ab 20 € pro Fahrrad).
 
 Geführte Touren
 

@@ -20,7 +20,7 @@ Precios sencillos y decrecientes, con candado, kit antipinchazos y luces incluid
 
 **En resumen.** Precios 2026 de alquiler de bicis en Bike'N Tour, 27 quai de Versailles, Nantes: bicicleta de viaje: 22 € al día, 110 € la semana; bicicleta eléctrica: 35 € al día, 172 € la semana; bicicleta gravel: 35 € al día, 172 € la semana; bicicleta infantil: 20 € al día, 88 € la semana. Candado, kit antipinchazos y luces incluidos. Solo ida con presupuesto a medida, cancelación gratuita hasta 48 h antes de la salida.
 
-Actualizado el 24 de noviembre de 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Actualizado el 1 de diciembre de 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Location de vélos
 
@@ -71,7 +71,7 @@ Sí, gratis hasta 48 h antes de la salida.
 
 ### ¿Hay descuentos para grupos?
 
-Sí: 10 % de descuento a partir de 10 personas y precios especiales para empresas (desde 16,67 € por bicicleta (IVA no incluido)).
+Sí: 10 % de descuento a partir de 10 personas y precios especiales para empresas (a partir de 20 € por bicicleta).
 
 Visitas guiadas
 

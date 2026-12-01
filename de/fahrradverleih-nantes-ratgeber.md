@@ -108,7 +108,7 @@ Ja: Bike'N Tour bietet drei geführte E-Bike-Touren an, in kleinen Gruppen von m
 
 ## Und für Gruppen oder Unternehmen?
 
-Bike'N Tour organisiert Ausflüge für Gruppen und Seminare: Verleih ab 16,67 € zzgl. MwSt. pro Rad, private geführte Touren ab 36 € zzgl. MwSt. pro Person, Teambuilding auf Anfrage und 10 % Rabatt ab 10 Personen.
+Bike'N Tour organisiert Ausflüge für Gruppen und Seminare: Verleih ab 20 € pro Fahrrad, private geführte Touren ab 36 € zzgl. MwSt. pro Person, Teambuilding auf Anfrage und 10 % Rabatt ab 10 Personen.
 
 [Angebot für Gruppen und Unternehmen](https://www.bikentour.com/de/gruppen-und-unternehmen)
 

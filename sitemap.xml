@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.bikentour.com/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og-accueil.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/"/>
@@ -170,7 +170,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/fr/nos-tarifs-reservation</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/fr-nos-tarifs-reservation-d350908694.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/nos-tarifs-reservation"/>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/fr/offre-groupes-seminaires</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/fr-offre-groupes-seminaires-95b4b816b6.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/offre-groupes-seminaires"/>
@@ -266,7 +266,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/fr/guide-location-velo-nantes</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/fr-guide-location-velo-nantes-bf7e81fc98.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/guide-location-velo-nantes"/>
@@ -650,7 +650,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/en</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og-accueil-en.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/"/>
@@ -818,7 +818,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/en/biken-tour-prices</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/en-biken-tour-prices-4d1349cef2.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/nos-tarifs-reservation"/>
@@ -878,7 +878,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/en/groups-and-companies</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/en-groups-and-companies-be602047f9.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/offre-groupes-seminaires"/>
@@ -914,7 +914,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/en/bike-rental-nantes-guide</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/en-bike-rental-nantes-guide-2def451d35.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/guide-location-velo-nantes"/>
@@ -1046,7 +1046,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/nl</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og-accueil-nl.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/"/>
@@ -1214,7 +1214,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/nl/prijs</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/nl-prijs-ac6228a467.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/nos-tarifs-reservation"/>
@@ -1274,7 +1274,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/nl/groepen-en-bedrijven</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/nl-groepen-en-bedrijven-e05532a1e0.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/offre-groupes-seminaires"/>
@@ -1310,7 +1310,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/nl/fiets-huren-nantes-gids</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/nl-fiets-huren-nantes-gids-44d9ae1551.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/guide-location-velo-nantes"/>
@@ -1442,7 +1442,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/de</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og-accueil-de.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/"/>
@@ -1610,7 +1610,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/de/preis</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/de-preis-6fe88ae8e8.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/nos-tarifs-reservation"/>
@@ -1670,7 +1670,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/de/gruppen-und-unternehmen</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/de-gruppen-und-unternehmen-4c3b31fa32.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/offre-groupes-seminaires"/>
@@ -1838,7 +1838,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/es</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og-accueil-es.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/"/>
@@ -2006,7 +2006,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/es/precios</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/es-precios-96e980e130.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/nos-tarifs-reservation"/>
@@ -2066,7 +2066,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/es/grupos-y-empresas</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/es-grupos-y-empresas-437a268d33.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/offre-groupes-seminaires"/>
@@ -2102,7 +2102,7 @@
   </url>
   <url>
     <loc>https://www.bikentour.com/es/guia-alquiler-bicicletas-nantes</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.bikentour.com/assets/img/og/es-guia-alquiler-bicicletas-nantes-3813e8da1c.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.bikentour.com/fr/guide-location-velo-nantes"/>

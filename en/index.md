@@ -342,7 +342,7 @@ Companies, associations, schools
 
 A city tour, a team outing or a company away day: we provide the bikes, the guide and the route.
 
-**From €44** per person for a guided tour**From €16.67 excl. VAT per bike** per bike for groups**10% off** for 10 people or more
+**From €44** per person for a guided tour**Dès 20 €** per bike for groups**10% off** for 10 people or more
 
 - [**Guided tours of Nantes**In French or English, taking in all the must-sees](https://www.bikentour.com/en/guided-tours)
 - [**Group bike hire**The whole fleet ready in one place, at one time](https://www.bikentour.com/en/groups-and-companies#location)

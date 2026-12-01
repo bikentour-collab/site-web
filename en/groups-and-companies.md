@@ -1,6 +1,6 @@
 # Team Building & Away Days by Bike in Nantes | Bike'N Tour
 
-> Bike outings for groups and companies in Nantes: hire from €16.67 excl. VAT per bike, private tours from €36 excl. VAT per person, team building.
+> Bike outings for groups and companies in Nantes: hire from 20 € per bike, private tours from €36 excl. VAT per person, team building.
 
 Page : https://www.bikentour.com/en/groups-and-companies · Bike'N Tour, 27 quai de Versailles, 44000 Nantes · 06 52 62 94 64 · contact@bikentour.com
 
@@ -14,15 +14,15 @@ Team building, away day, team outing or a tour with friends: thanks to electric 
 
 ![A company group on bikes during an away day in Nantes](https://www.bikentour.com/assets/img/v2-seminaire-groupe.webp)
 
-**In short.** Bike'N Tour organises bike outings in Nantes for groups and companies: group bike hire from €16.67 excl. VAT per bike; private guided tours from €36 excl. VAT per person and team events and team building on request. 10% off for 10 people or more, e-bikes so everyone rides together, and delivery to your event venue.
+**In short.** Bike'N Tour organises bike outings in Nantes for groups and companies: group bike hire from 20 € per bike; private guided tours from €36 excl. VAT per person and team events and team building on request. 10% off for 10 people or more, e-bikes so everyone rides together, and delivery to your event venue.
 
-Updated November 24, 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Updated December 1, 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Our packages
 
 ### Group bike hire
 
-From €16.67 excl. VAT per bike
+from 20 € per bike
 
 - Bikes and e-bikes from Nantes or delivered to your venue
 - Suggested route

@@ -20,7 +20,7 @@ Eenvoudige prijzen met staffelkorting, inclusief slot, bandenreparatieset en ver
 
 **In het kort.** Prijzen 2026 voor fietsverhuur bij Bike'N Tour, 27 quai de Versailles in Nantes: trekkingfiets € 22 per dag, € 110 per week; e-bike € 35 per dag, € 172 per week; gravelbike € 35 per dag, € 172 per week; kinderfiets € 20 per dag, € 88 per week. Slot, bandenreparatieset en verlichting inbegrepen. Enkele reis op offerte, gratis annuleren tot 48 uur voor vertrek.
 
-Bijgewerkt op 24 november 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Bijgewerkt op 1 december 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Location de vélos
 
@@ -71,7 +71,7 @@ Ja, gratis tot 48 uur voor vertrek.
 
 ### Zijn er kortingen voor groepen?
 
-Ja: 10% korting vanaf 10 personen, en speciale tarieven voor bedrijven (vanaf € 16,67 excl. btw per fiets).
+Ja: 10% korting vanaf 10 personen, en speciale tarieven voor bedrijven (vanaf 20 € per fiets).
 
 Rondleidingen
 

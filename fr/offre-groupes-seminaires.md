@@ -1,6 +1,6 @@
 # Team building et séminaire à vélo à Nantes | Bike'N Tour
 
-> Sorties à vélo pour groupes et entreprises à Nantes : location à partir de 16,67 € HT par vélo, visites privées à partir de 36 € HT par personne, team building.
+> Sorties à vélo pour groupes et entreprises à Nantes : location à partir de 20 € par vélo, visites privées à partir de 36 € HT par personne, team building.
 
 Page : https://www.bikentour.com/fr/offre-groupes-seminaires · Bike'N Tour, 27 quai de Versailles, 44000 Nantes · 06 52 62 94 64 · contact@bikentour.com
 
@@ -14,15 +14,15 @@ Team building, séminaire, sortie d'équipe ou visite entre amis : grâce à l'a
 
 ![Groupe d'entreprise à vélo pendant un séminaire à Nantes](https://www.bikentour.com/assets/img/v2-seminaire-groupe.webp)
 
-**En bref.** Bike'N Tour organise à Nantes des sorties à vélo pour les groupes et les entreprises : location de vélos pour groupes à partir de 16,67 € HT par vélo ; visites guidées privées à partir de 36 € HT par personne et animations et team building sur devis. 10 % de remise dès 10 personnes, vélos électriques pour que tout le monde roule ensemble, livraison sur le lieu du séminaire.
+**En bref.** Bike'N Tour organise à Nantes des sorties à vélo pour les groupes et les entreprises : location de vélos pour groupes à partir de 20 € par vélo ; visites guidées privées à partir de 36 € HT par personne et animations et team building sur devis. 10 % de remise dès 10 personnes, vélos électriques pour que tout le monde roule ensemble, livraison sur le lieu du séminaire.
 
-Mis à jour le 24 novembre 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Mis à jour le 1 décembre 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Nos formules
 
 ### Location de vélos pour groupes
 
-À partir de 16,67 € HT par vélo
+à partir de 20 € par vélo
 
 - Vélos et vélos électriques au départ de Nantes ou livrés sur votre lieu
 - Proposition de parcours

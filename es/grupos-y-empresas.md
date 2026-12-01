@@ -1,6 +1,6 @@
 # Team building y eventos de empresa en bici, Nantes | Bike'N Tour
 
-> Salidas en bici para grupos y empresas en Nantes: alquiler desde 16,67 € por bicicleta (IVA no incluido), visitas privadas desde 36 € por persona (IVA no…
+> Salidas en bici para grupos y empresas en Nantes: alquiler a partir de 20 € por bicicleta, visitas privadas desde 36 € por persona (IVA no incluido), team…
 
 Page : https://www.bikentour.com/es/grupos-y-empresas · Bike'N Tour, 27 quai de Versailles, 44000 Nantes · 06 52 62 94 64 · contact@bikentour.com
 
@@ -14,15 +14,15 @@ Team building, evento de empresa, salida de equipo o visita entre amigos: gracia
 
 ![Grupo de empresa en bici durante un evento en Nantes](https://www.bikentour.com/assets/img/v2-seminaire-groupe.webp)
 
-**En resumen.** Bike'N Tour organiza en Nantes salidas en bici para grupos y empresas: alquiler de bicicletas para grupos desde 16,67 € por bicicleta (IVA no incluido); visitas guiadas privadas desde 36 € por persona (IVA no incluido) y actividades y team building con presupuesto. 10 % de descuento a partir de 10 personas, bicis eléctricas para que todo el mundo pedalee junto y entrega en el lugar del evento.
+**En resumen.** Bike'N Tour organiza en Nantes salidas en bici para grupos y empresas: alquiler de bicicletas para grupos a partir de 20 € por bicicleta; visitas guiadas privadas desde 36 € por persona (IVA no incluido) y actividades y team building con presupuesto. 10 % de descuento a partir de 10 personas, bicis eléctricas para que todo el mundo pedalee junto y entrega en el lugar del evento.
 
-Actualizado el 24 de noviembre de 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Actualizado el 1 de diciembre de 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Nuestras fórmulas
 
 ### Alquiler de bicicletas para grupos
 
-Desde 16,67 € por bicicleta (IVA no incluido)
+a partir de 20 € por bicicleta
 
 - Bicicletas convencionales y eléctricas con salida desde Nantes o entregadas en el lugar que usted indique
 - Propuesta de recorrido

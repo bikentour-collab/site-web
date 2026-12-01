@@ -1,6 +1,6 @@
 # Teambuilding en seminar op de fiets in Nantes | Bike'N Tour
 
-> Fietsuitjes voor groepen in Nantes: verhuur vanaf € 16,67 excl. btw per fiets, privérondleidingen vanaf € 36 excl. btw per persoon, teambuilding.
+> Fietsuitjes voor groepen in Nantes: verhuur vanaf 20 € per fiets, privérondleidingen vanaf € 36 excl. btw per persoon, teambuilding.
 
 Page : https://www.bikentour.com/nl/groepen-en-bedrijven · Bike'N Tour, 27 quai de Versailles, 44000 Nantes · 06 52 62 94 64 · contact@bikentour.com
 
@@ -14,15 +14,15 @@ Teambuilding, seminar, teamuitje of een rondleiding met vrienden: dankzij de ele
 
 ![Bedrijfsgroep op de fiets tijdens een seminar in Nantes](https://www.bikentour.com/assets/img/v2-seminaire-groupe.webp)
 
-**In het kort.** Bike'N Tour organiseert in Nantes fietsuitjes voor groepen en bedrijven: fietsverhuur voor groepen vanaf € 16,67 excl. btw per fiets; privérondleidingen vanaf € 36 excl. btw per persoon en activiteiten en teambuilding op offerte. 10% korting vanaf 10 personen, e-bikes zodat iedereen samen fietst, bezorging op de seminarlocatie.
+**In het kort.** Bike'N Tour organiseert in Nantes fietsuitjes voor groepen en bedrijven: fietsverhuur voor groepen vanaf 20 € per fiets; privérondleidingen vanaf € 36 excl. btw per persoon en activiteiten en teambuilding op offerte. 10% korting vanaf 10 personen, e-bikes zodat iedereen samen fietst, bezorging op de seminarlocatie.
 
-Bijgewerkt op 24 november 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Bijgewerkt op 1 december 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Onze formules
 
 ### Fietsverhuur voor groepen
 
-Vanaf € 16,67 excl. btw per fiets
+vanaf 20 € per fiets
 
 - Fietsen en e-bikes vanaf Nantes of bezorgd op jouw locatie
 - Routevoorstel

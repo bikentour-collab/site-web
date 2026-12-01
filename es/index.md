@@ -341,7 +341,7 @@ Empresas, asociaciones, centros escolares
 
 Una visita por la ciudad, una salida de equipo o un evento de empresa: nosotros ponemos las bicis, el guía y la ruta.
 
-**Desde 44 €** / persona la visita guiada**Dès 16,67 €** / bici para grupos**-10 %** a partir de 10 personas
+**Desde 44 €** / persona la visita guiada**Dès 20 €** / bici para grupos**-10 %** a partir de 10 personas
 
 - [**Visitas guiadas por Nantes**En francés o en inglés, por los lugares imprescindibles](https://www.bikentour.com/es/visitas-guiadas)
 - [**Alquiler para grupos**Toda la flota lista en el mismo lugar y a la misma hora](https://www.bikentour.com/es/grupos-y-empresas#location)

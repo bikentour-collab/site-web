@@ -341,7 +341,7 @@ Bedrijven, verenigingen, scholen
 
 Een rondleiding door de stad, een teamuitje of een seminar: wij zorgen voor de fietsen, de gids en de route.
 
-**Vanaf € 44** per persoon voor de rondleiding**Vanaf € 16,67 excl. btw per fiets** per fiets voor groepen**-10%** vanaf 10 personen
+**Vanaf € 44** per persoon voor de rondleiding**Dès 20 €** per fiets voor groepen**-10%** vanaf 10 personen
 
 - [**Rondleidingen door Nantes**In het Frans of Engels, langs alle hoogtepunten](https://www.bikentour.com/nl/begeleide-wandelingen)
 - [**Verhuur voor groepen**De hele vloot klaar op dezelfde plek, op hetzelfde tijdstip](https://www.bikentour.com/nl/groepen-en-bedrijven#location)

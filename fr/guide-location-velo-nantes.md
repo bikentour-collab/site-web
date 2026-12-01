@@ -12,7 +12,7 @@ Prix, choix du vélo, itinéraires au départ de Nantes, aller simple, accessoir
 
 **En bref.** Pour louer un vélo à Nantes et partir en voyage, Bike'N Tour (27 quai de Versailles, au bord de l'Erdre) loue des vélos de voyage dès 22 €, des vélos électriques dès 35 €, des vélos gravel dès 35 € et des vélos enfant dès 20 € la journée, avec aller simple sur devis et annulation gratuite jusqu'à 48 h. Six véloroutes partent de la boutique, dont la Loire à Vélo (165 km jusqu'à Saumur).
 
-Mis à jour le 24 novembre 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Mis à jour le 1 décembre 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Où louer un vélo à Nantes pour partir en voyage ?
 
@@ -108,7 +108,7 @@ Oui : Bike'N Tour propose trois visites guidées à vélo électrique, en petit 
 
 ## Et pour un groupe ou une entreprise ?
 
-Bike'N Tour organise des sorties pour les groupes et les séminaires : location à partir de 16,67 € HT par vélo, visites guidées privées à partir de 36 € HT par personne, team building sur devis, et 10 % de remise dès 10 personnes.
+Bike'N Tour organise des sorties pour les groupes et les séminaires : location à partir de 20 € par vélo, visites guidées privées à partir de 36 € HT par personne, team building sur devis, et 10 % de remise dès 10 personnes.
 
 [Offre groupes et entreprises](https://www.bikentour.com/fr/offre-groupes-seminaires)
 

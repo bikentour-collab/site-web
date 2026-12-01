@@ -340,7 +340,7 @@ Entreprises, associations, écoles
 
 Une visite de la ville, une sortie d'équipe ou un séminaire : on fournit les vélos, le guide et l'itinéraire.
 
-**Dès 44 €** / personne la visite guidée**Dès 16,67 € HT** / vélo pour les groupes**-10 %** dès 10 personnes
+**Dès 44 €** / personne la visite guidée**Dès 20 €** / vélo pour les groupes**-10 %** dès 10 personnes
 
 - [**Visites guidées de Nantes**En français ou en anglais, au fil des incontournables](https://www.bikentour.com/fr/visites-guidees-nantes)
 - [**Location pour groupes**Toute la flotte prête au même endroit, à la même heure](https://www.bikentour.com/fr/offre-groupes-seminaires#location)

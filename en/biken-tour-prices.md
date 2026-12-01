@@ -20,7 +20,7 @@ Simple prices that get cheaper the longer you ride, with lock, puncture repair k
 
 **In short.** 2026 bike hire prices at Bike'N Tour, 27 quai de Versailles in Nantes: touring bike €22 a day, €110 a week; e-bike €35 a day, €172 a week; gravel bike €35 a day, €172 a week; kids' bike €20 a day, €88 a week. Lock, puncture repair kit and lights included. One-way hire on request, free cancellation up to 48 hours before you set off.
 
-Updated November 24, 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Updated December 1, 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Location de vélos
 
@@ -71,7 +71,7 @@ Yes, free of charge up to 48 hours before you set off.
 
 ### Are there discounts for groups?
 
-Yes: 10% off for 10 people or more, and dedicated rates for companies (from €16.67 excl. VAT per bike).
+Yes: 10% off for 10 people or more, and dedicated rates for companies (from 20 € per bike).
 
 Guided tours
 

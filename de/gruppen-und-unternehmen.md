@@ -1,6 +1,6 @@
 # Teambuilding und Seminare per Rad in Nantes | Bike'N Tour
 
-> Radausflüge für Gruppen und Unternehmen in Nantes: Verleih ab 16,67 € zzgl. MwSt. pro Rad, private Touren ab 36 € zzgl. MwSt. pro Person, Teambuilding.
+> Radausflüge für Gruppen und Unternehmen in Nantes: Verleih ab 20 € pro Fahrrad, private Touren ab 36 € zzgl. MwSt. pro Person, Teambuilding.
 
 Page : https://www.bikentour.com/de/gruppen-und-unternehmen · Bike'N Tour, 27 quai de Versailles, 44000 Nantes · 06 52 62 94 64 · contact@bikentour.com
 
@@ -14,15 +14,15 @@ Teambuilding, Seminar, Teamausflug oder Tour mit Freunden: Dank Elektrounterstü
 
 ![Firmengruppe mit dem Rad bei einem Seminar in Nantes](https://www.bikentour.com/assets/img/v2-seminaire-groupe.webp)
 
-**Kurz gesagt.** Bike'N Tour organisiert in Nantes Radausflüge für Gruppen und Unternehmen: Fahrradverleih für Gruppen Ab 16,67 € zzgl. MwSt. pro Rad; Private geführte Touren Ab 36 € zzgl. MwSt. pro Person und Events und Teambuilding Auf Anfrage. 10 % Rabatt ab 10 Personen, E-Bikes, damit alle gemeinsam fahren, Lieferung an den Seminarort.
+**Kurz gesagt.** Bike'N Tour organisiert in Nantes Radausflüge für Gruppen und Unternehmen: Fahrradverleih für Gruppen ab 20 € pro Fahrrad; Private geführte Touren Ab 36 € zzgl. MwSt. pro Person und Events und Teambuilding Auf Anfrage. 10 % Rabatt ab 10 Personen, E-Bikes, damit alle gemeinsam fahren, Lieferung an den Seminarort.
 
-Aktualisiert am 24. November 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Aktualisiert am 1. Dezember 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Unsere Angebote
 
 ### Fahrradverleih für Gruppen
 
-Ab 16,67 € zzgl. MwSt. pro Rad
+ab 20 € pro Fahrrad
 
 - Räder und E-Bikes ab Nantes oder an Ihren Wunschort geliefert
 - Streckenvorschlag

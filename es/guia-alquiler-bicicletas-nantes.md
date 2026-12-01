@@ -12,7 +12,7 @@ Precios, elección de la bici, rutas desde Nantes, solo ida, accesorios, fianza:
 
 **En resumen.** Para alquilar una bici en Nantes e irse de viaje, Bike'N Tour (27 quai de Versailles, a orillas del Erdre) alquila bicicleta de viaje desde 22 €, bicicleta eléctrica desde 35 €, bicicleta gravel desde 35 € y bicicleta infantil desde 20 € al día, con opción solo ida con presupuesto a medida y cancelación gratuita hasta 48 h antes. Seis rutas ciclistas salen de la tienda, entre ellas la Loire à Vélo (165 km hasta Saumur).
 
-Actualizado el 24 de noviembre de 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Actualizado el 1 de diciembre de 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## ¿Dónde alquilar una bici en Nantes para irse de viaje?
 
@@ -108,7 +108,7 @@ Sí: Bike'N Tour ofrece tres visitas guiadas en bici eléctrica, en grupos reduc
 
 ## ¿Y para un grupo o una empresa?
 
-Bike'N Tour organiza salidas para grupos y eventos de empresa: alquiler desde 16,67 € por bicicleta (IVA no incluido), visitas guiadas privadas desde 36 € por persona (IVA no incluido), team building con presupuesto y 10 % de descuento a partir de 10 personas.
+Bike'N Tour organiza salidas para grupos y eventos de empresa: alquiler a partir de 20 € por bicicleta, visitas guiadas privadas desde 36 € por persona (IVA no incluido), team building con presupuesto y 10 % de descuento a partir de 10 personas.
 
 [Oferta para grupos y empresas](https://www.bikentour.com/es/grupos-y-empresas)
 

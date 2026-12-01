@@ -341,7 +341,7 @@ Unternehmen, Vereine, Schulen
 
 Eine Stadtführung, ein Teamausflug oder ein Seminar: Wir stellen die Räder, den Guide und die Route.
 
-**Ab 44 €** pro Person die geführte Tour**Dès 16,67 €** pro Rad für Gruppen**-10 %** ab 10 Personen
+**Ab 44 €** pro Person die geführte Tour**Dès 20 €** pro Rad für Gruppen**-10 %** ab 10 Personen
 
 - [**Geführte Radtouren in Nantes**Auf Französisch oder Englisch, zu allen Highlights der Stadt](https://www.bikentour.com/de/gefuhrte-touren)
 - [**Fahrradverleih für Gruppen**Die ganze Flotte startklar am selben Ort, zur selben Zeit](https://www.bikentour.com/de/gruppen-und-unternehmen#location)

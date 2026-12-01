@@ -12,7 +12,7 @@ Prijzen, fietskeuze, routes vanuit Nantes, enkele reis, accessoires, borg: alles
 
 **In het kort.** Wil je in Nantes een fiets huren voor een fietsreis? Bike'N Tour (27 quai de Versailles, aan de Erdre) verhuurt een trekkingfiets vanaf € 22, een e-bike vanaf € 35, een gravelbike vanaf € 35 en een kinderfiets vanaf € 20 per dag, met enkele reis op offerte en gratis annuleren tot 48 uur vooraf. Zes fietsroutes beginnen bij de winkel, waaronder de Loire à Vélo (165 km tot Saumur).
 
-Bijgewerkt op 24 november 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Bijgewerkt op 1 december 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Waar huur je in Nantes een fiets voor een fietsreis?
 
@@ -108,7 +108,7 @@ Ja: Bike'N Tour biedt drie rondleidingen op de e-bike, in een kleine groep van m
 
 ## En voor een groep of bedrijf?
 
-Bike'N Tour organiseert uitjes voor groepen en seminars: verhuur vanaf € 16,67 excl. btw per fiets, privérondleidingen vanaf € 36 excl. btw per persoon, teambuilding op offerte, en 10% korting vanaf 10 personen.
+Bike'N Tour organiseert uitjes voor groepen en seminars: verhuur vanaf 20 € per fiets, privérondleidingen vanaf € 36 excl. btw per persoon, teambuilding op offerte, en 10% korting vanaf 10 personen.
 
 [Aanbod voor groepen en bedrijven](https://www.bikentour.com/nl/groepen-en-bedrijven)
 

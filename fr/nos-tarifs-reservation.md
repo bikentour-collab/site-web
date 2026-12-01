@@ -20,7 +20,7 @@ Des tarifs simples et dégressifs, cadenas, kit anti-crevaison et éclairage com
 
 **En bref.** Tarifs 2026 de location de vélos chez Bike'N Tour, 27 quai de Versailles à Nantes : vélo de voyage 22 € la journée, 110 € la semaine ; vélo électrique 35 € la journée, 172 € la semaine ; vélo gravel 35 € la journée, 172 € la semaine ; vélo enfant 20 € la journée, 88 € la semaine. Antivol, kit anti-crevaison et éclairage inclus. Aller simple sur devis, annulation gratuite jusqu'à 48 h avant le départ.
 
-Mis à jour le 24 novembre 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Mis à jour le 1 décembre 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Location de vélos
 
@@ -71,7 +71,7 @@ Oui, gratuitement jusqu'à 48 h avant le départ.
 
 ### Y a-t-il des réductions pour les groupes ?
 
-Oui : 10 % de remise dès 10 personnes, et des tarifs dédiés pour les entreprises (à partir de 16,67 € HT par vélo).
+Oui : 10 % de remise dès 10 personnes, et des tarifs dédiés pour les entreprises (à partir de 20 € par vélo).
 
 Visites guidées
 
