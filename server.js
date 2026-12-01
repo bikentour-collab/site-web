@@ -665,7 +665,7 @@ http.createServer((req, res) => {
   if (ext === '.html' && !rawPath.startsWith('/admin')) headers['Content-Security-Policy'] = CSP;
   // adresse de test (…up.railway.app) : pas d'indexation, pour ne pas concurrencer www.bikentour.com
   if (!PROD_HOSTS.includes((req.headers.host || '').split(':')[0].toLowerCase())) headers['X-Robots-Tag'] = 'noindex, nofollow';
-  if (rawPath.startsWith('/admin/')) { headers['X-Robots-Tag'] = 'noindex, nofollow'; headers['Cache-Control'] = ext === '.html' ? 'no-cache' : 'public, max-age=86400'; }
+  if (rawPath.startsWith('/admin/')) { headers['X-Robots-Tag'] = 'noindex, nofollow'; headers['Cache-Control'] = /^\/admin\/(seo|newsletter|guide)\//.test(rawPath) || ext === '.html' ? 'no-cache' : 'public, max-age=86400'; }
   // versions Markdown (pour les assistants IA) : la page HTML reste l'URL de référence
   if (ext === '.md') {
     const rel = '/' + path.relative(ROOT, file).replace(/\\/g, '/').replace(/(index)?\.md$/, '');
