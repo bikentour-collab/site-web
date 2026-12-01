@@ -101,6 +101,10 @@ Mittel485 km · 8 bis 10 Tage**Die Bretagne-Durchquerung**Über die Küste, Renn
 
 ## La Loire à Vélo in Bildern
 
+![Fahrradgruppe mit Packtaschen auf Loire à Vélo](https://www.bikentour.com/assets/img/photo-sacoches-w800.webp)
+
+Fahrradgruppe mit Packtaschen auf Loire à Vélo
+
 ![Radgruppe am Ufer der Loire](https://www.bikentour.com/assets/img/v2-bord-de-loire.webp)
 
 Radgruppe am Ufer der Loire
@@ -120,10 +124,6 @@ Radgruppe auf einem schattigen Weg
 ![Radfahrer auf einer kleinen Straße in den Weinbergen von Nantes](https://www.bikentour.com/assets/img/v2-vignoble-nantais.webp)
 
 Radfahrer auf einer kleinen Straße in den Weinbergen von Nantes
-
-![Radreisende mit Packtaschen auf einem Schotterweg](https://www.bikentour.com/assets/img/photo-sacoches.webp)
-
-Radreisende mit Packtaschen auf einem Schotterweg
 
 ## Aus unserem Blog
 

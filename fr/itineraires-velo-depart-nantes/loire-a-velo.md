@@ -23,7 +23,7 @@ La Loire à Vélo (EuroVelo 6) est la véloroute la plus fréquentée de France.
 
 **En bref.** La Loire à Vélo au départ de Nantes : 165 km jusqu'à Saumur depuis la boutique Bike'N Tour (27 quai de Versailles), durée conseillée 3 à 4 jours, niveau facile. Principales étapes : Nantes → Ancenis → Angers → Saumur. Location : vélo de voyage dès 22 € la journée ou vélo électrique dès 35 € la journée, sacoches étanches en option (5 € par jour) ; aller simple possible sur devis (vélos récupérés à l'arrivée). Trace GPX et fiche de l'itinéraire envoyées par email.
 
-Mis à jour le 24 novembre 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Mis à jour le 1 décembre 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Les étapes conseillées
 
@@ -101,6 +101,10 @@ Modéré485 km · 8 à 10 jours**La Traversée bretonne**Par la côte, Rennes et
 
 ## La Loire à Vélo en images
 
+![groupe a velo avec des sacoches sur loire a velo](https://www.bikentour.com/assets/img/photo-sacoches-w800.webp)
+
+groupe a velo avec des sacoches sur loire a velo
+
 ![Groupe de cyclistes au bord de la Loire](https://www.bikentour.com/assets/img/v2-bord-de-loire.webp)
 
 Groupe de cyclistes au bord de la Loire
@@ -120,10 +124,6 @@ Chantenay à vélo, l'ancien Nantes des chantiers
 [![Château de Chassay à Sainte-Luce-sur-Loire](https://www.bikentour.com/assets/img/blog-chateau-de-chassay-1.webp)](https://www.bikentour.com/post/chateau-de-chassay)
 
 Château de Chassay à Sainte-Luce-sur-Loire
-
-[![Villa Cheminée, la maison perchée de Tatzu Nishi](https://www.bikentour.com/assets/img/blog-les-bords-de-loire-la-villa-cheminee-1.webp)](https://www.bikentour.com/post/les-bords-de-loire-la-villa-cheminee)
-
-Villa Cheminée, la maison perchée de Tatzu Nishi
 
 ## À lire sur le blog : La Loire à Vélo
 

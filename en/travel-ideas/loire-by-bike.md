@@ -23,7 +23,7 @@ La Loire à Vélo (EuroVelo 6) is France's most popular cycle route. From Nantes
 
 **In short.** La Loire à Vélo from Nantes: 165 km to Saumur from the Bike'N Tour shop (27 quai de Versailles), suggested duration 3 to 4 days, easy level. Main stages: Nantes → Ancenis → Angers → Saumur. Hire: touring bike from €22 a day or e-bike from €35 a day, waterproof panniers available (€5 a day); one-way hire available on request (bikes collected at your destination). GPX track and route sheet sent by email.
 
-Updated November 24, 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Updated December 1, 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Suggested stages
 
@@ -101,6 +101,10 @@ Moderate485 km · 8 to 10 days**The Brittany Crossing**Via the coast, Rennes and
 
 ## La Loire à Vélo in pictures
 
+![cycling group with panniers on la loire à vélo](https://www.bikentour.com/assets/img/photo-sacoches-w800.webp)
+
+cycling group with panniers on la loire à vélo
+
 ![A group of cyclists on the banks of the Loire](https://www.bikentour.com/assets/img/v2-bord-de-loire.webp)
 
 A group of cyclists on the banks of the Loire
@@ -120,10 +124,6 @@ A group cycling along a shady path
 ![Cyclists on a country lane in the Nantes vineyards](https://www.bikentour.com/assets/img/v2-vignoble-nantais.webp)
 
 Cyclists on a country lane in the Nantes vineyards
-
-![Cycle tourers with panniers on a gravel track](https://www.bikentour.com/assets/img/photo-sacoches.webp)
-
-Cycle tourers with panniers on a gravel track
 
 ## From our blog
 

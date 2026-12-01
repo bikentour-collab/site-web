@@ -23,7 +23,7 @@ La Loire à Vélo (EuroVelo 6) is de drukst bereden fietsroute van Frankrijk. Va
 
 **In het kort.** La Loire à Vélo vanuit Nantes: 165 km tot Saumur vanaf de winkel van Bike'N Tour (27 quai de Versailles), aanbevolen duur 3 tot 4 dagen, niveau makkelijk. Belangrijkste etappes: Nantes → Ancenis → Angers → Saumur. Verhuur: een trekkingfiets vanaf € 22 per dag of een e-bike vanaf € 35 per dag, waterdichte fietstassen optioneel (€ 5 per dag); enkele reis mogelijk op offerte (fietsen worden op je eindbestemming opgehaald). GPX-track en routekaart per e-mail.
 
-Bijgewerkt op 24 november 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Bijgewerkt op 1 december 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Aanbevolen etappes
 
@@ -101,6 +101,10 @@ Gemiddeld485 km · 8 tot 10 dagen**De Bretagne-oversteek**Langs de kust, Rennes 
 
 ## La Loire à Vélo in beeld
 
+![fietsgroep met fietstassen op de Loire à vélo](https://www.bikentour.com/assets/img/photo-sacoches-w800.webp)
+
+fietsgroep met fietstassen op de Loire à vélo
+
 ![Groep fietsers aan de oever van de Loire](https://www.bikentour.com/assets/img/v2-bord-de-loire.webp)
 
 Groep fietsers aan de oever van de Loire
@@ -120,10 +124,6 @@ Groep fietsers op een schaduwrijk pad
 ![Fietsers op een smal weggetje in de wijngaarden van Nantes](https://www.bikentour.com/assets/img/v2-vignoble-nantais.webp)
 
 Fietsers op een smal weggetje in de wijngaarden van Nantes
-
-![Fietsreizigers met fietstassen op een grindpad](https://www.bikentour.com/assets/img/photo-sacoches.webp)
-
-Fietsreizigers met fietstassen op een grindpad
 
 ## Van onze blog
 
