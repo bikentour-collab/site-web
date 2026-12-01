@@ -415,7 +415,9 @@ En Bike'N Tour, 27 quai de Versailles, 44000 Nantes, a orillas del Erdre, frente
 
 ### ¿Se puede alquilar una bicicleta solo de ida desde Nantes?
 
-Sí, bajo petición. Usted sale de Nantes y deja la bicicleta en su punto de llegada (Loire à Vélo, Vélodyssée, La Régalante, Bretaña): nosotros organizamos la recogida con nuestros colaboradores, con presupuesto según las fechas y el lugar de entrega.
+Sí, bajo demanda. Usted sale de Nantes y deja la bicicleta en su punto de llegada (Loire à Vélo, Vélodyssée, Régalante, Bretagne): organizamos la repatriación con nuestros socios, mediante presupuesto según las fechas y el lugar de entrega.
+También recomendamos el regreso en tren, es totalmente posible llevar su bicicleta en el tren. Para ello, debe reservar una plaza para bicicleta además de su billete personal visitando el sitio web "region+TER+velo": allí encontrará toda la información.
+El coste es de 1 € por bicicleta, lo cual resulta ventajoso y tranquilizador.
 
 ### ¿Qué ruta en bicicleta hacer desde Nantes?
 

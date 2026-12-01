@@ -415,7 +415,9 @@ Bij Bike'N Tour, quai de Versailles 27 in Nantes, aan de Erdre tegenover het Îl
 
 ### Kun je vanuit Nantes een fiets huren voor enkele reis?
 
-Ja, op aanvraag. Je vertrekt uit Nantes en laat de fiets achter op je eindbestemming (Loire à Vélo, Vélodyssée, Régalante, Bretagne): wij regelen het terughalen met onze partners, op offerte, afhankelijk van data en inleverplaats.
+Ja, op aanvraag. U vertrekt vanuit Nantes en laat de fiets achter op uw aankomstpunt (Loire à Vélo, Vélodyssée, Régalante, Bretagne): wij organiseren het terugsturen met onze partners, op aanvraag met offerte afhankelijk van de data en de inleverlocatie.
+We raden ook aan om met de trein terug te keren, het is heel goed mogelijk om uw fiets mee te nemen in de trein. U moet dan naast uw eigen ticket een fietsplaats reserveren door naar de website "region+TER+velo" te gaan: daar vindt u alle informatie.
+De kosten bedragen € 1 per fiets, wat voordelig en geruststellend is.
 
 ### Welke fietsroute kun je vanuit Nantes fietsen?
 

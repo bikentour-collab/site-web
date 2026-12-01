@@ -415,6 +415,8 @@ Chez Bike'N Tour, 27 quai de Versailles à Nantes, au bord de l'Erdre, face à l
 ### Peut-on louer un vélo en aller simple depuis Nantes ?
 
 Oui, sur demande. Vous partez de Nantes et laissez le vélo à votre point d'arrivée (Loire à Vélo, Vélodyssée, Régalante, Bretagne) : nous organisons le rapatriement avec nos partenaires, sur devis selon les dates et le lieu de dépôt.
+Nous recommandons également le retour en train, il est tout à fait possible d'emporter votre vélo dans le train. Il faut alors réserver un emplacement vélo en plus de votre billet personnel en allant sur le site "region+TER+velo" : vous y trouverez toutes les informations.
+Le coût est d'1 € par vélo, ce qui est avantageux et rassurant.
 
 ### Quel itinéraire à vélo faire au départ de Nantes ?
 
