@@ -21,6 +21,7 @@ Au départ de la boutique
 Combien de jours avez-vous ?
 
 Tous
+1 jour
 Un week-end
 3 à 5 jours
 1 semaine et +
@@ -35,6 +36,15 @@ Départ : la boutique Arrivée Point de vue
 - **La Traversée bretonne**Par la côte, Rennes et Saint-MaloModéré**485 km**8 à 10 jours
 - **Le Canal de Nantes à Brest**Les chemins de halage vers le FinistèreFacile**360 km**6 à 8 jours
 - **Le Vignoble nantais**Un week-end entre Sèvre et MuscadetFacile**80 km**2 jours
+
+- 1**La Sèvre nantaise jusqu'à Clisson**Retour en TER depuis Clisson**37 km (aller)**Journée
+- 2**Les rives de Loire jusqu'à Oudon**Retour en TER depuis Oudon**30 km**Journée
+- 3**La Loire à Vélo jusqu'à Cordemais**Retour en TER depuis Cordemais**46 km**Journée
+- 4**Le lac de Grand-Lieu**Retour en TER depuis Bouaye**18 km**Journée
+- 5**Le tour du panorama nantais**Boucle au départ du centre**20 km**Demi-journée
+- 6**L'Erdre jusqu'à Sucé-sur-Erdre**Retour en TER depuis Sucé-sur-Erdre**18 km**Demi-journée
+- 7**Mauves-sur-Loire**Retour par la levée de la Divatte ou en TER**17,5 km**Demi-journée
+- 8**Le Pellerin par la rive sud**Retour à vélo ou par le bac vers Couëron**24 km**Journée
 
 ![Groupe de cyclistes au bord de la Loire](https://www.bikentour.com/assets/img/v2-bord-de-loire.webp)Facile165 km · 3 à 4 jours
 
@@ -230,6 +240,150 @@ Aller simple
 [Réserver mes vélos (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
 [L'itinéraire détaillé](https://www.bikentour.com/fr/itineraires-velo-depart-nantes/vignoble-nantais)
 
+Balade à la journée
+
+### La Sèvre nantaise jusqu'à Clisson
+
+Les bords de Sèvre, la Chaussée des Moines à Vertou, les vignes du Muscadet, puis le château médiéval de Clisson.
+
+Distance
+:   37 km (aller)
+
+Durée conseillée
+:   Journée
+
+Retour
+:   Retour en TER depuis Clisson
+
+[Réserver mes vélos (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Toutes les idées de balades](https://www.bikentour.com/fr/idees-de-balades)
+
+Balade à la journée
+
+### Les rives de Loire jusqu'à Oudon
+
+Un des plus beaux tronçons de la Loire à Vélo, par Mauves-sur-Loire et Le Cellier, presque entièrement en site propre.
+
+Distance
+:   30 km
+
+Durée conseillée
+:   Journée
+
+Retour
+:   Retour en TER depuis Oudon
+
+[Réserver mes vélos (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Toutes les idées de balades](https://www.bikentour.com/fr/idees-de-balades)
+
+Balade à la journée
+
+### La Loire à Vélo jusqu'à Cordemais
+
+Les marais de l'estuaire, les hérons et la Villa Cheminée, œuvre perchée à 15 mètres face au fleuve.
+
+Distance
+:   46 km
+
+Durée conseillée
+:   Journée
+
+Retour
+:   Retour en TER depuis Cordemais
+
+[Réserver mes vélos (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Toutes les idées de balades](https://www.bikentour.com/fr/idees-de-balades)
+
+Balade à la journée
+
+### Le lac de Grand-Lieu
+
+Du Mémorial de l'abolition de l'esclavage à la Maison du lac à Bouaye, avec un aller-retour possible jusqu'à Pierre-Aigüe.
+
+Distance
+:   18 km
+
+Durée conseillée
+:   Journée
+
+Retour
+:   Retour en TER depuis Bouaye
+
+[Réserver mes vélos (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Toutes les idées de balades](https://www.bikentour.com/fr/idees-de-balades)
+
+Balade à la journée
+
+### Le tour du panorama nantais
+
+La Ligne verte de Nantes à vélo : monuments, œuvres du Voyage à Nantes et recoins insolites de la ville.
+
+Distance
+:   20 km
+
+Durée conseillée
+:   Demi-journée
+
+Retour
+:   Boucle au départ du centre
+
+[Réserver mes vélos (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Toutes les idées de balades](https://www.bikentour.com/fr/idees-de-balades)
+
+Balade à la journée
+
+### L'Erdre jusqu'à Sucé-sur-Erdre
+
+La « plus belle rivière de France » selon François Ier, ses châteaux et ses guinguettes.
+
+Distance
+:   18 km
+
+Durée conseillée
+:   Demi-journée
+
+Retour
+:   Retour en TER depuis Sucé-sur-Erdre
+
+[Réserver mes vélos (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Toutes les idées de balades](https://www.bikentour.com/fr/idees-de-balades)
+
+Balade à la journée
+
+### Mauves-sur-Loire
+
+Les guinguettes de Sainte-Luce-sur-Loire et de Mauves, idéal en famille.
+
+Distance
+:   17,5 km
+
+Durée conseillée
+:   Demi-journée
+
+Retour
+:   Retour par la levée de la Divatte ou en TER
+
+[Réserver mes vélos (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Toutes les idées de balades](https://www.bikentour.com/fr/idees-de-balades)
+
+Balade à la journée
+
+### Le Pellerin par la rive sud
+
+Trentemoult, Rezé, puis les marais du sud de l'estuaire jusqu'au port du Pellerin.
+
+Distance
+:   24 km
+
+Durée conseillée
+:   Journée
+
+Retour
+:   Retour à vélo ou par le bac vers Couëron
+
+[Réserver mes vélos (nouvel onglet)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Toutes les idées de balades](https://www.bikentour.com/fr/idees-de-balades)
+
 **Annulation gratuite**Jusqu'à 48 h avant le départ
 
 **Aller simple sur demande**Vous laissez le vélo à l'arrivée (sur devis)
@@ -385,7 +539,7 @@ Adresse
 :   27 quai de Versailles, 44000 Nantes (au bord de l'Erdre, tram ligne 2, arrêt Saint-Mihiel)
 
 Ouverture
-:   Avril à octobre, du mardi au dimanche (tous les jours en juillet-août), 9h30-12h et 14h-18h30
+:   Avril à octobre, 7 jours sur 7, 9h30-12h et 14h-18h30
 
 Vélos
 :   Électriques, de voyage, gravel, de ville et enfants
@@ -394,7 +548,7 @@ Itinéraires
 :   Loire à Vélo, Vélodyssée, Régalante, Traversée bretonne, Canal de Nantes à Brest, Vignoble nantais
 
 Aller simple
-:   Oui (option One Way)
+:   Oui : option One Way (vous laissez le vélo à l'arrivée) ou retour en train avec votre vélo
 
 Langues
 :   Accueil en français et en anglais

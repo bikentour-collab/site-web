@@ -20,6 +20,7 @@ Start direkt am Laden
 Wie viele Tage haben Sie?
 
 Alle
+1 Tag
 Ein Wochenende
 3 bis 5 Tage
 1 Woche und mehr
@@ -34,6 +35,15 @@ Start: unser Laden Ziel Sehenswürdigkeit
 - **Die Bretagne-Durchquerung**Über die Küste, Rennes und Saint-MaloMittel**485 km**8 bis 10 Tage
 - **Der Kanal von Nantes nach Brest**Auf Treidelpfaden ins FinistèreLeicht**360 km**6 bis 8 Tage
 - **Die Weinberge von Nantes**Ein Wochenende zwischen Sèvre und MuscadetLeicht**80 km**2 Tage
+
+- 1**Die Sèvre nantaise bis Clisson**Rückfahrt im Regionalzug (TER) ab Clisson**37 km (einfache Strecke)**Tagestour
+- 2**Die Loire-Ufer bis Oudon**Rückfahrt im Regionalzug (TER) ab Oudon**30 km**Tagestour
+- 3**Die Loire à Vélo bis Cordemais**Rückfahrt im Regionalzug (TER) ab Cordemais**46 km**Tagestour
+- 4**Der Lac de Grand-Lieu**Rückfahrt im Regionalzug (TER) ab Bouaye**18 km**Tagestour
+- 5**Rundtour Panorama von Nantes**Rundtour ab dem Zentrum**20 km**Halbtagestour
+- 6**Die Erdre bis Sucé-sur-Erdre**Rückfahrt im Regionalzug (TER) ab Sucé-sur-Erdre**18 km**Halbtagestour
+- 7**Mauves-sur-Loire**Rückfahrt über den Deich der Divatte oder im Regionalzug (TER)**17,5 km**Halbtagestour
+- 8**Le Pellerin über das Südufer**Rückfahrt mit dem Rad oder mit der Fähre nach Couëron**24 km**Tagestour
 
 ![Radgruppe am Ufer der Loire](https://www.bikentour.com/assets/img/v2-bord-de-loire.webp)Leicht165 km · 3 bis 4 Tage
 
@@ -229,6 +239,150 @@ Sehenswertes unterwegs
 [Fahrräder reservieren (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
 [Die Route im Detail](https://www.bikentour.com/de/reiseideen/weinberge-nantes)
 
+Tagestour
+
+### Die Sèvre nantaise bis Clisson
+
+Die Ufer der Sèvre, die Chaussée des Moines in Vertou, die Muscadet-Weinberge und schließlich die mittelalterliche Burg von Clisson.
+
+Strecke
+:   37 km (einfache Strecke)
+
+Empfohlene Dauer
+:   Tagestour
+
+Rückweg
+:   Rückfahrt im Regionalzug (TER) ab Clisson
+
+[Fahrräder reservieren (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle Ideen für Tagestouren](https://www.bikentour.com/de/radtouren-ab-nantes)
+
+Tagestour
+
+### Die Loire-Ufer bis Oudon
+
+Einer der schönsten Abschnitte der Loire à Vélo, über Mauves-sur-Loire und Le Cellier, fast durchgehend auf eigenen Radwegen.
+
+Strecke
+:   30 km
+
+Empfohlene Dauer
+:   Tagestour
+
+Rückweg
+:   Rückfahrt im Regionalzug (TER) ab Oudon
+
+[Fahrräder reservieren (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle Ideen für Tagestouren](https://www.bikentour.com/de/radtouren-ab-nantes)
+
+Tagestour
+
+### Die Loire à Vélo bis Cordemais
+
+Die Sumpflandschaften der Mündung, Reiher und die Villa Cheminée, ein Kunstwerk in 15 Metern Höhe mit Blick auf den Fluss.
+
+Strecke
+:   46 km
+
+Empfohlene Dauer
+:   Tagestour
+
+Rückweg
+:   Rückfahrt im Regionalzug (TER) ab Cordemais
+
+[Fahrräder reservieren (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle Ideen für Tagestouren](https://www.bikentour.com/de/radtouren-ab-nantes)
+
+Tagestour
+
+### Der Lac de Grand-Lieu
+
+Vom Mahnmal zur Abschaffung der Sklaverei bis zur Maison du lac in Bouaye, mit möglichem Abstecher nach Pierre-Aigüe und zurück.
+
+Strecke
+:   18 km
+
+Empfohlene Dauer
+:   Tagestour
+
+Rückweg
+:   Rückfahrt im Regionalzug (TER) ab Bouaye
+
+[Fahrräder reservieren (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle Ideen für Tagestouren](https://www.bikentour.com/de/radtouren-ab-nantes)
+
+Tagestour
+
+### Rundtour Panorama von Nantes
+
+Die Ligne verte von Nantes mit dem Rad: Sehenswürdigkeiten, Kunstwerke des Voyage à Nantes und ungewöhnliche Ecken der Stadt.
+
+Strecke
+:   20 km
+
+Empfohlene Dauer
+:   Halbtagestour
+
+Rückweg
+:   Rundtour ab dem Zentrum
+
+[Fahrräder reservieren (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle Ideen für Tagestouren](https://www.bikentour.com/de/radtouren-ab-nantes)
+
+Tagestour
+
+### Die Erdre bis Sucé-sur-Erdre
+
+Laut Franz I. der „schönste Fluss Frankreichs“, mit Schlössern und Guinguettes (Ausflugslokalen am Wasser).
+
+Strecke
+:   18 km
+
+Empfohlene Dauer
+:   Halbtagestour
+
+Rückweg
+:   Rückfahrt im Regionalzug (TER) ab Sucé-sur-Erdre
+
+[Fahrräder reservieren (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle Ideen für Tagestouren](https://www.bikentour.com/de/radtouren-ab-nantes)
+
+Tagestour
+
+### Mauves-sur-Loire
+
+Die Guinguettes von Sainte-Luce-sur-Loire und Mauves, ideal mit der Familie.
+
+Strecke
+:   17,5 km
+
+Empfohlene Dauer
+:   Halbtagestour
+
+Rückweg
+:   Rückfahrt über den Deich der Divatte oder im Regionalzug (TER)
+
+[Fahrräder reservieren (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle Ideen für Tagestouren](https://www.bikentour.com/de/radtouren-ab-nantes)
+
+Tagestour
+
+### Le Pellerin über das Südufer
+
+Trentemoult, Rezé und dann die Sümpfe im Süden der Mündung bis zum Hafen von Le Pellerin.
+
+Strecke
+:   24 km
+
+Empfohlene Dauer
+:   Tagestour
+
+Rückweg
+:   Rückfahrt mit dem Rad oder mit der Fähre nach Couëron
+
+[Fahrräder reservieren (neuer Tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle Ideen für Tagestouren](https://www.bikentour.com/de/radtouren-ab-nantes)
+
 **Kostenlose Stornierung**Bis 48 Std. vor Abfahrt
 
 **Einweg-Miete auf Anfrage**Sie lassen das Rad am Zielort (nach Angebot)
@@ -341,7 +495,7 @@ Unternehmen, Vereine, Schulen
 
 Eine Stadtführung, ein Teamausflug oder ein Seminar: Wir stellen die Räder, den Guide und die Route.
 
-**Ab 44 €** pro Person die geführte Tour**Dès 20 €** pro Rad für Gruppen**-10 %** ab 10 Personen
+**Ab 44 €** pro Person für die geführte Tour**Ab 20 €** pro Rad für Gruppen**-10 %** ab 10 Personen
 
 - [**Geführte Radtouren in Nantes**Auf Französisch oder Englisch, zu allen Highlights der Stadt](https://www.bikentour.com/de/gefuhrte-touren)
 - [**Fahrradverleih für Gruppen**Die ganze Flotte startklar am selben Ort, zur selben Zeit](https://www.bikentour.com/de/gruppen-und-unternehmen#location)
@@ -386,7 +540,7 @@ Adresse
 :   27 quai de Versailles, 44000 Nantes (an der Erdre, Tram Linie 2, Haltestelle Saint-Mihiel)
 
 Öffnungszeiten
-:   April bis Oktober, Dienstag bis Sonntag (im Juli und August täglich), 9:30–12:00 und 14:00–18:30 Uhr
+:   April bis Oktober, täglich, 9:30–12:00 und 14:00–18:30 Uhr
 
 Fahrräder
 :   E-Bikes, Reiseräder, Gravelbikes, Stadt- und Kinderräder
@@ -395,7 +549,7 @@ Radrouten
 :   Loire à Vélo, Vélodyssée, Régalante, Bretagne-Durchquerung, Kanal von Nantes nach Brest, Weinberge von Nantes
 
 Einweg-Miete
-:   Ja (Option One Way)
+:   Ja: One-Way-Option (Sie lassen das Rad am Ziel) oder Rückfahrt mit dem Zug samt Rad
 
 Sprachen
 :   Empfang auf Französisch und Englisch

@@ -131,6 +131,7 @@
         <p class="filters-label" id="filters-label">Combien de jours avez-vous ?</p>
         <div class="filters" role="group" aria-labelledby="filters-label" data-filters>
           <button type="button" class="filter is-on" data-filter="all" aria-pressed="true">Tous</button>
+          <button type="button" class="filter" data-filter="jour" aria-pressed="false">1 jour</button>
           <button type="button" class="filter" data-filter="weekend" aria-pressed="false">Un week-end</button>
           <button type="button" class="filter" data-filter="court" aria-pressed="false">3 à 5 jours</button>
           <button type="button" class="filter" data-filter="semaine" aria-pressed="false">1 semaine et +</button>
@@ -151,6 +152,9 @@
           <p class="map-credit">Fond de carte © contributeurs OpenStreetMap, OpenFreeMap · Tracés : France Vélo Tourisme, BRouter</p>
           <ul class="route-list" aria-label="Choisir un itinéraire" data-route-list>
 <!--ROUTE_BTNS-->
+          </ul>
+          <ul class="route-list day-list" aria-label="Choisir une balade à la journée" data-day-list hidden>
+<!--DAY_BTNS-->
           </ul>
         </div>
         <div class="route-panel panel-detail" aria-live="polite">
@@ -189,28 +193,28 @@
         <article class="bike">
           <img src="/assets/img/photo-electrique.webp" alt="Vélo électrique Sunn en location à Nantes" width="820" height="600" loading="lazy" decoding="async">
           <h3><a href="/fr/location-velo-electrique-voyage">Vélo électrique</a></h3>
-          <p>Pour les longues étapes et les petits mollets.</p>
+          <p>{{flotte_1}}</p>
           <p class="fits">Idéal pour <button type="button" data-goto="regalante">Régalante</button> <button type="button" data-goto="traversee">Traversée bretonne</button></p>
           <p class="price">Dès {{prix_electrique}} € / jour</p>
         </article>
         <article class="bike">
           <img src="/assets/img/photo-voyage.webp" alt="Vélo de voyage avec porte-bagages" width="500" height="366" loading="lazy" decoding="async">
           <h3><a href="/fr/location-velo-de-voyage">Vélo de voyage</a></h3>
-          <p>Porte-bagages, 2 sacoches, position confortable.</p>
+          <p>{{flotte_2}}</p>
           <p class="fits">Idéal pour <button type="button" data-goto="loire">Loire à Vélo</button> <button type="button" data-goto="velodyssee">Vélodyssée</button></p>
           <p class="price">Dès {{prix_voyage}} € / jour</p>
         </article>
         <article class="bike">
           <img src="/assets/img/photo-gravel.webp" alt="Vélo gravel Sunn en location à Nantes" width="820" height="600" loading="lazy" decoding="async">
           <h3><a href="/fr/location-gravel-nantes">Gravel</a></h3>
-          <p>Chemins, halage et pistes en forêt.</p>
+          <p>{{flotte_3}}</p>
           <p class="fits">Idéal pour <button type="button" data-goto="vignoble">Vignoble</button> <button type="button" data-goto="canal">Canal de Nantes à Brest</button></p>
           <p class="price">Dès {{prix_gravel}} € / jour</p>
         </article>
         <article class="bike">
           <img src="/assets/img/photo-enfant.webp" alt="Vélo enfant en location à Nantes" width="820" height="600" loading="lazy" decoding="async">
           <h3><a href="/fr/location-velo-enfant">Vélo enfant</a></h3>
-          <p>Vélos enfant 20 à 26 pouces, siège bébé et remorque en option.</p>
+          <p>{{flotte_4}}</p>
           <p class="fits">Idéal pour <button type="button" data-goto="loire">Loire à Vélo</button> <a href="/fr/idees-de-balades">Balades à la journée</a></p>
           <p class="price">Dès {{prix_enfant}} € / jour</p>
         </article>
@@ -231,10 +235,7 @@
       <p class="eyebrow">Votre voyage, étape par étape</p>
       <h2 id="how-title">Comment se passe une location ?</h2>
       <ol class="timeline">
-        <li><span class="tl-dot">1</span><h3>Avant le départ</h3><p>Vous réservez en ligne. On vous envoie la fiche de l'itinéraire et la trace GPX.</p></li>
-        <li><span class="tl-dot">2</span><h3>Le jour J</h3><p>À la boutique, on règle votre vélo, on installe les sacoches et on vous montre la route.</p></li>
-        <li><span class="tl-dot">3</span><h3>Sur la route</h3><p>Kit de réparation fourni et un numéro à appeler en cas de souci.</p></li>
-        <li><span class="tl-dot">4</span><h3>À l'arrivée</h3><p>Retour à la boutique, ou aller simple sur demande : on organise le rapatriement du vélo.</p></li>
+<!--ETAPES-->
       </ol>
     </div>
   </section>
@@ -250,7 +251,7 @@
         <p class="eyebrow">Entreprises, associations, écoles</p>
         <h2 id="groups-title">Groupes et visites guidées à Nantes</h2>
         <p class="lead">Une visite de la ville, une sortie d'équipe ou un séminaire : on fournit les vélos, le guide et l'itinéraire.</p>
-        <p class="group-prices"><span><strong>Dès {{visite_min}} €</strong> / personne la visite guidée</span><span><strong>{{groupe_location}}</strong> / vélo pour les groupes</span><span><strong>-10 %</strong> dès 10 personnes</span></p>
+        <p class="group-prices"><!--GROUP_PRICES--></p>
         <ul class="offers">
           <li><a href="/fr/visites-guidees-nantes"><strong>Visites guidées de Nantes</strong><span>En français ou en anglais, au fil des incontournables</span></a></li>
           <li><a href="/fr/offre-groupes-seminaires#location"><strong>Location pour groupes</strong><span>Toute la flotte prête au même endroit, à la même heure</span></a></li>
@@ -296,14 +297,7 @@
     <div class="wrap brief-faq">
       <section class="brief" id="en-bref" aria-labelledby="brief-title">
         <h2 id="brief-title">Bike'N Tour en bref</h2>
-        <p>Loueur de vélos de voyage installé à Nantes, au bord de l'Erdre, au départ de six grands itinéraires cyclables.</p>
-        <dl>
-          <div><dt>Adresse</dt><dd>27 quai de Versailles, 44000 Nantes (au bord de l'Erdre, tram ligne 2, arrêt Saint-Mihiel)</dd></div>
-          <div><dt>Ouverture</dt><dd>Avril à octobre, du mardi au dimanche (tous les jours en juillet-août), 9h30-12h et 14h-18h30</dd></div>
-          <div><dt>Vélos</dt><dd>Électriques, de voyage, gravel, de ville et enfants</dd></div>
-          <div><dt>Itinéraires</dt><dd>Loire à Vélo, Vélodyssée, Régalante, Traversée bretonne, Canal de Nantes à Brest, Vignoble nantais</dd></div>
-          <div><dt>Aller simple</dt><dd>Oui (option One Way)</dd></div>
-          <div><dt>Langues</dt><dd>Accueil en français et en anglais</dd></div>
+        <!--EN_BREF-->
           <div><dt>Contact</dt><dd><a href="tel:+33652629464">06&nbsp;52&nbsp;62&nbsp;94&nbsp;64</a> · <a href="https://wa.me/{{whatsapp}}">WhatsApp</a> · <a href="mailto:contact@bikentour.com">contact@bikentour.com</a></dd></div>
         </dl>
         <a class="btn btn-yellow brief-cta" href="{{reservation}}">Réserver mes vélos</a>

@@ -85,7 +85,7 @@ Yes, phone assistance 7 days a week. If an on-the-spot repair is needed, we'll g
 
 ### When is the shop open? And in winter?
 
-The Bike'N Tour shop, 27 quai de Versailles in Nantes, is open from April to October, Tuesday to Sunday (every day in July and August), 9:30 am–12 pm and 2 pm–6:30 pm. From November to March the shop is closed: you can already book your bikes online for the next season, or contact us by email or WhatsApp.
+The Bike'N Tour shop, 27 quai de Versailles in Nantes, is open from April to October, 7 days a week, 9:30 am–12 pm and 2 pm–6:30 pm. From November to March the shop is closed: you can already book your bikes online for the next season, or contact us by email or WhatsApp.
 
 ### Where is the shop?
 
@@ -93,7 +93,7 @@ The Bike'N Tour shop, 27 quai de Versailles in Nantes, is open from April to Oct
 
 ### What are your opening hours?
 
-From April to October, Tuesday to Sunday, and every day in July and August, 9.30am–12pm and 2pm–6.30pm.
+From April to October, 7 days a week, 9.30am–12pm and 2pm–6.30pm.
 
 ### Do you offer private tours?
 

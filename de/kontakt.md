@@ -10,9 +10,9 @@ Kontakt
 
 Eine Frage zur Miete, zu einer Route, einer Führung oder einer Gruppe? Schreiben Sie uns oder rufen Sie an: Wir antworten schnell, in der Saison meist noch am selben Tag.
 
-**Kurz gesagt.** Bike'N Tour ist ein Verleih für Reiseräder, E-Bikes und Gravelbikes am 27 quai de Versailles, 44000 Nantes, an der Erdre (Tram Linie 2, Haltestelle Saint-Mihiel). Geöffnet von April bis Oktober, Dienstag bis Sonntag, im Juli und August täglich, 9:30–12:00 und 14:00–18:30 Uhr. Kontakt: 06 52 62 94 64, contact@bikentour.com.
+**Kurz gesagt.** Bike'N Tour ist ein Verleih für Reiseräder, E-Bikes und Gravelbikes am 27 quai de Versailles, 44000 Nantes, an der Erdre (Tram Linie 2, Haltestelle Saint-Mihiel). Geöffnet von April bis Oktober, täglich, 9:30–12:00 und 14:00–18:30 Uhr. Kontakt: 06 52 62 94 64, contact@bikentour.com.
 
-Aktualisiert am 24. November 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Aktualisiert am 2. Dezember 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 Der Laden
 
@@ -26,8 +26,7 @@ Straßenbahnlinie 2, Haltestelle Saint-Mihiel, nur wenige Schritte entfernt
 
 Öffnungszeiten
 
-April bis Oktober, Dienstag bis Sonntag  
-Im Juli und August täglich  
+April bis Oktober, täglich  
 **9:30–12:00 · 14:00–18:30 Uhr**
 
 Direkter Kontakt

@@ -83,5 +83,66 @@
       "question": "Zijn buitenlandse reizigers welkom?",
       "reponse": "Ja. Ons team spreekt Frans en Engels, en deze website is beschikbaar in het Nederlands, Engels, Duits en Spaans. De winkel ligt op zo'n tien minuten met de tram of de fiets van het station van Nantes."
     }
-  ]
+  ],
+  "flotte": [
+    {
+      "texte": "Voor lange etappes en minder getrainde kuiten."
+    },
+    {
+      "texte": "Bagagedrager, 2 fietstassen, comfortabele zithouding."
+    },
+    {
+      "texte": "Onverharde paden, jaagpaden en bospaden."
+    },
+    {
+      "texte": "Kinderfietsen van 20 tot 26 inch, kinderzitje en fietskar optioneel."
+    }
+  ],
+  "etapes": [
+    {
+      "titre": "Vóór vertrek",
+      "texte": "Je reserveert online. Wij sturen je de routekaart en de GPX-track."
+    },
+    {
+      "titre": "De grote dag",
+      "texte": "In de winkel stellen we je fiets af, monteren we de fietstassen en wijzen we je de weg."
+    },
+    {
+      "titre": "Onderweg",
+      "texte": "Reparatieset inbegrepen en een nummer dat je kunt bellen als er iets is."
+    },
+    {
+      "titre": "Bij aankomst",
+      "texte": "Terug naar de winkel, of enkele reis op aanvraag: wij regelen het terughalen van de fiets."
+    }
+  ],
+  "en_bref": {
+    "intro": "Verhuurder van reisfietsen in Nantes, aan de Erdre, aan het begin van zes grote fietsroutes.",
+    "lignes": [
+      {
+        "libelle": "Adres",
+        "texte": "27 quai de Versailles, 44000 Nantes (aan de Erdre, tram lijn 2, halte Saint-Mihiel)"
+      },
+      {
+        "libelle": "Openingstijden",
+        "texte": "April tot oktober, 7 dagen per week, 9.30–12.00 uur en 14.00–18.30 uur"
+      },
+      {
+        "libelle": "Fietsen",
+        "texte": "E-bikes, trekkingfietsen, gravelbikes, stadsfietsen en kinderfietsen"
+      },
+      {
+        "libelle": "Routes",
+        "texte": "Loire à Vélo, Vélodyssée, Régalante, Bretagne-oversteek, Kanaal van Nantes naar Brest, Wijngaarden van Nantes"
+      },
+      {
+        "libelle": "Enkele reis",
+        "texte": "Ja: One Way-optie (u laat de fiets achter op uw bestemming) of terug met de trein met uw fiets"
+      },
+      {
+        "libelle": "Talen",
+        "texte": "Ontvangst in het Frans en Engels"
+      }
+    ]
+  }
 }

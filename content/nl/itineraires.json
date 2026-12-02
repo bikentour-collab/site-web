@@ -4,7 +4,6 @@
       "name": "La Loire à Vélo",
       "short": "Naar Angers en Saumur",
       "desc": "De bekendste fietsroute van Frankrijk volgt vanuit Nantes de Loire stroomopwaarts: kastelen, wijngaarden en dorpjes aan de rivier, op een vlak en uitstekend bewegwijzerd traject. Perfect voor een eerste fietsreis, met het gezin of met vrienden.",
-      "img": "/assets/img/v2-bord-de-loire.webp",
       "alt": "Groep fietsers aan de oever van de Loire",
       "galerie": [
         {
@@ -15,8 +14,6 @@
       "dist": "≈ 165 km tot Saumur",
       "km": "165 km",
       "days": "3 tot 4 dagen",
-      "level": "Facile",
-      "oneway": true,
       "steps": [
         "Nantes",
         "Ancenis",
@@ -97,24 +94,17 @@
           }
         ]
       },
-      "id": "loire",
-      "color": "loire",
-      "url": "/fr/itineraires-velo-depart-nantes/loire-a-velo",
-      "dur": "court semaine",
       "bike": "Trekkingfiets of e-bike"
     },
     {
       "name": "La Vélodyssée",
       "short": "Naar de oceaan en de Vendée",
       "desc": "Vanuit Nantes bereikt de Vélodyssée de oceaan via het Pays de Retz en volgt daarna de kust van de Vendée: moerassen, stranden en fietspaden door dennenbossen, met de zeewind er gratis bij.",
-      "img": "/assets/img/photo-sacoches.webp",
       "alt": "Reizigers met hun fietstassen op een landweg",
       "galerie": [],
       "dist": "≈ 240 km tot Les Sables-d'Olonne",
       "km": "240 km",
       "days": "4 tot 5 dagen",
-      "level": "Facile",
-      "oneway": true,
       "steps": [
         "Nantes",
         "Pornic",
@@ -195,24 +185,17 @@
           }
         ]
       },
-      "id": "velodyssee",
-      "color": "velodyssee",
-      "url": "/fr/itineraires-velo-depart-nantes/velodyssee",
-      "dur": "court semaine",
       "bike": "Trekkingfiets of e-bike"
     },
     {
       "name": "La Régalante",
       "short": "Tot aan de Mont-Saint-Michel",
       "desc": "De nieuwe fietsroute die Nantes via het binnenland met de Mont-Saint-Michel verbindt: vrijliggende fietspaden, karakteristieke stadjes zoals Châteaubriant, Vitré en Fougères, en heel weinig hoogteverschil.",
-      "img": "/assets/img/v2-chemin-foret.webp",
       "alt": "Drie fietsreizigers op een bospad",
       "galerie": [],
       "dist": "275 km tot de Mont-Saint-Michel",
       "km": "275 km",
       "days": "9 etappes",
-      "level": "Facile",
-      "oneway": true,
       "steps": [
         "Nantes",
         "Châteaubriant",
@@ -291,24 +274,17 @@
           }
         ]
       },
-      "id": "regalante",
-      "color": "regalante",
-      "url": "/fr/itineraires-velo-depart-nantes/regalante",
-      "dur": "semaine",
       "bike": "Trekkingfiets of e-bike"
     },
     {
       "name": "De Bretagne-oversteek",
       "short": "Langs de kust, Rennes en Saint-Malo",
       "desc": "De grote reis naar de Mont-Saint-Michel: het estuarium en Guérande, de Vilaine tot Redon, Rennes, dan het dal van de Rance, Dinan en de Côte d'Émeraude.",
-      "img": "/assets/img/v2-cycliste-vignes.webp",
       "alt": "Fietser op een e-bike op een landweggetje",
       "galerie": [],
       "dist": "485 km tot de Mont-Saint-Michel",
       "km": "485 km",
       "days": "8 tot 10 dagen",
-      "level": "Modéré",
-      "oneway": true,
       "steps": [
         "Nantes",
         "Saint-Nazaire",
@@ -390,24 +366,17 @@
           }
         ]
       },
-      "id": "traversee",
-      "color": "traversee",
-      "url": "/fr/itineraires-velo-depart-nantes/traversee-bretonne",
-      "dur": "semaine",
       "bike": "Trekkingfiets of e-bike"
     },
     {
       "name": "Het kanaal van Nantes naar Brest",
       "short": "Over jaagpaden naar de Finistère",
       "desc": "Sluizen, sluiswachtershuisjes en vlakke jaagpaden: het kanaal doorkruist het Bretonse binnenland van Nantes tot de Finistère. Je kunt ook een deel fietsen, tot Redon of Josselin.",
-      "img": "/assets/img/v2-depart-boutique.webp",
       "alt": "Twee reizigers vertrekken op de fiets vanuit het centrum van Nantes",
       "galerie": [],
       "dist": "≈ 360 km tot Châteaulin",
       "km": "360 km",
       "days": "6 tot 8 dagen",
-      "level": "Facile",
-      "oneway": true,
       "steps": [
         "Nantes",
         "Nort-sur-Erdre",
@@ -492,24 +461,17 @@
           }
         ]
       },
-      "id": "canal",
-      "color": "canal",
-      "url": "/fr/itineraires-velo-depart-nantes/canal-nantes-brest",
-      "dur": "court semaine",
       "bike": "Trekkingfiets of gravelbike"
     },
     {
       "name": "De wijngaarden van Nantes",
       "short": "Een weekend tussen Sèvre en Muscadet",
       "desc": "Het ideale weekend vlak bij Nantes: de Muscadet-hellingen, de Sèvre nantaise en Clisson, met zijn kasteel en Italiaanse sfeer. Smalle wegen en paden, perfect voor de gravelbike.",
-      "img": "/assets/img/v2-vignoble-nantais.webp",
       "alt": "Fietsers op een smalle weg door de wijngaarden van Nantes",
       "galerie": [],
       "dist": "≈ 80 km rondrit",
       "km": "80 km",
       "days": "2 dagen",
-      "level": "Facile",
-      "oneway": false,
       "steps": [
         "Nantes",
         "Vertou",
@@ -575,10 +537,6 @@
           }
         ]
       },
-      "id": "vignoble",
-      "color": "vignoble",
-      "url": "/fr/itineraires-velo-depart-nantes/vignoble-nantais",
-      "dur": "weekend",
       "bike": "Gravelbike of e-bike"
     }
   ]

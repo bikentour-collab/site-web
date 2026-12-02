@@ -87,5 +87,70 @@
       "question": "Accueillez-vous les voyageurs étrangers ?",
       "reponse": "Oui. L'équipe accueille en français, en anglais et espagnol, et le site existe en français, anglais, néerlandais, allemand et espagnol. La boutique est à une dizaine de minutes de la gare de Nantes, en tram ou à vélo."
     }
-  ]
+  ],
+  "flotte": [
+    {
+      "texte": "Pour les longues étapes et les petits mollets.",
+      "velo": "electrique"
+    },
+    {
+      "texte": "Porte-bagages, 2 sacoches, position confortable.",
+      "velo": "voyage"
+    },
+    {
+      "texte": "Chemins, halage et pistes en forêt.",
+      "velo": "gravel"
+    },
+    {
+      "texte": "Vélos enfant 20 à 26 pouces, siège bébé et remorque en option.",
+      "velo": "enfant"
+    }
+  ],
+  "etapes": [
+    {
+      "titre": "Avant le départ",
+      "texte": "Vous réservez en ligne. On vous envoie la fiche de l'itinéraire et la trace GPX."
+    },
+    {
+      "titre": "Le jour J",
+      "texte": "À la boutique, on règle votre vélo, on installe les sacoches et on vous montre la route."
+    },
+    {
+      "titre": "Sur la route",
+      "texte": "Kit de réparation fourni et un numéro à appeler en cas de souci."
+    },
+    {
+      "titre": "À l'arrivée",
+      "texte": "Retour à la boutique, ou aller simple sur demande : on organise le rapatriement du vélo."
+    }
+  ],
+  "en_bref": {
+    "intro": "Loueur de vélos de voyage installé à Nantes, au bord de l'Erdre, au départ de six grands itinéraires cyclables.",
+    "lignes": [
+      {
+        "libelle": "Adresse",
+        "texte": "27 quai de Versailles, 44000 Nantes (au bord de l'Erdre, tram ligne 2, arrêt Saint-Mihiel)"
+      },
+      {
+        "libelle": "Ouverture",
+        "texte": "Avril à octobre, 7 jours sur 7, 9h30-12h et 14h-18h30"
+      },
+      {
+        "libelle": "Vélos",
+        "texte": "Électriques, de voyage, gravel, de ville et enfants"
+      },
+      {
+        "libelle": "Itinéraires",
+        "texte": "Loire à Vélo, Vélodyssée, Régalante, Traversée bretonne, Canal de Nantes à Brest, Vignoble nantais"
+      },
+      {
+        "libelle": "Aller simple",
+        "texte": "Oui : option One Way (vous laissez le vélo à l'arrivée) ou retour en train avec votre vélo"
+      },
+      {
+        "libelle": "Langues",
+        "texte": "Accueil en français et en anglais"
+      }
+    ]
+  }
 }

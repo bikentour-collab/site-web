@@ -70,4 +70,28 @@ def map_svg(lang='fr'):
         if p.get('article') and lang == 'fr':
             inner = f'<a href="/post/{p["article"]}">{inner}</a>'
         out.append(f'<g class="poi" data-routes="{" ".join(p["routes"])}">{inner}</g>')
+    # balades à la journée (filtre « 1 jour ») : un repère numéroté au point d'arrivée
+    pins = []
+    for i, b in day_balades():
+        x, y = project(float(b['lon']), float(b['lat']))
+        name = _html.escape(b['name'])
+        pins.append(f'<g class="day-pin" data-day="{i}"><title>{name}</title><circle class="dp-halo" cx="{x:.1f}" cy="{y:.1f}" r="15"/>'
+                    f'<circle class="dp-dot" cx="{x:.1f}" cy="{y:.1f}" r="10"/><text class="dp-num" x="{x:.1f}" y="{y:.1f}">{len(pins) + 1}</text></g>')
+    svg = svg.replace('<g class="rider"', '<g class="day-pins">' + ''.join(pins) + '</g>\n<g class="rider"', 1)
     return svg.replace('<g class="rider"', '<g class="pois">' + ''.join(out) + '</g>\n<g class="rider"', 1)
+
+
+def day_balades():
+    """Balades d'une journée ou moins qui ont un point d'arrivée (content/<langue>/balades.json, coordonnées en français)."""
+    fr = _json.load(open(_os.path.join(_os.path.dirname(__file__), '..', 'content', 'fr', 'balades.json'), encoding='utf-8'))['balades']
+    out = []
+    for i, b in enumerate(load('balades.json')['balades']):
+        f = fr[i] if i < len(fr) else {}
+        if 'week' in (f.get('time') or '').lower():
+            continue
+        try:
+            float(f['lat']); float(f['lon'])
+        except (KeyError, TypeError, ValueError):
+            continue
+        out.append((i, dict(b, lat=f['lat'], lon=f['lon'])))
+    return out

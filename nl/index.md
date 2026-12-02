@@ -20,6 +20,7 @@ Vertrek vanaf de winkel
 Hoeveel dagen heb je?
 
 Alle
+1 dag
 Een weekend
 3 tot 5 dagen
 1 week en langer
@@ -34,6 +35,15 @@ Start: de winkel Finish Bezienswaardigheid
 - **De Bretagne-oversteek**Langs de kust, Rennes en Saint-MaloGemiddeld**485 km**8 tot 10 dagen
 - **Het kanaal van Nantes naar Brest**Over jaagpaden naar de FinistèreMakkelijk**360 km**6 tot 8 dagen
 - **De wijngaarden van Nantes**Een weekend tussen Sèvre en MuscadetMakkelijk**80 km**2 dagen
+
+- 1**De Sèvre nantaise tot Clisson**Terug met de TER vanuit Clisson**37 km (enkele reis)**Hele dag
+- 2**De Loireoevers tot Oudon**Terug met de TER vanuit Oudon**30 km**Hele dag
+- 3**De Loire à Vélo tot Cordemais**Terug met de TER vanuit Cordemais**46 km**Hele dag
+- 4**Het meer van Grand-Lieu**Terug met de TER vanuit Bouaye**18 km**Hele dag
+- 5**Het panorama van Nantes**Rondrit vanuit het centrum**20 km**Halve dag
+- 6**De Erdre tot Sucé-sur-Erdre**Terug met de TER vanuit Sucé-sur-Erdre**18 km**Halve dag
+- 7**Mauves-sur-Loire**Terug over de dijk van de Divatte of met de TER**17,5 km**Halve dag
+- 8**Le Pellerin via de zuidoever**Terug op de fiets of met het veer naar Couëron**24 km**Hele dag
 
 ![Groep fietsers aan de oever van de Loire](https://www.bikentour.com/assets/img/v2-bord-de-loire.webp)Makkelijk165 km · 3 tot 4 dagen
 
@@ -229,6 +239,150 @@ Onderweg te zien
 [Fietsen reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
 [De route in detail](https://www.bikentour.com/nl/reisideeen/wijngaarden-nantes)
 
+Dagtocht
+
+### De Sèvre nantaise tot Clisson
+
+De oevers van de Sèvre, de Chaussée des Moines in Vertou, de Muscadet-wijngaarden en tot slot het middeleeuwse kasteel van Clisson.
+
+Afstand
+:   37 km (enkele reis)
+
+Aanbevolen duur
+:   Hele dag
+
+Terugreis
+:   Terug met de TER vanuit Clisson
+
+[Fietsen reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle ideeën voor dagtochten](https://www.bikentour.com/nl/fietstochten-vanuit-nantes)
+
+Dagtocht
+
+### De Loireoevers tot Oudon
+
+Een van de mooiste stukken van de Loire à Vélo, via Mauves-sur-Loire en Le Cellier, bijna helemaal over vrijliggende fietspaden.
+
+Afstand
+:   30 km
+
+Aanbevolen duur
+:   Hele dag
+
+Terugreis
+:   Terug met de TER vanuit Oudon
+
+[Fietsen reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle ideeën voor dagtochten](https://www.bikentour.com/nl/fietstochten-vanuit-nantes)
+
+Dagtocht
+
+### De Loire à Vélo tot Cordemais
+
+De moerassen van het estuarium, de reigers en de Villa Cheminée, een kunstwerk op 15 meter hoogte met uitzicht op de rivier.
+
+Afstand
+:   46 km
+
+Aanbevolen duur
+:   Hele dag
+
+Terugreis
+:   Terug met de TER vanuit Cordemais
+
+[Fietsen reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle ideeën voor dagtochten](https://www.bikentour.com/nl/fietstochten-vanuit-nantes)
+
+Dagtocht
+
+### Het meer van Grand-Lieu
+
+Van het Gedenkteken voor de afschaffing van de slavernij naar de Maison du lac in Bouaye, met een mogelijke heen-en-terugrit naar Pierre-Aigüe.
+
+Afstand
+:   18 km
+
+Aanbevolen duur
+:   Hele dag
+
+Terugreis
+:   Terug met de TER vanuit Bouaye
+
+[Fietsen reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle ideeën voor dagtochten](https://www.bikentour.com/nl/fietstochten-vanuit-nantes)
+
+Dagtocht
+
+### Het panorama van Nantes
+
+De Groene Lijn van Nantes op de fiets: monumenten, kunstwerken van Le Voyage à Nantes en verrassende hoekjes van de stad.
+
+Afstand
+:   20 km
+
+Aanbevolen duur
+:   Halve dag
+
+Terugreis
+:   Rondrit vanuit het centrum
+
+[Fietsen reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle ideeën voor dagtochten](https://www.bikentour.com/nl/fietstochten-vanuit-nantes)
+
+Dagtocht
+
+### De Erdre tot Sucé-sur-Erdre
+
+De "mooiste rivier van Frankrijk" volgens Frans I, met haar kastelen en guinguettes.
+
+Afstand
+:   18 km
+
+Aanbevolen duur
+:   Halve dag
+
+Terugreis
+:   Terug met de TER vanuit Sucé-sur-Erdre
+
+[Fietsen reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle ideeën voor dagtochten](https://www.bikentour.com/nl/fietstochten-vanuit-nantes)
+
+Dagtocht
+
+### Mauves-sur-Loire
+
+De guinguettes, terrasjes aan het water, van Sainte-Luce-sur-Loire en Mauves: ideaal met het gezin.
+
+Afstand
+:   17,5 km
+
+Aanbevolen duur
+:   Halve dag
+
+Terugreis
+:   Terug over de dijk van de Divatte of met de TER
+
+[Fietsen reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle ideeën voor dagtochten](https://www.bikentour.com/nl/fietstochten-vanuit-nantes)
+
+Dagtocht
+
+### Le Pellerin via de zuidoever
+
+Trentemoult, Rezé en dan de moerassen ten zuiden van het estuarium tot de haven van Le Pellerin.
+
+Afstand
+:   24 km
+
+Aanbevolen duur
+:   Hele dag
+
+Terugreis
+:   Terug op de fiets of met het veer naar Couëron
+
+[Fietsen reserveren (nieuw tabblad)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Alle ideeën voor dagtochten](https://www.bikentour.com/nl/fietstochten-vanuit-nantes)
+
 **Gratis annuleren**Tot 48 uur voor vertrek
 
 **Enkele reis op aanvraag**Je laat de fiets achter op je eindbestemming (op offerte)
@@ -341,7 +495,7 @@ Bedrijven, verenigingen, scholen
 
 Een rondleiding door de stad, een teamuitje of een seminar: wij zorgen voor de fietsen, de gids en de route.
 
-**Vanaf € 44** per persoon voor de rondleiding**Dès 20 €** per fiets voor groepen**-10%** vanaf 10 personen
+**Vanaf € 44** per persoon voor de rondleiding**Vanaf 20 €** per fiets voor groepen**-10 %** vanaf 10 personen
 
 - [**Rondleidingen door Nantes**In het Frans of Engels, langs alle hoogtepunten](https://www.bikentour.com/nl/begeleide-wandelingen)
 - [**Verhuur voor groepen**De hele vloot klaar op dezelfde plek, op hetzelfde tijdstip](https://www.bikentour.com/nl/groepen-en-bedrijven#location)
@@ -386,7 +540,7 @@ Adres
 :   27 quai de Versailles, 44000 Nantes (aan de Erdre, tram lijn 2, halte Saint-Mihiel)
 
 Openingstijden
-:   April tot oktober, dinsdag tot en met zondag (in juli en augustus elke dag), 9.30–12.00 uur en 14.00–18.30 uur
+:   April tot oktober, 7 dagen per week, 9.30–12.00 uur en 14.00–18.30 uur
 
 Fietsen
 :   E-bikes, trekkingfietsen, gravelbikes, stadsfietsen en kinderfietsen
@@ -395,7 +549,7 @@ Routes
 :   Loire à Vélo, Vélodyssée, Régalante, Bretagne-oversteek, Kanaal van Nantes naar Brest, Wijngaarden van Nantes
 
 Enkele reis
-:   Ja (One Way-optie)
+:   Ja: One Way-optie (u laat de fiets achter op uw bestemming) of terug met de trein met uw fiets
 
 Talen
 :   Ontvangst in het Frans en Engels

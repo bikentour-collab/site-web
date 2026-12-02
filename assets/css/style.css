@@ -152,6 +152,7 @@ button { font-family: inherit; }
 .map-svg { display: block; width: 100%; height: 100%; --s: 1; cursor: grab; user-select: none; }
 .map-svg path { vector-effect: non-scaling-stroke; }
 .basemap { image-rendering: auto; }
+.basemap-detail { opacity: 0; transition: opacity .4s; pointer-events: none; }
 .map-ctrl { position: absolute; right: 14px; top: 14px; display: grid; background: var(--white); border-radius: 10px; box-shadow: 0 2px 8px rgba(42, 44, 79, .18); overflow: hidden; }
 .map-ctrl button { width: 38px; height: 38px; border: 0; background: var(--white); color: var(--navy); font: 600 20px/1 var(--font); cursor: pointer; }
 .map-ctrl button + button { border-top: 1px solid var(--line); }
@@ -967,3 +968,21 @@ table.data { width: 100%; border-collapse: collapse; font-size: 15px; background
 .acc-star-img img { object-fit: contain; padding: 6px; }
 @media (max-width: 640px) { .acc-star-img { border-right: 0; border-bottom: 1px solid var(--line); } }
 .acc-fig-illu { background: var(--paper); }
+
+/* Carte : filtre « 1 jour » (balades à la journée) */
+.day-pins { display: none; }
+.map-svg.is-jour .day-pins { display: inline; }
+.map-svg.is-jour .route, .map-svg.is-jour .pois, .map-svg.is-jour .rider, .map-svg.is-jour .pin-end { display: none; }
+.is-jour .map-reset { display: none; }
+.day-pin { cursor: pointer; }
+.dp-halo { fill: rgba(48, 51, 110, .16); }
+.dp-dot { fill: var(--navy); stroke: #FFFFFF; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.dp-num { font: 700 calc(12px * var(--s)) var(--font); fill: #FFFFFF; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.day-pin.is-active .dp-dot { fill: var(--yellow); }
+.day-pin.is-active .dp-num { fill: var(--navy); }
+.day-pin.is-active .dp-halo { fill: rgba(231, 193, 79, .35); }
+.day-num { flex: none; display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--navy); color: #FFFFFF; font-weight: 700; font-size: 13px; }
+.day-btn[aria-pressed="true"] .day-num { background: var(--yellow); color: var(--navy); }
+[data-day-list][hidden], [data-route-list][hidden] { display: none !important; }
+.day-card .rc-stats > div:last-child { grid-column: 1 / -1; }
+.day-pin.is-active .dp-dot { stroke-width: 3; }

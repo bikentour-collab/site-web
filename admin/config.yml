@@ -179,6 +179,73 @@ singletons:
       i18n: duplicate
     collapsed: false
     allow_reorder: false
+  - name: flotte
+    label: « Quel vélo pour quel itinéraire ? » · texte sous chaque vélo
+    label_singular: vélo
+    hint: Dans l'ordre affiché sur l'accueil (électrique, voyage, gravel, enfant). Une phrase courte. Pensez à traduire après une modification.
+    widget: list
+    i18n: true
+    allow_add: false
+    allow_remove: false
+    allow_reorder: false
+    collapsed: false
+    summary: '{{texte}}'
+    fields:
+    - name: velo
+      label: Vélo
+      widget: hidden
+      i18n: duplicate
+    - name: texte
+      label: Texte sous le vélo
+      widget: string
+      i18n: true
+  - name: etapes
+    label: « Votre voyage, étape par étape » · les 4 étapes
+    label_singular: étape
+    hint: Les 4 étapes de la location, dans l'ordre. Pensez à traduire après une modification.
+    widget: list
+    i18n: true
+    allow_add: false
+    allow_remove: false
+    allow_reorder: false
+    collapsed: true
+    summary: '{{titre}}'
+    fields:
+    - name: titre
+      label: Titre de l'étape
+      widget: string
+      i18n: true
+    - name: texte
+      label: Texte de l'étape
+      widget: text
+      i18n: true
+  - name: en_bref
+    label: « Bike'N Tour en bref » (avant la FAQ)
+    widget: object
+    i18n: true
+    collapsed: true
+    hint: Ces informations sont aussi lues par Google et les assistants IA. La ligne Contact est ajoutée automatiquement. Pensez à traduire après une modification.
+    fields:
+    - name: intro
+      label: Phrase d'introduction
+      widget: text
+      i18n: true
+    - name: lignes
+      label: Lignes (intitulé et texte)
+      label_singular: ligne
+      widget: list
+      i18n: true
+      collapsed: true
+      summary: '{{libelle}} : {{texte}}'
+      fields:
+      - name: libelle
+        label: Intitulé (ex. Ouverture)
+        widget: string
+        i18n: true
+      - name: texte
+        label: Texte
+        widget: string
+        i18n: true
   - name: avis_pages
     label: Avis sur les pages (vélos, itinéraires, accessoires, groupes)
     label_singular: avis
@@ -889,6 +956,19 @@ singletons:
       label: Retour
       widget: string
       i18n: true
+    - name: lat
+      label: Latitude du point d'arrivée (ex. 47.3478)
+      widget: number
+      value_type: float
+      required: false
+      i18n: duplicate
+      hint: 'Place la balade sur la carte de l''accueil (filtre « 1 jour »). Sur Google Maps : clic droit sur le lieu, puis cliquez sur les coordonnées pour les copier (le 1er nombre est la latitude, le 2e la longitude).'
+    - name: lon
+      label: Longitude du point d'arrivée (ex. -1.2853)
+      widget: number
+      value_type: float
+      required: false
+      i18n: duplicate
     i18n: true
     collapsed: true
     allow_reorder: false

@@ -48,7 +48,7 @@
   const initExplorer = (explorer) => {
     const svg = explorer.querySelector('.map-svg');
     const paths = explorer.querySelectorAll('.route');
-    const buttons = explorer.querySelectorAll('.route-btn');
+    const buttons = explorer.querySelectorAll('.route-btn[data-route]');
     const cards = explorer.querySelectorAll('[data-card]');
     const panelL = explorer.querySelector('.panel-intro');
     const panelR = explorer.querySelector('.panel-detail');
@@ -128,6 +128,7 @@
     const basemap = svg.querySelector('.basemap');
     // fond de carte chargé seulement à l'ouverture de la carte (ne ralentit pas le haut de page)
     if (basemap && basemap.dataset.src) { basemap.setAttribute('href', basemap.dataset.src); delete basemap.dataset.src; }
+    const detail = svg.querySelector('.basemap-detail');
     const EXT_W = +(svg.dataset.extent || '0 0 1000').split(' ')[2] || 1000;
     const setView = (v) => {
       view = v;
@@ -140,7 +141,12 @@
         const hd = basemap.dataset.hd; delete basemap.dataset.hd;
         const im = new Image(); im.onload = () => basemap.setAttribute('href', hd); im.src = hd;
       }
-      svg.querySelectorAll('.town circle, .poi circle').forEach((c) => {
+      // fond détaillé de l'agglomération nantaise, chargé quand on zoome fort
+      if (detail) {
+        if (detail.dataset.src && devicePixelRatio / s > 5) { detail.setAttribute('href', detail.dataset.src); delete detail.dataset.src; }
+        detail.style.opacity = devicePixelRatio / s > 4 ? '1' : '0';
+      }
+      svg.querySelectorAll('.town circle, .poi circle, .day-pin circle').forEach((c) => {
         if (!c.dataset.r) c.dataset.r = c.getAttribute('r');
         c.setAttribute('r', (c.dataset.r * s * 1.05).toFixed(2));
       });
@@ -226,7 +232,7 @@
     explorer.querySelectorAll('[data-zoom]').forEach((b) => b.addEventListener('click', () => {
       const f = b.dataset.zoom === 'in' ? .6 : 1.6;
       const r = svg.getBoundingClientRect();
-      let w = Math.min(ext[2] - ext[0], Math.max(190 / r.width * r.width, view[2] * f));
+      let w = Math.min(ext[2] - ext[0], Math.max(45, view[2] * f));
       let h = w * view[3] / view[2];
       if (h > ext[3] - ext[1]) { h = ext[3] - ext[1]; w = h * view[2] / view[3]; }
       let x = view[0] + view[2] / 2 - w / 2, y = view[1] + view[3] / 2 - h / 2;
@@ -240,6 +246,24 @@
       setTimeout(() => select(b.dataset.goto), calm ? 0 : 450);
     }));
 
+    // balades à la journée (filtre « 1 jour »)
+    const dayBtns = [...explorer.querySelectorAll('[data-day]')].filter((b) => b.tagName === 'BUTTON');
+    const dayCards = explorer.querySelectorAll('[data-day-card]');
+    const dayPins = svg.querySelectorAll('.day-pin');
+    const selectDay = (i) => {
+      if (i === undefined) return;
+      cancelAnimationFrame(rideRaf); rider.classList.remove('is-on'); pinEnd.style.display = 'none';
+      cards.forEach((c) => { c.hidden = true; });
+      dayCards.forEach((c) => { c.hidden = c.dataset.dayCard !== i; });
+      dayBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.day === i)));
+      dayPins.forEach((p) => p.classList.toggle('is-active', p.dataset.day === i));
+      if (panelR) panelR.scrollTop = 0;
+      const g = svg.querySelector('.day-pins');
+      if (g) { const b = g.getBBox(); zoomTo(fitBox(b.x, b.y, b.width, b.height, 1.35)); }
+    };
+    dayBtns.forEach((b) => b.addEventListener('click', () => selectDay(b.dataset.day)));
+    dayPins.forEach((p) => p.addEventListener('click', () => { if (!dragged) selectDay(p.dataset.day); }));
+
     // filtres
     const filters = explorer.querySelector('[data-filters]');
     filters?.addEventListener('click', (e) => {
@@ -251,13 +275,21 @@
         f.classList.toggle('is-on', on);
         f.setAttribute('aria-pressed', String(on));
       });
+      const jour = v === 'jour';
+      explorer.classList.toggle('is-jour', jour);
+      svg.classList.toggle('is-jour', jour);
+      const rl = explorer.querySelector('[data-route-list]'), dl = explorer.querySelector('[data-day-list]');
+      if (rl) rl.hidden = jour;
+      if (dl) dl.hidden = !jour;
+      if (jour) { selectDay(dayBtns[0]?.dataset.day); return; }
+      dayCards.forEach((c) => { c.hidden = true; });
       explorer.querySelectorAll('[data-route-list] li').forEach((li) => {
         const ok = v === 'all' || li.dataset.duration.split(' ').includes(v);
         li.hidden = !ok;
         svg.querySelector(`.route[data-route="${li.querySelector('.route-btn').dataset.route}"]`).classList.toggle('is-out', !ok);
       });
       const ids = visibleIds();
-      if (ids.length && !ids.includes(current)) select(ids[0], { zoom: false });
+      if (ids.length) select(ids.includes(current) ? current : ids[0], { zoom: false });
       overview();
     });
 

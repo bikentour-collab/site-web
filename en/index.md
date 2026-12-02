@@ -21,6 +21,7 @@ Starting from our shop
 How many days do you have?
 
 All
+1 day
 A weekend
 3 to 5 days
 1 week or more
@@ -35,6 +36,15 @@ Start: our shop Finish Viewpoint
 - **The Brittany Crossing**Via the coast, Rennes and Saint-MaloModerate**485 km**8 to 10 days
 - **The Nantes–Brest Canal**Towpaths all the way to FinistèreEasy**360 km**6 to 8 days
 - **The Nantes Vineyards**A weekend between the Sèvre and Muscadet countryEasy**80 km**2 days
+
+- 1**The Sèvre Nantaise to Clisson**TER train back from Clisson**37 km (one way)**Full day
+- 2**The Loire banks to Oudon**TER train back from Oudon**30 km**Full day
+- 3**The Loire à Vélo to Cordemais**TER train back from Cordemais**46 km**Full day
+- 4**Lac de Grand-Lieu**TER train back from Bouaye**18 km**Full day
+- 5**The Nantes panorama loop**Loop from the city centre**20 km**Half day
+- 6**The Erdre to Sucé-sur-Erdre**TER train back from Sucé-sur-Erdre**18 km**Half day
+- 7**Mauves-sur-Loire**Back along the Divatte embankment or by TER train**17.5 km**Half day
+- 8**Le Pellerin via the south bank**Back by bike or by ferry to Couëron**24 km**Full day
 
 ![A group of cyclists on the banks of the Loire](https://www.bikentour.com/assets/img/v2-bord-de-loire.webp)Easy165 km · 3 to 4 days
 
@@ -230,6 +240,150 @@ Worth seeing along the way
 [Book my bikes (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
 [The detailed route](https://www.bikentour.com/en/travel-ideas/nantes-vineyards)
 
+Day ride
+
+### The Sèvre Nantaise to Clisson
+
+The banks of the Sèvre, the Chaussée des Moines at Vertou, the Muscadet vineyards, then Clisson's medieval castle.
+
+Distance
+:   37 km (one way)
+
+Suggested duration
+:   Full day
+
+Getting back
+:   TER train back from Clisson
+
+[Book my bikes (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[All day-ride ideas](https://www.bikentour.com/en/day-rides-from-nantes)
+
+Day ride
+
+### The Loire banks to Oudon
+
+One of the most beautiful stretches of the Loire à Vélo, via Mauves-sur-Loire and Le Cellier, almost entirely traffic-free.
+
+Distance
+:   30 km
+
+Suggested duration
+:   Full day
+
+Getting back
+:   TER train back from Oudon
+
+[Book my bikes (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[All day-ride ideas](https://www.bikentour.com/en/day-rides-from-nantes)
+
+Day ride
+
+### The Loire à Vélo to Cordemais
+
+The estuary marshes, herons and the Villa Cheminée, an artwork perched 15 metres up facing the river.
+
+Distance
+:   46 km
+
+Suggested duration
+:   Full day
+
+Getting back
+:   TER train back from Cordemais
+
+[Book my bikes (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[All day-ride ideas](https://www.bikentour.com/en/day-rides-from-nantes)
+
+Day ride
+
+### Lac de Grand-Lieu
+
+From the Memorial to the Abolition of Slavery to the Maison du Lac at Bouaye, with an optional out-and-back to Pierre-Aigüe.
+
+Distance
+:   18 km
+
+Suggested duration
+:   Full day
+
+Getting back
+:   TER train back from Bouaye
+
+[Book my bikes (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[All day-ride ideas](https://www.bikentour.com/en/day-rides-from-nantes)
+
+Day ride
+
+### The Nantes panorama loop
+
+Follow Nantes' Green Line by bike: monuments, Voyage à Nantes artworks and the city's quirky corners.
+
+Distance
+:   20 km
+
+Suggested duration
+:   Half day
+
+Getting back
+:   Loop from the city centre
+
+[Book my bikes (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[All day-ride ideas](https://www.bikentour.com/en/day-rides-from-nantes)
+
+Day ride
+
+### The Erdre to Sucé-sur-Erdre
+
+“The most beautiful river in France”, according to King François I, with its châteaux and riverside guinguettes.
+
+Distance
+:   18 km
+
+Suggested duration
+:   Half day
+
+Getting back
+:   TER train back from Sucé-sur-Erdre
+
+[Book my bikes (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[All day-ride ideas](https://www.bikentour.com/en/day-rides-from-nantes)
+
+Day ride
+
+### Mauves-sur-Loire
+
+The riverside guinguettes of Sainte-Luce-sur-Loire and Mauves – ideal for families.
+
+Distance
+:   17.5 km
+
+Suggested duration
+:   Half day
+
+Getting back
+:   Back along the Divatte embankment or by TER train
+
+[Book my bikes (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[All day-ride ideas](https://www.bikentour.com/en/day-rides-from-nantes)
+
+Day ride
+
+### Le Pellerin via the south bank
+
+Trentemoult, Rezé, then the marshes south of the estuary to the port of Le Pellerin.
+
+Distance
+:   24 km
+
+Suggested duration
+:   Full day
+
+Getting back
+:   Back by bike or by ferry to Couëron
+
+[Book my bikes (opens in a new tab)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[All day-ride ideas](https://www.bikentour.com/en/day-rides-from-nantes)
+
 **Free cancellation**Up to 48 hours before you set off
 
 **One-way hire on request**Leave the bike at your destination (quote on request)
@@ -342,7 +496,7 @@ Companies, associations, schools
 
 A city tour, a team outing or a company away day: we provide the bikes, the guide and the route.
 
-**From €44** per person for a guided tour**Dès 20 €** per bike for groups**10% off** for 10 people or more
+**From €44** per person for a guided tour**From 20 €** per bike for groups**-10 %** for 10 people or more
 
 - [**Guided tours of Nantes**In French or English, taking in all the must-sees](https://www.bikentour.com/en/guided-tours)
 - [**Group bike hire**The whole fleet ready in one place, at one time](https://www.bikentour.com/en/groups-and-companies#location)
@@ -387,7 +541,7 @@ Address
 :   27 quai de Versailles, 44000 Nantes (on the banks of the Erdre, tram line 2, Saint-Mihiel stop)
 
 Opening hours
-:   April to October, Tuesday to Sunday (daily in July and August), 9.30am–12pm and 2pm–6.30pm
+:   April to October, 7 days a week, 9.30am–12pm and 2pm–6.30pm
 
 Bikes
 :   E-bikes, touring, gravel, city and kids' bikes
@@ -396,7 +550,7 @@ Routes
 :   Loire à Vélo, Vélodyssée, Régalante, Brittany Crossing, Nantes–Brest Canal, Nantes Vineyards
 
 One-way hire
-:   Yes (One Way option)
+:   Yes: One Way option (leave the bike at your destination) or return by train with your bike
 
 Languages
 :   We speak French and English

@@ -179,6 +179,10 @@ parts = [f'<svg class="map-svg" data-extent="0 0 {W} {H:.1f}" viewBox="0 0 {W} {
          '<title id="map-title">Carte des itinéraires à vélo au départ de Nantes</title>',
          "<desc id=\"map-desc\">Six véloroutes partent de Nantes : la Loire à Vélo vers Angers et Saumur, la Vélodyssée vers Pornic et Les Sables-d'Olonne, la Régalante et la Traversée bretonne vers le Mont-Saint-Michel, le Canal de Nantes à Brest et le Vignoble nantais vers Clisson.</desc>",
          f'<image class="basemap" data-src="/assets/img/carte-ouest-2048.webp" data-hd="/assets/img/carte-ouest.webp" x="0" y="0" width="{W}" height="{H:.1f}" preserveAspectRatio="none"/>']
+# fond détaillé autour de Nantes (rendu à zoom 11,4), affiché seulement quand on zoome fort sur la carte
+_DB = json.load(open('data/detail_bounds.json'))['b']
+_dx0, _dy0 = P(_DB[0], _DB[3]); _dx1, _dy1 = P(_DB[2], _DB[1])
+parts.append(f'<image class="basemap-detail" data-src="/assets/img/carte-nantes-detail.webp" x="{_dx0:.2f}" y="{_dy0:.2f}" width="{_dx1 - _dx0:.2f}" height="{_dy1 - _dy0:.2f}" preserveAspectRatio="none"/>')
 lbl = [('Océan Atlantique', -3.9, 46.75, 'sea-label'), ('Manche', -3.3, 49.12, 'sea-label'), ('la Loire', -0.95, 47.335, 'river-label'),
        ('BRETAGNE', -3.0, 48.25, 'region-label'), ('PAYS DE LA LOIRE', -0.75, 47.75, 'region-label'), ('NORMANDIE', -0.70, 48.85, 'region-label'), ('VENDÉE', -1.35, 46.62, 'region-label')]
 for t, lo, la, c in lbl:

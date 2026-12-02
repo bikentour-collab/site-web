@@ -10,9 +10,9 @@ Contacto
 
 ¿Una pregunta sobre el alquiler, una ruta, una visita guiada o un grupo? Escríbanos o llámenos: respondemos enseguida, normalmente en el mismo día durante la temporada.
 
-**En resumen.** Bike'N Tour es un alquiler de bicicletas de viaje, eléctricas y gravel situado en el 27 quai de Versailles, 44000 Nantes, a orillas del Erdre (tranvía línea 2, parada Saint-Mihiel). Abre de abril a octubre, de martes a domingo, y todos los días en julio y agosto, de 9:30 a 12:00 y de 14:00 a 18:30. Contacto: 06 52 62 94 64, contact@bikentour.com.
+**En resumen.** Bike'N Tour es un alquiler de bicicletas de viaje, eléctricas y gravel situado en el 27 quai de Versailles, 44000 Nantes, a orillas del Erdre (tranvía línea 2, parada Saint-Mihiel). Abre de abril a octubre, todos los días, de 9:30 a 12:00 y de 14:00 a 18:30. Contacto: 06 52 62 94 64, contact@bikentour.com.
 
-Actualizado el 24 de noviembre de 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Actualizado el 2 de diciembre de 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 La tienda
 
@@ -26,8 +26,7 @@ Tranvía línea 2, parada Saint-Mihiel, a dos pasos
 
 Horario
 
-De abril a octubre, de martes a domingo  
-Todos los días en julio y agosto  
+De abril a octubre, todos los días  
 **9:30 – 12:00 · 14:00 – 18:30**
 
 Contacto directo

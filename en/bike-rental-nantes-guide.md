@@ -12,11 +12,11 @@ Prices, choosing a bike, routes from Nantes, one-way hire, accessories, deposit:
 
 **In short.** To hire a bike in Nantes for a cycling trip, Bike'N Tour (27 quai de Versailles, on the banks of the Erdre) offers touring bikes from €22, e-bikes from €35, gravel bikes from €35 and kids' bikes from €20 a day, with one-way hire on request and free cancellation up to 48 hours before. Six cycle routes start from the shop, including the Loire à Vélo (165 km to Saumur).
 
-Updated December 1, 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Updated December 2, 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 ## Where can I hire a touring bike in Nantes?
 
-At Bike'N Tour, 27 quai de Versailles, 44000 Nantes. The shop is on the banks of the Erdre, opposite the Île de Versailles, a short walk from the tram (line 2, Saint-Mihiel stop). It is open from April to October, Tuesday to Sunday (every day in July and August), 9.30am–12pm and 2pm–6.30pm. Six major cycle routes start from here: La Loire à Vélo, La Vélodyssée, La Régalante, the Brittany Crossing, the Nantes–Brest Canal and the Nantes Vineyards.
+At Bike'N Tour, 27 quai de Versailles, 44000 Nantes. The shop is on the banks of the Erdre, opposite the Île de Versailles, a short walk from the tram (line 2, Saint-Mihiel stop). It is open from April to October, 7 days a week, 9.30am–12pm and 2pm–6.30pm. Six major cycle routes start from here: La Loire à Vélo, La Vélodyssée, La Régalante, the Brittany Crossing, the Nantes–Brest Canal and the Nantes Vineyards.
 
 ## Renting a bike from Bike'N Tour in 4 steps
 

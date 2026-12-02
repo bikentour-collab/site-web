@@ -10,9 +10,9 @@ Contact
 
 Une question sur la location, un itinéraire, une visite guidée ou un groupe ? Écrivez-nous ou appelez-nous : on vous répond rapidement, en général dans la journée pendant la saison.
 
-**En bref.** Bike'N Tour est un loueur de vélos de voyage, électriques et gravel installé au 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre (tram ligne 2, arrêt Saint-Mihiel). Ouvert d'avril à octobre du mardi au dimanche, tous les jours en juillet et août, de 9 h 30 à 12 h et de 14 h à 18 h 30. Contact : 06 52 62 94 64, contact@bikentour.com.
+**En bref.** Bike'N Tour est un loueur de vélos de voyage, électriques et gravel installé au 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre (tram ligne 2, arrêt Saint-Mihiel). Ouvert d'avril à octobre 7 jours sur 7, de 9 h 30 à 12 h et de 14 h à 18 h 30. Contact : 06 52 62 94 64, contact@bikentour.com.
 
-Mis à jour le 24 novembre 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Mis à jour le 2 décembre 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 La boutique
 
@@ -26,8 +26,7 @@ Tram ligne 2, arrêt Saint-Mihiel, à deux pas
 
 Horaires
 
-D'avril à octobre, du mardi au dimanche  
-Tous les jours en juillet et août  
+D'avril à octobre, 7 jours sur 7  
 **9 h 30 – 12 h · 14 h – 18 h 30**
 
 En direct

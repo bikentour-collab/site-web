@@ -1,7 +1,6 @@
 {
   "offres": [
     {
-      "id": "location",
       "name": "Alquiler de bicicletas para grupos",
       "price": "a partir de 20 € por bicicleta",
       "items": [
@@ -12,7 +11,6 @@
       ]
     },
     {
-      "id": "visites",
       "name": "Visitas guiadas privadas",
       "price": "Desde 36 € por persona (IVA no incluido)",
       "items": [
@@ -22,7 +20,6 @@
       ]
     },
     {
-      "id": "animations",
       "name": "Actividades y team building",
       "price": "Con presupuesto",
       "items": [

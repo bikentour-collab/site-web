@@ -85,7 +85,7 @@ Oui, une assistance téléphonique 7 j/7. Si un dépannage sur place est nécess
 
 ### Quand la boutique est-elle ouverte ? Et en hiver ?
 
-La boutique Bike'N Tour, 27 quai de Versailles à Nantes, est ouverte d'avril à octobre, du mardi au dimanche (tous les jours en juillet et août), de 9 h 30 à 12 h et de 14 h à 18 h 30. De novembre à mars, la boutique est fermée : vous pouvez déjà réserver vos vélos en ligne pour la saison suivante, ou nous écrire par email ou WhatsApp.
+La boutique Bike'N Tour, 27 quai de Versailles à Nantes, est ouverte d'avril à octobre, 7 jours sur 7, de 9 h 30 à 12 h et de 14 h à 18 h 30. De novembre à mars, la boutique est fermée : vous pouvez déjà réserver vos vélos en ligne pour la saison suivante, ou nous écrire par email ou WhatsApp.
 
 ### Où se trouve la boutique ?
 
@@ -93,7 +93,7 @@ La boutique Bike'N Tour, 27 quai de Versailles à Nantes, est ouverte d'avril à
 
 ### Quels sont les horaires ?
 
-D'avril à octobre, du mardi au dimanche, et tous les jours en juillet et août, de 9 h 30 à 12 h et de 14 h à 18 h 30.
+D'avril à octobre, 7 jours sur 7, de 9 h 30 à 12 h et de 14 h à 18 h 30.
 
 ### Proposez-vous des visites privées ?
 

@@ -102,7 +102,7 @@
   "Adresse": "Dirección",
   "27 quai de Versailles, 44000 Nantes (au bord de l'Erdre, tram ligne 2, arrêt Saint-Mihiel)": "27 quai de Versailles, 44000 Nantes (a orillas del Erdre, tranvía línea 2, parada Saint-Mihiel)",
   "Ouverture": "Horario",
-  "Avril à octobre, du mardi au dimanche (tous les jours en juillet-août), 9h30-12h et 14h-18h30": "De abril a octubre, de martes a domingo (todos los días en julio y agosto), de 9:30 a 12:00 y de 14:00 a 18:30",
+  "Avril à octobre, 7 jours sur 7, 9h30-12h et 14h-18h30": "De abril a octubre, todos los días, de 9:30 a 12:00 y de 14:00 a 18:30",
   "Vélos": "Bicis",
   "Électriques, de voyage, gravel, de ville et enfants": "Eléctricas, de viaje, gravel, urbanas e infantiles",
   "Loire à Vélo, Vélodyssée, Régalante, Traversée bretonne, Canal de Nantes à Brest, Vignoble nantais": "Loire à Vélo, Vélodyssée, Régalante, Traversée bretonne, Canal de Nantes à Brest, viñedos de Nantes",
@@ -463,7 +463,7 @@
   "<strong>Bike'N Tour</strong><br>27 quai de Versailles, 44000 Nantes<br>Au bord de l'Erdre, face à l'île de Versailles<br>Tram ligne 2, arrêt Saint-Mihiel<br><a href=\"tel:+33652629464\">06 52 62 94 64</a> · <a href=\"mailto:contact@bikentour.com\">contact@bikentour.com</a>": "<strong>Bike'N Tour</strong><br>27 quai de Versailles, 44000 Nantes<br>A orillas del Erdre, frente a la île de Versailles<br>Tranvía línea 2, parada Saint-Mihiel<br><a href=\"tel:+33652629464\">06 52 62 94 64</a> · <a href=\"mailto:contact@bikentour.com\">contact@bikentour.com</a>",
   "<a class=\"arrow-link\" href=\"https://www.google.com/maps/search/?api=1&amp;query=Bike%27N+Tour+19+rue+Jean+Jaur%C3%A8s+Nantes\">Ouvrir dans Google Maps</a>": "<a class=\"arrow-link\" href=\"https://www.google.com/maps/search/?api=1&amp;query=Bike%27N+Tour+19+rue+Jean+Jaur%C3%A8s+Nantes\">Abrir en Google Maps</a>",
   "Horaires": "Horario",
-  "D'avril à octobre, du mardi au dimanche<br>Tous les jours en juillet et août<br><strong>9 h 30 – 12 h · 14 h – 18 h 30</strong>": "De abril a octubre, de martes a domingo<br>Todos los días en julio y agosto<br><strong>9:30 – 12:00 · 14:00 – 18:30</strong>",
+  "D'avril à octobre, 7 jours sur 7<br><strong>9 h 30 – 12 h · 14 h – 18 h 30</strong>": "De abril a octubre, todos los días<br><strong>9:30 – 12:00 · 14:00 – 18:30</strong>",
   "Retrait en boutique. Paiement en ligne ou en boutique, carte bancaire et chèque.": "Recogida en la tienda. Pago en línea o en la tienda, con tarjeta bancaria o cheque.",
   "La flotte Bike'N Tour devant la boutique": "La flota de Bike'N Tour delante de la tienda",
   "Bike'N Tour, loueur de vélos de voyage et organisateur de visites guidées à Nantes depuis 10 ans : notre histoire, adresse, horaires, accès et contact.": "Bike'N Tour, alquiler de bicicletas de viaje y visitas guiadas en Nantes desde hace 10 años: nuestra historia, dirección, horario, cómo llegar y contacto.",
@@ -478,7 +478,7 @@
   "Louer un vélo à Nantes&nbsp;: le guide complet": "Alquilar una bici en Nantes: la guía completa",
   "Prix, choix du vélo, itinéraires au départ de Nantes, aller simple, accessoires, caution : tout ce qu'il faut savoir avant de louer un vélo pour une balade ou un voyage, par l'équipe de Bike'N Tour.": "Precios, elección de la bici, rutas desde Nantes, solo ida, accesorios, fianza: todo lo que hay que saber antes de alquilar una bici para un paseo o un viaje, por el equipo de Bike'N Tour.",
   "Où louer un vélo à Nantes pour partir en voyage ?": "¿Dónde alquilar una bici en Nantes para irse de viaje?",
-  "Chez Bike'N Tour, au 27 quai de Versailles, 44000 Nantes : la boutique est au bord de l'Erdre, face à l'île de Versailles, à deux pas du tram (ligne 2, arrêt Saint-Mihiel). Elle est ouverte d'avril à octobre, du mardi au dimanche (tous les jours en juillet et août), de 9 h 30 à 12 h et de 14 h à 18 h 30. Six grandes véloroutes partent de là : la Loire à Vélo, la Vélodyssée, la Régalante, la Traversée bretonne, le Canal de Nantes à Brest et le Vignoble nantais.": "En Bike'N Tour, en el 27 quai de Versailles, 44000 Nantes: la tienda está a orillas del Erdre, frente a la île de Versailles, a dos pasos del tranvía (línea 2, parada Saint-Mihiel). Abre de abril a octubre, de martes a domingo (todos los días en julio y agosto), de 9:30 a 12:00 y de 14:00 a 18:30. De allí salen seis grandes rutas ciclistas: la Loire à Vélo, la Vélodyssée, La Régalante, la Traversée bretonne, el Canal de Nantes à Brest y los viñedos de Nantes.",
+  "Chez Bike'N Tour, au 27 quai de Versailles, 44000 Nantes : la boutique est au bord de l'Erdre, face à l'île de Versailles, à deux pas du tram (ligne 2, arrêt Saint-Mihiel). Elle est ouverte d'avril à octobre, 7 jours sur 7, de 9 h 30 à 12 h et de 14 h à 18 h 30. Six grandes véloroutes partent de là : la Loire à Vélo, la Vélodyssée, la Régalante, la Traversée bretonne, le Canal de Nantes à Brest et le Vignoble nantais.": "En Bike'N Tour, en el 27 quai de Versailles, 44000 Nantes: la tienda está a orillas del Erdre, frente a la île de Versailles, a dos pasos del tranvía (línea 2, parada Saint-Mihiel). Abre de abril a octubre, todos los días, de 9:30 a 12:00 y de 14:00 a 18:30. De allí salen seis grandes rutas ciclistas: la Loire à Vélo, la Vélodyssée, La Régalante, la Traversée bretonne, el Canal de Nantes à Brest y los viñedos de Nantes.",
   "Combien coûte la location d'un vélo à Nantes ?": "¿Cuánto cuesta alquilar una bici en Nantes?",
   "Velo de Ville Trekking L200": "Velo de Ville Trekking L200",
   "Sunn Start S1": "Sunn Start S1",
@@ -696,7 +696,11 @@
   "Mesure d'audience : pages vues, durée de visite, provenance.": "Medición de audiencia: páginas vistas, duración de la visita, procedencia.",
   "13 mois": "13 meses",
   "Avec votre accord": "Con su consentimiento",
-  "Monday": "Monday"
+  "Monday": "Monday",
+  "Choisir une balade à la journée": "Elegir una ruta de un día",
+  "Retour": "Regreso",
+  "Toutes les idées de balades": "Todas las ideas de rutas",
+  "Balade à la journée": "Ruta de un día"
  },
  "t": {
   "Facile": "Fácil",
@@ -787,7 +791,7 @@
   "Bike'N Tour propose trois visites guidées de Nantes à vélo électrique, avec un guide local et 12 personnes maximum : {list}. Vélo électrique et casque compris, parcours 100 % sur pistes cyclables, annulation gratuite jusqu'à 48 h.": "Bike'N Tour ofrece tres visitas guiadas por Nantes en bici eléctrica, con un guía local y 12 personas como máximo: {list}. Bici eléctrica y casco incluidos, recorrido 100 % por carriles bici, cancelación gratuita hasta 48 h antes.",
   "Sorties à vélo pour groupes et entreprises à Nantes : location {location}, visites privées {visits}, team building.": "Salidas en bici para grupos y empresas en Nantes: alquiler {location}, visitas privadas {visits}, team building.",
   "Bike'N Tour organise à Nantes des sorties à vélo pour les groupes et les entreprises : {list}. 10 % de remise dès 10 personnes, vélos électriques pour que tout le monde roule ensemble, livraison sur le lieu du séminaire.": "Bike'N Tour organiza en Nantes salidas en bici para grupos y empresas: {list}. 10 % de descuento a partir de 10 personas, bicis eléctricas para que todo el mundo pedalee junto y entrega en el lugar del evento.",
-  "Bike'N Tour est un loueur de vélos de voyage, électriques et gravel installé au 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre (tram ligne 2, arrêt Saint-Mihiel). Ouvert d'avril à octobre du mardi au dimanche, tous les jours en juillet et août, de 9 h 30 à 12 h et de 14 h à 18 h 30. Contact : {phone}, {email}.": "Bike'N Tour es un alquiler de bicicletas de viaje, eléctricas y gravel situado en el 27 quai de Versailles, 44000 Nantes, a orillas del Erdre (tranvía línea 2, parada Saint-Mihiel). Abre de abril a octubre, de martes a domingo, y todos los días en julio y agosto, de 9:30 a 12:00 y de 14:00 a 18:30. Contacto: {phone}, {email}.",
+  "Bike'N Tour est un loueur de vélos de voyage, électriques et gravel installé au 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre (tram ligne 2, arrêt Saint-Mihiel). Ouvert d'avril à octobre 7 jours sur 7, de 9 h 30 à 12 h et de 14 h à 18 h 30. Contact : {phone}, {email}.": "Bike'N Tour es un alquiler de bicicletas de viaje, eléctricas y gravel situado en el 27 quai de Versailles, 44000 Nantes, a orillas del Erdre (tranvía línea 2, parada Saint-Mihiel). Abre de abril a octubre, todos los días, de 9:30 a 12:00 y de 14:00 a 18:30. Contacto: {phone}, {email}.",
   "{name} ({price} € par jour)": "{name} ({price} € al día)",
   "{price} € pour un vélo {kind}": "{price} € para la {kind}",
   "Chez Bike'N Tour, la location à la journée coûte {list}. Les tarifs sont dégressifs : un vélo de voyage coûte {week} € la semaine, un vélo électrique {eweek} €.": "En Bike'N Tour, el alquiler por día cuesta {list}. Los precios son decrecientes: una bici de viaje cuesta {week} € la semana y una bici eléctrica, {eweek} €.",
@@ -860,6 +864,12 @@
   "Bike'N Tour dans la presse (Ouest-France, Le Bonbon Nantes…), à la radio sur RTL2, NRJ et Fun Radio, et recommandé par les offices de tourisme. Contact presse.": "Bike'N Tour en la prensa (Ouest-France, Le Bonbon Nantes…), en la radio en RTL2, NRJ y Fun Radio, y recomendado por las oficinas de turismo. Contacto de prensa.",
   "Vous avez loué chez nous ? Laissez un avis": "¿Has alquilado con nosotros? Deja una reseña",
   "Réserver": "Reservar",
-  "Best-seller": "Más vendido"
+  "Best-seller": "Más vendido",
+  "Dès {price} €": "Desde {price} €",
+  "Dès {price}": "Desde {price}",
+  "/ personne la visite guidée": "/ persona la visita guiada",
+  "/ vélo pour les groupes": "/ bici para grupos",
+  "dès 10 personnes": "a partir de 10 personas",
+  "Balade à la journée": "Ruta de un día"
  }
 }

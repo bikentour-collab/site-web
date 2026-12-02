@@ -6,7 +6,9 @@
       "time": "Journée",
       "level": "Modéré",
       "back": "Retour en TER depuis Clisson",
-      "text": "Les bords de Sèvre, la Chaussée des Moines à Vertou, les vignes du Muscadet, puis le château médiéval de Clisson."
+      "text": "Les bords de Sèvre, la Chaussée des Moines à Vertou, les vignes du Muscadet, puis le château médiéval de Clisson.",
+      "lat": 47.087,
+      "lon": -1.2795
     },
     {
       "name": "Les rives de Loire jusqu'à Oudon",
@@ -14,7 +16,9 @@
       "time": "Journée",
       "level": "Facile",
       "back": "Retour en TER depuis Oudon",
-      "text": "Un des plus beaux tronçons de la Loire à Vélo, par Mauves-sur-Loire et Le Cellier, presque entièrement en site propre."
+      "text": "Un des plus beaux tronçons de la Loire à Vélo, par Mauves-sur-Loire et Le Cellier, presque entièrement en site propre.",
+      "lat": 47.3478,
+      "lon": -1.2853
     },
     {
       "name": "La Loire à Vélo jusqu'à Cordemais",
@@ -22,7 +26,9 @@
       "time": "Journée",
       "level": "Modéré",
       "back": "Retour en TER depuis Cordemais",
-      "text": "Les marais de l'estuaire, les hérons et la Villa Cheminée, œuvre perchée à 15 mètres face au fleuve."
+      "text": "Les marais de l'estuaire, les hérons et la Villa Cheminée, œuvre perchée à 15 mètres face au fleuve.",
+      "lat": 47.2905,
+      "lon": -1.879
     },
     {
       "name": "Le lac de Grand-Lieu",
@@ -30,7 +36,9 @@
       "time": "Journée",
       "level": "Facile",
       "back": "Retour en TER depuis Bouaye",
-      "text": "Du Mémorial de l'abolition de l'esclavage à la Maison du lac à Bouaye, avec un aller-retour possible jusqu'à Pierre-Aigüe."
+      "text": "Du Mémorial de l'abolition de l'esclavage à la Maison du lac à Bouaye, avec un aller-retour possible jusqu'à Pierre-Aigüe.",
+      "lat": 47.1145,
+      "lon": -1.664
     },
     {
       "name": "Le tour du panorama nantais",
@@ -38,7 +46,9 @@
       "time": "Demi-journée",
       "level": "Facile",
       "back": "Boucle au départ du centre",
-      "text": "La Ligne verte de Nantes à vélo : monuments, œuvres du Voyage à Nantes et recoins insolites de la ville."
+      "text": "La Ligne verte de Nantes à vélo : monuments, œuvres du Voyage à Nantes et recoins insolites de la ville.",
+      "lat": 47.206,
+      "lon": -1.577
     },
     {
       "name": "L'Erdre jusqu'à Sucé-sur-Erdre",
@@ -46,7 +56,9 @@
       "time": "Demi-journée",
       "level": "Facile",
       "back": "Retour en TER depuis Sucé-sur-Erdre",
-      "text": "La « plus belle rivière de France » selon François Ier, ses châteaux et ses guinguettes."
+      "text": "La « plus belle rivière de France » selon François Ier, ses châteaux et ses guinguettes.",
+      "lat": 47.344,
+      "lon": -1.529
     },
     {
       "name": "Mauves-sur-Loire",
@@ -54,7 +66,9 @@
       "time": "Demi-journée",
       "level": "Facile",
       "back": "Retour par la levée de la Divatte ou en TER",
-      "text": "Les guinguettes de Sainte-Luce-sur-Loire et de Mauves, idéal en famille."
+      "text": "Les guinguettes de Sainte-Luce-sur-Loire et de Mauves, idéal en famille.",
+      "lat": 47.297,
+      "lon": -1.389
     },
     {
       "name": "Le Pellerin par la rive sud",
@@ -62,7 +76,9 @@
       "time": "Journée",
       "level": "Facile",
       "back": "Retour à vélo ou par le bac vers Couëron",
-      "text": "Trentemoult, Rezé, puis les marais du sud de l'estuaire jusqu'au port du Pellerin."
+      "text": "Trentemoult, Rezé, puis les marais du sud de l'estuaire jusqu'au port du Pellerin.",
+      "lat": 47.199,
+      "lon": -1.756
     },
     {
       "name": "Nantes – Pornic en deux jours",
@@ -70,7 +86,9 @@
       "time": "Week-end",
       "level": "Modéré",
       "back": "Retour en TER depuis Pornic (40 min)",
-      "text": "Le parcours Estuaire, le canal de la Martinière, une nuit à Paimbœuf ou Corsept, puis l'océan à Saint-Brevin et la côte de Jade."
+      "text": "Le parcours Estuaire, le canal de la Martinière, une nuit à Paimbœuf ou Corsept, puis l'océan à Saint-Brevin et la côte de Jade.",
+      "lat": 47.115,
+      "lon": -2.102
     },
     {
       "name": "Nantes – Angers en deux jours",
@@ -78,7 +96,9 @@
       "time": "Week-end",
       "level": "Modéré",
       "back": "Retour en TER depuis Angers (40 min)",
-      "text": "Deux étapes d'environ 55 km sur la Loire à Vélo, entre villages ligériens, vignobles et zones humides."
+      "text": "Deux étapes d'environ 55 km sur la Loire à Vélo, entre villages ligériens, vignobles et zones humides.",
+      "lat": 47.471,
+      "lon": -0.552
     },
     {
       "name": "Nantes – Saint-Nazaire par la Vélidéale",
@@ -86,7 +106,9 @@
       "time": "Week-end",
       "level": "Facile",
       "back": "Retour en TER ou TGV (40 min)",
-      "text": "Le nord de l'estuaire par les marais : The Settlers, la Villa Cheminée et l'observatoire de Lavau-sur-Loire."
+      "text": "Le nord de l'estuaire par les marais : The Settlers, la Villa Cheminée et l'observatoire de Lavau-sur-Loire.",
+      "lat": 47.2735,
+      "lon": -2.2135
     }
   ]
 }

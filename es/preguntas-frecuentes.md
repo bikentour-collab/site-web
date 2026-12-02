@@ -85,7 +85,7 @@ Sí, asistencia telefónica los 7 días de la semana. Si hace falta una reparaci
 
 ### ¿Cuándo abre la tienda? ¿Y en invierno?
 
-La tienda de Bike'N Tour, 27 quai de Versailles en Nantes, abre de abril a octubre, de martes a domingo (todos los días en julio y agosto), de 9:30 a 12:00 y de 14:00 a 18:30. De noviembre a marzo la tienda está cerrada: ya puede reservar sus bicicletas en línea para la próxima temporada o escribirnos por email o WhatsApp.
+La tienda de Bike'N Tour, 27 quai de Versailles en Nantes, abre de abril a octubre, todos los días, de 9:30 a 12:00 y de 14:00 a 18:30. De noviembre a marzo la tienda está cerrada: ya puede reservar sus bicicletas en línea para la próxima temporada o escribirnos por email o WhatsApp.
 
 ### ¿Dónde está la tienda?
 
@@ -93,7 +93,7 @@ En el 27 quai de Versailles, 44000 Nantes, a orillas del Erdre, frente a la isla
 
 ### ¿Cuál es el horario?
 
-De abril a octubre, de martes a domingo, y todos los días en julio y agosto, de 9:30 a 12:00 y de 14:00 a 18:30.
+De abril a octubre, todos los días, de 9:30 a 12:00 y de 14:00 a 18:30.
 
 ### ¿Ofrecen visitas privadas?
 

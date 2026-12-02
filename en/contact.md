@@ -10,9 +10,9 @@ Contact
 
 A question about hire, a route, a guided tour or a group? Write to us or call us: we reply quickly, usually within the day during the season.
 
-**In short.** Bike'N Tour is a touring, e-bike and gravel bike hire shop at 27 quai de Versailles, 44000 Nantes, on the banks of the Erdre (tram line 2, Saint-Mihiel stop). Open April to October, Tuesday to Sunday, and every day in July and August, 9.30am–12pm and 2pm–6.30pm. Contact: 06 52 62 94 64, contact@bikentour.com.
+**In short.** Bike'N Tour is a touring, e-bike and gravel bike hire shop at 27 quai de Versailles, 44000 Nantes, on the banks of the Erdre (tram line 2, Saint-Mihiel stop). Open April to October, 7 days a week, 9.30am–12pm and 2pm–6.30pm. Contact: 06 52 62 94 64, contact@bikentour.com.
 
-Updated November 24, 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Updated December 2, 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 The shop
 
@@ -26,8 +26,7 @@ Tram line 2, Saint-Mihiel stop, a short walk away
 
 Opening hours
 
-April to October, Tuesday to Sunday  
-Every day in July and August  
+April to October, 7 days a week  
 **9.30am–12pm · 2pm–6.30pm**
 
 Talk to us

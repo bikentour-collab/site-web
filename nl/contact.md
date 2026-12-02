@@ -10,9 +10,9 @@ Contact
 
 Een vraag over de verhuur, een route, een rondleiding of een groep? Schrijf of bel ons: we antwoorden snel, tijdens het seizoen meestal dezelfde dag.
 
-**In het kort.** Bike'N Tour is een verhuurder van trekkingfietsen, e-bikes en gravelbikes, gevestigd aan de 27 quai de Versailles, 44000 Nantes, aan de Erdre (tram lijn 2, halte Saint-Mihiel). Open van april tot oktober, dinsdag tot en met zondag, in juli en augustus elke dag, van 9.30 tot 12.00 uur en van 14.00 tot 18.30 uur. Contact: 06 52 62 94 64, contact@bikentour.com.
+**In het kort.** Bike'N Tour is een verhuurder van trekkingfietsen, e-bikes en gravelbikes, gevestigd aan de 27 quai de Versailles, 44000 Nantes, aan de Erdre (tram lijn 2, halte Saint-Mihiel). Open van april tot oktober, 7 dagen per week, van 9.30 tot 12.00 uur en van 14.00 tot 18.30 uur. Contact: 06 52 62 94 64, contact@bikentour.com.
 
-Bijgewerkt op 24 november 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
+Bijgewerkt op 2 december 2026 · Bike'N Tour, 27 quai de Versailles, 44000 Nantes
 
 De winkel
 
@@ -26,8 +26,7 @@ Tramlijn 2, halte Saint-Mihiel, op een paar stappen
 
 Openingstijden
 
-Van april tot oktober, dinsdag tot en met zondag  
-In juli en augustus elke dag  
+Van april tot oktober, 7 dagen per week  
 **9.30–12.00 uur · 14.00–18.30 uur**
 
 Direct contact

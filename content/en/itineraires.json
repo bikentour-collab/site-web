@@ -4,7 +4,6 @@
       "name": "La Loire à Vélo",
       "short": "To Angers and Saumur",
       "desc": "France's best-known cycle route follows the Loire upstream from Nantes: châteaux, vineyards and riverside villages, on a flat and very well signposted route. Perfect for a first cycling holiday, with family or friends.",
-      "img": "/assets/img/v2-bord-de-loire.webp",
       "alt": "A group of cyclists on the banks of the Loire",
       "galerie": [
         {
@@ -15,8 +14,6 @@
       "dist": "≈ 165 km to Saumur",
       "km": "165 km",
       "days": "3 to 4 days",
-      "level": "Facile",
-      "oneway": true,
       "steps": [
         "Nantes",
         "Ancenis",
@@ -97,24 +94,17 @@
           }
         ]
       },
-      "id": "loire",
-      "color": "loire",
-      "url": "/fr/itineraires-velo-depart-nantes/loire-a-velo",
-      "dur": "court semaine",
       "bike": "Touring bike or e-bike"
     },
     {
       "name": "La Vélodyssée",
       "short": "To the ocean and the Vendée",
       "desc": "From Nantes, La Vélodyssée heads to the ocean through the Pays de Retz, then follows the Vendée coast: marshes, beaches and pine-forest trails, with a fresh sea breeze thrown in.",
-      "img": "/assets/img/photo-sacoches.webp",
       "alt": "Cyclists with panniers on a country track",
       "galerie": [],
       "dist": "≈ 240 km to Les Sables-d'Olonne",
       "km": "240 km",
       "days": "4 to 5 days",
-      "level": "Facile",
-      "oneway": true,
       "steps": [
         "Nantes",
         "Pornic",
@@ -195,24 +185,17 @@
           }
         ]
       },
-      "id": "velodyssee",
-      "color": "velodyssee",
-      "url": "/fr/itineraires-velo-depart-nantes/velodyssee",
-      "dur": "court semaine",
       "bike": "Touring bike or e-bike"
     },
     {
       "name": "La Régalante",
       "short": "All the way to Mont-Saint-Michel",
       "desc": "The new cycle route linking Nantes to Mont-Saint-Michel inland: greenways, historic towns like Châteaubriant, Vitré and Fougères, and very little climbing.",
-      "img": "/assets/img/v2-chemin-foret.webp",
       "alt": "Three cyclists on a forest track",
       "galerie": [],
       "dist": "275 km to Mont-Saint-Michel",
       "km": "275 km",
       "days": "9 stages",
-      "level": "Facile",
-      "oneway": true,
       "steps": [
         "Nantes",
         "Châteaubriant",
@@ -291,24 +274,17 @@
           }
         ]
       },
-      "id": "regalante",
-      "color": "regalante",
-      "url": "/fr/itineraires-velo-depart-nantes/regalante",
-      "dur": "semaine",
       "bike": "Touring bike or e-bike"
     },
     {
       "name": "The Brittany Crossing",
       "short": "Via the coast, Rennes and Saint-Malo",
       "desc": "The big trip to Mont-Saint-Michel: the estuary and Guérande, the Vilaine to Redon, Rennes, then the Rance valley, Dinan and the Emerald Coast.",
-      "img": "/assets/img/v2-cycliste-vignes.webp",
       "alt": "A cyclist on an e-bike on a quiet country road",
       "galerie": [],
       "dist": "485 km to Mont-Saint-Michel",
       "km": "485 km",
       "days": "8 to 10 days",
-      "level": "Modéré",
-      "oneway": true,
       "steps": [
         "Nantes",
         "Saint-Nazaire",
@@ -390,24 +366,17 @@
           }
         ]
       },
-      "id": "traversee",
-      "color": "traversee",
-      "url": "/fr/itineraires-velo-depart-nantes/traversee-bretonne",
-      "dur": "semaine",
       "bike": "Touring bike or e-bike"
     },
     {
       "name": "The Nantes–Brest Canal",
       "short": "Towpaths all the way to Finistère",
       "desc": "Locks, lock-keepers' cottages and perfectly flat towpaths: the canal crosses inland Brittany from Nantes to Finistère. You can ride just part of it, as far as Redon or Josselin.",
-      "img": "/assets/img/v2-depart-boutique.webp",
       "alt": "Two cyclists setting off from the centre of Nantes",
       "galerie": [],
       "dist": "≈ 360 km to Châteaulin",
       "km": "360 km",
       "days": "6 to 8 days",
-      "level": "Facile",
-      "oneway": true,
       "steps": [
         "Nantes",
         "Nort-sur-Erdre",
@@ -492,24 +461,17 @@
           }
         ]
       },
-      "id": "canal",
-      "color": "canal",
-      "url": "/fr/itineraires-velo-depart-nantes/canal-nantes-brest",
-      "dur": "court semaine",
       "bike": "Touring bike or gravel bike"
     },
     {
       "name": "The Nantes Vineyards",
       "short": "A weekend between the Sèvre and Muscadet country",
       "desc": "The perfect weekend right on Nantes' doorstep: the Muscadet hillsides, the Sèvre Nantaise and Clisson, with its castle and Italian feel. Quiet lanes and tracks, perfect on a gravel bike.",
-      "img": "/assets/img/v2-vignoble-nantais.webp",
       "alt": "Cyclists on a quiet lane in the Nantes vineyards",
       "galerie": [],
       "dist": "≈ 80 km loop",
       "km": "80 km",
       "days": "2 days",
-      "level": "Facile",
-      "oneway": false,
       "steps": [
         "Nantes",
         "Vertou",
@@ -575,10 +537,6 @@
           }
         ]
       },
-      "id": "vignoble",
-      "color": "vignoble",
-      "url": "/fr/itineraires-velo-depart-nantes/vignoble-nantais",
-      "dur": "weekend",
       "bike": "Gravel bike or e-bike"
     }
   ]

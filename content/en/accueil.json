@@ -83,5 +83,66 @@
       "question": "Do you welcome visitors from abroad?",
       "reponse": "Yes. Our team welcomes you in French and English, and this website is available in English, Dutch, German and Spanish. The shop is about ten minutes from Nantes station by tram or by bike."
     }
-  ]
+  ],
+  "flotte": [
+    {
+      "texte": "For long days in the saddle and tired legs."
+    },
+    {
+      "texte": "Rear rack, 2 panniers, comfortable riding position."
+    },
+    {
+      "texte": "Trails, towpaths and forest tracks."
+    },
+    {
+      "texte": "Kids' bikes from 20 to 26 inches, baby seat and trailer available as extras."
+    }
+  ],
+  "etapes": [
+    {
+      "titre": "Before you go",
+      "texte": "You book online. We send you the route sheet and the GPX track."
+    },
+    {
+      "titre": "On the day",
+      "texte": "At the shop, we fit your bike, attach the panniers and show you the way."
+    },
+    {
+      "titre": "On the road",
+      "texte": "Repair kit included, plus a number to call if anything goes wrong."
+    },
+    {
+      "titre": "At the finish",
+      "texte": "Bring the bike back to the shop, or go one way on request: we arrange for the bike to be collected."
+    }
+  ],
+  "en_bref": {
+    "intro": "Touring bike hire in Nantes, on the banks of the Erdre, right at the start of six major cycle routes.",
+    "lignes": [
+      {
+        "libelle": "Address",
+        "texte": "27 quai de Versailles, 44000 Nantes (on the banks of the Erdre, tram line 2, Saint-Mihiel stop)"
+      },
+      {
+        "libelle": "Opening hours",
+        "texte": "April to October, 7 days a week, 9.30am–12pm and 2pm–6.30pm"
+      },
+      {
+        "libelle": "Bikes",
+        "texte": "E-bikes, touring, gravel, city and kids' bikes"
+      },
+      {
+        "libelle": "Routes",
+        "texte": "Loire à Vélo, Vélodyssée, Régalante, Brittany Crossing, Nantes–Brest Canal, Nantes Vineyards"
+      },
+      {
+        "libelle": "One-way hire",
+        "texte": "Yes: One Way option (leave the bike at your destination) or return by train with your bike"
+      },
+      {
+        "libelle": "Languages",
+        "texte": "We speak French and English"
+      }
+    ]
+  }
 }

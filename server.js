@@ -503,7 +503,7 @@ async function runImport(rows, job) {
       if (r.prenom) body.first_name = r.prenom.slice(0, 80);
       if (r.nom) body.last_name = r.nom.slice(0, 80);
       try { await resendThrottled('POST', '/contacts', body); job.crees++; }
-      catch (e) { if (/resend (409|422)/.test(e.message)) job.existants++; else throw e; }
+      catch (e) { if (/resend 409/.test(e.message) || (/resend 422/.test(e.message) && /exist/i.test(e.message))) job.existants++; else throw e; }
       await pause(550);
       if (seg) { await resendThrottled('POST', `/contacts/${encodeURIComponent(r.email)}/segments/${encodeURIComponent(seg)}`); await pause(550); }
     } catch (e) { job.erreurs++; job.dernierErreur = e.message.slice(0, 160); }

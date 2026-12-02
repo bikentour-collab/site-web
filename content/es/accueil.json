@@ -83,5 +83,66 @@
       "question": "¿Reciben a viajeros extranjeros?",
       "reponse": "Sí. El equipo atiende en francés, inglés y español, y el sitio web está disponible en francés, inglés, holandés, alemán y español. La tienda está a unos diez minutos de la estación de Nantes, en tranvía o en bicicleta."
     }
-  ]
+  ],
+  "flotte": [
+    {
+      "texte": "Para etapas largas y piernas cansadas."
+    },
+    {
+      "texte": "Portaequipajes, 2 alforjas, postura cómoda."
+    },
+    {
+      "texte": "Caminos, sirgas y pistas forestales."
+    },
+    {
+      "texte": "Bicis infantiles de 20 a 26 pulgadas, silla de bebé y remolque opcionales."
+    }
+  ],
+  "etapes": [
+    {
+      "titre": "Antes de salir",
+      "texte": "Usted reserva en línea. Nosotros le enviamos la ficha de la ruta y el track GPX."
+    },
+    {
+      "titre": "El gran día",
+      "texte": "En la tienda le ajustamos la bici, le colocamos las alforjas y le indicamos el camino."
+    },
+    {
+      "titre": "En ruta",
+      "texte": "Kit de reparación incluido y un número al que llamar si surge algún problema."
+    },
+    {
+      "titre": "A la llegada",
+      "texte": "Devuelva la bici en la tienda o, bajo petición, elija la opción solo ida: nosotros organizamos la recogida de la bici."
+    }
+  ],
+  "en_bref": {
+    "intro": "Alquiler de bicicletas de viaje en Nantes, a orillas del Erdre, en el punto de partida de seis grandes rutas ciclistas.",
+    "lignes": [
+      {
+        "libelle": "Dirección",
+        "texte": "27 quai de Versailles, 44000 Nantes (a orillas del Erdre, tranvía línea 2, parada Saint-Mihiel)"
+      },
+      {
+        "libelle": "Horario",
+        "texte": "De abril a octubre, todos los días, de 9:30 a 12:00 y de 14:00 a 18:30"
+      },
+      {
+        "libelle": "Bicis",
+        "texte": "Eléctricas, de viaje, gravel, urbanas e infantiles"
+      },
+      {
+        "libelle": "Rutas",
+        "texte": "Loire à Vélo, Vélodyssée, Régalante, Traversée bretonne, Canal de Nantes à Brest, viñedos de Nantes"
+      },
+      {
+        "libelle": "Solo ida",
+        "texte": "Sí: opción One Way (deja la bicicleta en el destino) o vuelta en tren con su bicicleta"
+      },
+      {
+        "libelle": "Idiomas",
+        "texte": "Atención en francés y en inglés"
+      }
+    ]
+  }
 }

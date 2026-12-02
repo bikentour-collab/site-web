@@ -20,6 +20,7 @@ Desde nuestra tienda
 ¿Cuántos días tiene?
 
 Todas
+1 día
 Un fin de semana
 De 3 a 5 días
 1 semana o más
@@ -34,6 +35,15 @@ Salida: la tienda Llegada Mirador
 - **La Travesía bretona**Por la costa, Rennes y Saint-MaloModerado**485 km**8 a 10 días
 - **El Canal de Nantes à Brest**Los caminos de sirga hacia el FinistèreFácil**360 km**6 a 8 días
 - **El Viñedo de Nantes**Un fin de semana entre el Sèvre y el MuscadetFácil**80 km**2 días
+
+- 1**La Sèvre nantaise hasta Clisson**Vuelta en tren TER desde Clisson**37 km (ida)**Día completo
+- 2**Las orillas del Loira hasta Oudon**Vuelta en tren TER desde Oudon**30 km**Día completo
+- 3**La Loire à Vélo hasta Cordemais**Vuelta en tren TER desde Cordemais**46 km**Día completo
+- 4**El lago de Grand-Lieu**Vuelta en tren TER desde Bouaye**18 km**Día completo
+- 5**La vuelta al panorama de Nantes**Circuito con salida desde el centro**20 km**Medio día
+- 6**El Erdre hasta Sucé-sur-Erdre**Vuelta en tren TER desde Sucé-sur-Erdre**18 km**Medio día
+- 7**Mauves-sur-Loire**Vuelta por el dique de la Divatte o en tren TER**17,5 km**Medio día
+- 8**Le Pellerin por la orilla sur**Vuelta en bicicleta o en transbordador hacia Couëron**24 km**Día completo
 
 ![Grupo de ciclistas a orillas del Loira](https://www.bikentour.com/assets/img/v2-bord-de-loire.webp)Fácil165 km · 3 a 4 días
 
@@ -229,6 +239,150 @@ Qué ver por el camino
 [Reservar mis bicis (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
 [La ruta en detalle](https://www.bikentour.com/es/rutas-en-bicicleta/vinedos-de-nantes)
 
+Ruta de un día
+
+### La Sèvre nantaise hasta Clisson
+
+Las orillas del Sèvre, la Chaussée des Moines en Vertou, los viñedos del Muscadet y, después, el castillo medieval de Clisson.
+
+Distancia
+:   37 km (ida)
+
+Duración recomendada
+:   Día completo
+
+Regreso
+:   Vuelta en tren TER desde Clisson
+
+[Reservar mis bicis (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Todas las ideas de rutas](https://www.bikentour.com/es/paseos-en-bicicleta-desde-nantes)
+
+Ruta de un día
+
+### Las orillas del Loira hasta Oudon
+
+Uno de los tramos más bonitos de la Loire à Vélo, por Mauves-sur-Loire y Le Cellier, casi íntegramente por vía segregada sin tráfico.
+
+Distancia
+:   30 km
+
+Duración recomendada
+:   Día completo
+
+Regreso
+:   Vuelta en tren TER desde Oudon
+
+[Reservar mis bicis (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Todas las ideas de rutas](https://www.bikentour.com/es/paseos-en-bicicleta-desde-nantes)
+
+Ruta de un día
+
+### La Loire à Vélo hasta Cordemais
+
+Las marismas del estuario, las garzas y la Villa Cheminée, una obra de arte encaramada a 15 metros frente al río.
+
+Distancia
+:   46 km
+
+Duración recomendada
+:   Día completo
+
+Regreso
+:   Vuelta en tren TER desde Cordemais
+
+[Reservar mis bicis (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Todas las ideas de rutas](https://www.bikentour.com/es/paseos-en-bicicleta-desde-nantes)
+
+Ruta de un día
+
+### El lago de Grand-Lieu
+
+Del Memorial de la Abolición de la Esclavitud a la Maison du Lac en Bouaye, con posibilidad de ida y vuelta hasta Pierre-Aigüe.
+
+Distancia
+:   18 km
+
+Duración recomendada
+:   Día completo
+
+Regreso
+:   Vuelta en tren TER desde Bouaye
+
+[Reservar mis bicis (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Todas las ideas de rutas](https://www.bikentour.com/es/paseos-en-bicicleta-desde-nantes)
+
+Ruta de un día
+
+### La vuelta al panorama de Nantes
+
+La Ligne verte (Línea verde) de Nantes en bicicleta: monumentos, obras del Voyage à Nantes y rincones insólitos de la ciudad.
+
+Distancia
+:   20 km
+
+Duración recomendada
+:   Medio día
+
+Regreso
+:   Circuito con salida desde el centro
+
+[Reservar mis bicis (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Todas las ideas de rutas](https://www.bikentour.com/es/paseos-en-bicicleta-desde-nantes)
+
+Ruta de un día
+
+### El Erdre hasta Sucé-sur-Erdre
+
+El «río más bonito de Francia», según Francisco I, con sus castillos y sus guinguettes, los típicos merenderos junto al agua.
+
+Distancia
+:   18 km
+
+Duración recomendada
+:   Medio día
+
+Regreso
+:   Vuelta en tren TER desde Sucé-sur-Erdre
+
+[Reservar mis bicis (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Todas las ideas de rutas](https://www.bikentour.com/es/paseos-en-bicicleta-desde-nantes)
+
+Ruta de un día
+
+### Mauves-sur-Loire
+
+Las guinguettes (merenderos junto al río) de Sainte-Luce-sur-Loire y de Mauves, ideal en familia.
+
+Distancia
+:   17,5 km
+
+Duración recomendada
+:   Medio día
+
+Regreso
+:   Vuelta por el dique de la Divatte o en tren TER
+
+[Reservar mis bicis (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Todas las ideas de rutas](https://www.bikentour.com/es/paseos-en-bicicleta-desde-nantes)
+
+Ruta de un día
+
+### Le Pellerin por la orilla sur
+
+Trentemoult, Rezé y, después, las marismas del sur del estuario hasta el puerto de Le Pellerin.
+
+Distancia
+:   24 km
+
+Duración recomendada
+:   Día completo
+
+Regreso
+:   Vuelta en bicicleta o en transbordador hacia Couëron
+
+[Reservar mis bicis (nueva pestaña)](https://www.lokki.rent/loueur/bike-n-tour?c=os)
+[Todas las ideas de rutas](https://www.bikentour.com/es/paseos-en-bicicleta-desde-nantes)
+
 **Cancelación gratuita**Hasta 48 h antes de la salida
 
 **Solo ida bajo petición**Deja la bici en su destino (presupuesto a medida)
@@ -341,7 +495,7 @@ Empresas, asociaciones, centros escolares
 
 Una visita por la ciudad, una salida de equipo o un evento de empresa: nosotros ponemos las bicis, el guía y la ruta.
 
-**Desde 44 €** / persona la visita guiada**Dès 20 €** / bici para grupos**-10 %** a partir de 10 personas
+**Desde 44 €** / persona la visita guiada**Desde 20 €** / bici para grupos**-10 %** a partir de 10 personas
 
 - [**Visitas guiadas por Nantes**En francés o en inglés, por los lugares imprescindibles](https://www.bikentour.com/es/visitas-guiadas)
 - [**Alquiler para grupos**Toda la flota lista en el mismo lugar y a la misma hora](https://www.bikentour.com/es/grupos-y-empresas#location)
@@ -386,7 +540,7 @@ Dirección
 :   27 quai de Versailles, 44000 Nantes (a orillas del Erdre, tranvía línea 2, parada Saint-Mihiel)
 
 Horario
-:   De abril a octubre, de martes a domingo (todos los días en julio y agosto), de 9:30 a 12:00 y de 14:00 a 18:30
+:   De abril a octubre, todos los días, de 9:30 a 12:00 y de 14:00 a 18:30
 
 Bicis
 :   Eléctricas, de viaje, gravel, urbanas e infantiles
@@ -395,7 +549,7 @@ Rutas
 :   Loire à Vélo, Vélodyssée, Régalante, Traversée bretonne, Canal de Nantes à Brest, viñedos de Nantes
 
 Solo ida
-:   Sí (opción One Way)
+:   Sí: opción One Way (deja la bicicleta en el destino) o vuelta en tren con su bicicleta
 
 Idiomas
 :   Atención en francés y en inglés

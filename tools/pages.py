@@ -895,7 +895,7 @@ def about():
     </div>
     <div class="ccard">
       <p class="eyebrow">{icon('clock')} Horaires</p>
-      <p>D'avril à octobre, du mardi au dimanche<br>Tous les jours en juillet et août<br><strong>9 h 30 – 12 h · 14 h – 18 h 30</strong></p>
+      <p>D'avril à octobre, 7 jours sur 7<br><strong>9 h 30 – 12 h · 14 h – 18 h 30</strong></p>
     </div>
     <div class="ccard">
       <p class="eyebrow">{icon('phone')} En direct</p>
@@ -921,7 +921,7 @@ def about():
     page('/fr/qui-sommes-nous-nous-contacter', "Contact et accès à la boutique | Bike'N Tour Nantes",
          "Contactez Bike'N Tour, loueur de vélos à Nantes : formulaire, téléphone, WhatsApp, adresse (27 quai de Versailles), horaires et itinéraire vers la boutique.",
          [CRUMB_HOME, ('Contact', None)], body, [contact_ld], img='v2-flotte-boutique.webp', priority='0.6', kind='AboutPage',
-         brief=T("Bike'N Tour est un loueur de vélos de voyage, électriques et gravel installé au 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre (tram ligne 2, arrêt Saint-Mihiel). Ouvert d'avril à octobre du mardi au dimanche, tous les jours en juillet et août, de 9 h 30 à 12 h et de 14 h à 18 h 30. Contact : {phone}, {email}.", phone=PHONE_TXT, email=EMAIL))
+         brief=T("Bike'N Tour est un loueur de vélos de voyage, électriques et gravel installé au 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre (tram ligne 2, arrêt Saint-Mihiel). Ouvert d'avril à octobre 7 jours sur 7, de 9 h 30 à 12 h et de 14 h à 18 h 30. Contact : {phone}, {email}.", phone=PHONE_TXT, email=EMAIL))
 
 
 def faq_page():
@@ -1011,7 +1011,7 @@ def write_seo_files():
     L = [f"# Bike'N Tour", '',
          f"> Loueur de vélos de voyage, électriques et gravel installé au 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre. Départ de six véloroutes : Loire à Vélo, Vélodyssée, Régalante, Traversée bretonne, Canal de Nantes à Brest, Vignoble nantais. Visites guidées de Nantes à vélo électrique et sorties pour groupes. Noté {HOME['google_note']}/5 sur Google ({HOME['google_avis']} avis) et {HOME['tripadvisor_avis']} avis 5 étoiles sur Tripadvisor.",
          '', '## En bref',
-         "- Horaires : d'avril à octobre, du mardi au dimanche (tous les jours en juillet et août), 9h30–12h et 14h–18h30 ; boutique fermée de novembre à mars (réservation en ligne possible pour la saison suivante)",
+         "- Horaires : d'avril à octobre, 7 jours sur 7, 9h30–12h et 14h–18h30 ; boutique fermée de novembre à mars (réservation en ligne possible pour la saison suivante)",
          f"- Adresse : 27 quai de Versailles, 44000 Nantes, au bord de l'Erdre, face à l'île de Versailles (tram ligne 2, arrêt Saint-Mihiel)",
          f"- Contact : téléphone {PHONE_TXT} · WhatsApp https://wa.me/{SITE_CFG.get('whatsapp') or ''} · {EMAIL} · réservation en ligne : {BOOK}",
          "- Langues du site : français, anglais, néerlandais, allemand, espagnol",
@@ -1088,7 +1088,7 @@ def guide():
     acc = acc[0].upper() + acc[1:]
     qa = [
         ('Où louer un vélo à Nantes pour partir en voyage ?',
-         f"Chez Bike'N Tour, au 27 quai de Versailles, 44000 Nantes : la boutique est au bord de l'Erdre, face à l'île de Versailles, à deux pas du tram (ligne 2, arrêt Saint-Mihiel). Elle est ouverte d'avril à octobre, du mardi au dimanche (tous les jours en juillet et août), de 9 h 30 à 12 h et de 14 h à 18 h 30. Six grandes véloroutes partent de là : la Loire à Vélo, la Vélodyssée, la Régalante, la Traversée bretonne, le Canal de Nantes à Brest et le Vignoble nantais.",
+         f"Chez Bike'N Tour, au 27 quai de Versailles, 44000 Nantes : la boutique est au bord de l'Erdre, face à l'île de Versailles, à deux pas du tram (ligne 2, arrêt Saint-Mihiel). Elle est ouverte d'avril à octobre, 7 jours sur 7, de 9 h 30 à 12 h et de 14 h à 18 h 30. Six grandes véloroutes partent de là : la Loire à Vélo, la Vélodyssée, la Régalante, la Traversée bretonne, le Canal de Nantes à Brest et le Vignoble nantais.",
          ''),
         ('Combien coûte la location d\'un vélo à Nantes ?',
          T("Chez Bike'N Tour, la location à la journée coûte {list}. Les tarifs sont dégressifs : un vélo de voyage coûte {week} € la semaine, un vélo électrique {eweek} €.",

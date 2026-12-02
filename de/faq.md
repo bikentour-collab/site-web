@@ -85,7 +85,7 @@ Ja, eine telefonische Hotline an 7 Tagen pro Woche. Ist eine Reparatur vor Ort n
 
 ### Wann ist der Laden geöffnet? Und im Winter?
 
-Der Laden von Bike'N Tour, 27 quai de Versailles in Nantes, ist von April bis Oktober geöffnet, dienstags bis sonntags (im Juli und August täglich), von 9:30 bis 12 Uhr und von 14 bis 18:30 Uhr. Von November bis März ist der Laden geschlossen: Sie können Ihre Räder bereits online für die nächste Saison buchen oder uns per E-Mail oder WhatsApp schreiben.
+Der Laden von Bike'N Tour, 27 quai de Versailles in Nantes, ist von April bis Oktober geöffnet, täglich, von 9:30 bis 12 Uhr und von 14 bis 18:30 Uhr. Von November bis März ist der Laden geschlossen: Sie können Ihre Räder bereits online für die nächste Saison buchen oder uns per E-Mail oder WhatsApp schreiben.
 
 ### Wo befindet sich der Laden?
 
@@ -93,7 +93,7 @@ Quai de Versailles 27, 44000 Nantes, am Ufer der Erdre, gegenüber der Île de V
 
 ### Wie sind die Öffnungszeiten?
 
-Von April bis Oktober, Dienstag bis Sonntag, im Juli und August täglich, 9:30–12:00 und 14:00–18:30 Uhr.
+Von April bis Oktober, täglich, 9:30–12:00 und 14:00–18:30 Uhr.
 
 ### Bieten Sie private Touren an?
 

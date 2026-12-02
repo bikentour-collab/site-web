@@ -83,5 +83,66 @@
       "question": "Empfangen Sie auch ausländische Gäste?",
       "reponse": "Ja. Unser Team empfängt Sie auf Französisch und Englisch, und diese Website gibt es auf Deutsch, Englisch, Niederländisch und Spanisch. Der Laden liegt etwa zehn Minuten mit Tram oder Rad vom Bahnhof Nantes entfernt."
     }
-  ]
+  ],
+  "flotte": [
+    {
+      "texte": "Für lange Etappen und weniger trainierte Beine."
+    },
+    {
+      "texte": "Gepäckträger, 2 Packtaschen, bequeme Sitzposition."
+    },
+    {
+      "texte": "Feldwege, Treidelpfade und Waldwege."
+    },
+    {
+      "texte": "Kinderräder von 20 bis 26 Zoll, Kindersitz und Anhänger optional."
+    }
+  ],
+  "etapes": [
+    {
+      "titre": "Vor der Abreise",
+      "texte": "Sie buchen online. Wir schicken Ihnen das Routenblatt und den GPX-Track."
+    },
+    {
+      "titre": "Am Abreisetag",
+      "texte": "Im Laden stellen wir Ihr Rad ein, montieren die Packtaschen und zeigen Ihnen den Weg."
+    },
+    {
+      "titre": "Unterwegs",
+      "texte": "Reparaturset inklusive und eine Telefonnummer, falls etwas ist."
+    },
+    {
+      "titre": "Am Ziel",
+      "texte": "Rückgabe im Laden oder Einweg-Miete auf Anfrage: Wir organisieren den Rücktransport des Rads."
+    }
+  ],
+  "en_bref": {
+    "intro": "Verleih von Reiserädern in Nantes, an der Erdre, am Startpunkt von sechs großen Radrouten.",
+    "lignes": [
+      {
+        "libelle": "Adresse",
+        "texte": "27 quai de Versailles, 44000 Nantes (an der Erdre, Tram Linie 2, Haltestelle Saint-Mihiel)"
+      },
+      {
+        "libelle": "Öffnungszeiten",
+        "texte": "April bis Oktober, täglich, 9:30–12:00 und 14:00–18:30 Uhr"
+      },
+      {
+        "libelle": "Fahrräder",
+        "texte": "E-Bikes, Reiseräder, Gravelbikes, Stadt- und Kinderräder"
+      },
+      {
+        "libelle": "Radrouten",
+        "texte": "Loire à Vélo, Vélodyssée, Régalante, Bretagne-Durchquerung, Kanal von Nantes nach Brest, Weinberge von Nantes"
+      },
+      {
+        "libelle": "Einweg-Miete",
+        "texte": "Ja: One-Way-Option (Sie lassen das Rad am Ziel) oder Rückfahrt mit dem Zug samt Rad"
+      },
+      {
+        "libelle": "Sprachen",
+        "texte": "Empfang auf Französisch und Englisch"
+      }
+    ]
+  }
 }

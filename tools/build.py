@@ -98,6 +98,33 @@ def route_card(r, i):
           </article>'''
 
 from i18n import FLAGS, CHEV, LANG, T, localize_html, replace_lang_switch, head_links
+from content_routes import day_balades
+
+
+def day_btn(n, i, b):
+    return (f'          <li><button type="button" class="route-btn day-btn" data-day="{i}" aria-pressed="false">'
+            f'<span class="day-num" aria-hidden="true">{n}</span><span class="rb-text"><strong>{html.escape(b["name"])}</strong>'
+            f'<span>{html.escape(b.get("back") or "")}</span></span><span class="rb-meta"><strong>{html.escape(b["km"])}</strong>'
+            f'<span>{html.escape(b.get("time") or "")}</span></span></button></li>')
+
+
+def day_card(n, i, b):
+    return f'''          <article class="route-card day-card" data-day-card="{i}" hidden>
+            <div class="rc-body">
+              <p class="rc-tag">{T("Balade à la journée")}</p>
+              <h3>{html.escape(b['name'])}</h3>
+              <p class="rc-desc">{html.escape(b.get('text') or '')}</p>
+              <dl class="rc-stats">
+                <div><dt>Distance</dt><dd>{html.escape(b['km'])}</dd></div>
+                <div><dt>Durée conseillée</dt><dd>{html.escape(b.get('time') or '')}</dd></div>
+                <div><dt>Retour</dt><dd>{html.escape(b.get('back') or '')}</dd></div>
+              </dl>
+              <div class="rc-actions">
+                <a class="btn btn-primary" href="https://www.lokki.rent/loueur/bike-n-tour?c=os">Réserver mes vélos</a>
+                <a class="btn btn-ghost" href="/fr/idees-de-balades">Toutes les idées de balades</a>
+              </div>
+            </div>
+          </article>'''
 
 from content import FAQ_HOME as FAQ, HOME
 
@@ -147,12 +174,10 @@ for n in data['@graph']:
         n['description'] = "Loueur de vélos de voyage, électriques et gravel à Nantes, au départ de la Loire à Vélo, de la Vélodyssée, de la Régalante, de la Traversée bretonne et du Canal de Nantes à Brest. Location en aller simple (One Way), accessoires (sacoches Ortlieb, casque), visites guidées et animations à vélo pour les groupes."
         import datetime as _dt
         _y = _dt.date.today().year + (1 if _dt.date.today() > _dt.date(_dt.date.today().year, 10, 31) else 0)
-        _ohs = [o for o in (n.get('openingHoursSpecification') or []) if o.get('dayOfWeek') != ['Monday']]
-        for _o in _ohs:  # boutique ouverte d'avril à octobre, du mardi au dimanche
-            _o['validFrom'], _o['validThrough'] = f'{_y}-04-01', f'{_y}-10-31'
-        # en juillet et août, ouverte aussi le lundi
-        _ohs += [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday"], "opens": o, "closes": c, "validFrom": f'{_y}-07-01', "validThrough": f'{_y}-08-31'}
-                 for o, c in (("09:30", "12:00"), ("14:00", "18:30"))]
+        # boutique ouverte 7 jours sur 7 d'avril à octobre (un créneau le matin, un l'après-midi)
+        _days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+        _ohs = [{"@type": "OpeningHoursSpecification", "dayOfWeek": _days, "opens": o, "closes": c, "validFrom": f'{_y}-04-01', "validThrough": f'{_y}-10-31'}
+                for o, c in (("09:30", "12:00"), ("14:00", "18:30"))]
         n['openingHoursSpecification'] = _ohs
         n['hasMap'] = (f"https://www.google.com/maps/place/?q=place_id:{_SC['google_place_id']}" if _SC.get('google_place_id')
                        else 'https://www.google.com/maps/search/?api=1&query=Bike%27N+Tour+27+quai+de+Versailles+Nantes')
@@ -184,7 +209,8 @@ if LANG != 'fr':
 page = (tpl.replace('<!--JSONLD-->', f'<script type="application/ld+json">\n{jsonld}\n</script>')
            .replace('<!--MAP-->', MAP)
            .replace('<!--ROUTE_BTNS-->', '\n'.join(route_btn(r, i) for i, r in enumerate(ROUTES)))
-           .replace('<!--ROUTE_CARDS-->', '\n'.join(route_card(r, i) for i, r in enumerate(ROUTES)))
+           .replace('<!--ROUTE_CARDS-->', '\n'.join(route_card(r, i) for i, r in enumerate(ROUTES)) + '\n' + '\n'.join(day_card(n + 1, i, b) for n, (i, b) in enumerate(day_balades())))
+           .replace('<!--DAY_BTNS-->', '\n'.join(day_btn(n + 1, i, b) for n, (i, b) in enumerate(day_balades())))
            .replace('<!--FAQ-->', faq_html)
            .replace('{{FLAG_FR}}', FLAGS['fr']).replace('{{FLAG_EN}}', FLAGS['en']).replace('{{FLAG_NL}}', FLAGS['nl']).replace('{{FLAG_DE}}', FLAGS['de'])
            .replace('{{CHEV}}', CHEV))
@@ -207,6 +233,12 @@ _loc = next((o['price'] for o in GROUP_OFFERS if o['id'] == 'location'), 'Sur de
 page = (page.replace('{{protection_min}}', str(min(x['protect'] for x in BIKES if x.get('protect'))))
             .replace('{{visite_min}}', str(min(x['price'] for x in TOURS)))
             .replace('{{groupe_location}}', html.escape('Dès ' + _m.group(1) if (_m := re.search(r'([\d,.]+\s*€(?:\s*HT)?)', _loc)) else _loc)))
+# prix des groupes : phrases traduites avec T(), les montants viennent de l'admin
+_gm = re.search(r'([\d,.]+\s*€(?:\s*HT)?)', _loc)
+page = page.replace('<!--GROUP_PRICES-->',
+    f'<span><strong>{T("Dès {price} €", price=min(x["price"] for x in TOURS))}</strong> {T("/ personne la visite guidée")}</span>'
+    + (f'<span><strong>{T("Dès {price}", price=html.escape(_gm.group(1)))}</strong> {T("/ vélo pour les groupes")}</span>' if _gm else f'<span><strong>{html.escape(_loc)}</strong> {T("/ vélo pour les groupes")}</span>')
+    + f'<span><strong>-10 %</strong> {T("dès 10 personnes")}</span>')
 page = (page.replace('{{hero_image}}', '/assets/img/' + HOME['hero_image'])
             .replace('{{hero_iw}}', str(HOME['iw'])).replace('{{hero_ih}}', str(HOME['ih'])))
 for rid in ICONS:
@@ -245,6 +277,16 @@ def _avis(x):
     tag = (f' · <button type="button" data-goto="{html.escape(x["itineraire"])}">{html.escape(_RN[x["itineraire"]])}</button>'
            if x.get('itineraire') in _RN else ' · Google')
     return f'<blockquote><p>{_QM[0]}{html.escape(x.get("texte") or "")}{_QM[1]}</p><footer>{who}{tag}</footer></blockquote>'
+# textes modifiables dans l'admin (Accueil) : flotte, étapes, « en bref »
+for _i, _f in enumerate((HOME.get('flotte') or [])[:4]):
+    page = page.replace('{{flotte_%d}}' % (_i + 1), html.escape(_f.get('texte') or '', quote=False))
+page = page.replace('<!--ETAPES-->', ''.join(
+    f'<li><span class="tl-dot">{_i + 1}</span><h3>{html.escape(_e.get("titre") or "", quote=False)}</h3><p>{html.escape(_e.get("texte") or "", quote=False)}</p></li>'
+    for _i, _e in enumerate(HOME.get('etapes') or [])))
+_eb = HOME.get('en_bref') or {}
+page = page.replace('<!--EN_BREF-->', (f'<p>{html.escape(_eb.get("intro") or "", quote=False)}</p>\n        <dl>\n' if _eb.get('intro') else '<dl>\n') + ''.join(
+    f'          <div><dt>{html.escape(_r.get("libelle") or "", quote=False)}</dt><dd>{html.escape(_r.get("texte") or "", quote=False)}</dd></div>\n'
+    for _r in (_eb.get('lignes') or []) if _r.get('libelle') and _r.get('texte')))
 page = page.replace('<!--AVIS-->', ''.join(_avis(x) for x in (HOME.get('avis') or [])[:3]))
 page = re.sub(r'\{\{post_titre:([a-z0-9-]+)\}\}', _post_title, page)
 page = replace_lang_switch(page, '/', FLAGS, CHEV).replace('<!--ALT-->', head_links('/'))
