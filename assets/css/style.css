@@ -986,3 +986,9 @@ table.data { width: 100%; border-collapse: collapse; font-size: 15px; background
 [data-day-list][hidden], [data-route-list][hidden] { display: none !important; }
 .day-card .rc-stats > div:last-child { grid-column: 1 / -1; }
 .day-pin.is-active .dp-dot { stroke-width: 3; }
+@media (max-width: 640px) {
+  .route-list.day-list { flex-direction: column; flex-wrap: nowrap; overflow: visible; margin-inline: 0; padding-inline: 0; gap: 6px; }
+  .day-list .day-btn { width: 100%; justify-content: flex-start; text-align: left; }
+  .day-list .rb-text { flex: 1; min-width: 0; }
+  .day-list .rb-text strong { white-space: normal; }
+}
