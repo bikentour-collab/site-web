@@ -7,7 +7,7 @@
   const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt !== undefined) e.textContent = txt; return e; };
   let days = 28;
 
-  /* ---------- tuiles chiffrées : valeur actuelle, puis écart avec N-1 et N-2 ---------- */
+  /* ---------- tuiles chiffrées : valeur actuelle, puis écart avec N-1 ---------- */
   function kpi(label, value, comps, opts = {}) {
     const k = el('div', 'kpi');
     const f = (v) => (opts.fmt ? opts.fmt(v) : nf.format(Math.round(v)));
@@ -26,7 +26,7 @@
   }
   const comps = (periods, key) => periods.slice(1).filter((p) => p.available && p.totals).map((p) => [p.label, p.totals[key]]);
 
-  /* ---------- graphique : période actuelle, N-1 et N-2 superposées jour par jour ---------- */
+  /* ---------- graphique : période actuelle, N-1 superposées jour par jour ---------- */
   const COLORS = ['var(--s1)', 'var(--s2)', 'var(--s3)'];
   const DASH = ['', '6 4', '2 4'];
   const dlong = (d) => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
@@ -65,7 +65,7 @@
     const y = (v) => T + (H - T - B) * (1 - v / top);
     const ns = 'http://www.w3.org/2000/svg';
     const svg = document.createElementNS(ns, 'svg'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('preserveAspectRatio', 'none');
-    svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', `${label} par jour : période actuelle comparée à N-1 et N-2`);
+    svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', `${label} par jour : période actuelle comparée à N-1`);
     const mk = (t, a, parent = svg) => { const e = document.createElementNS(ns, t); Object.entries(a).forEach(([k, v]) => e.setAttribute(k, v)); parent.append(e); return e; };
     const g = mk('g', { class: 'grid' }), ax = mk('g', { class: 'axis' });
     [0, 0.5, 1].forEach((f) => { const v = top * f; mk('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), 'vector-effect': 'non-scaling-stroke' }, g); const t = mk('text', { x: L - 8, y: y(v) + 4, 'text-anchor': 'end' }, ax); t.textContent = nf.format(v); });

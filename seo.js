@@ -58,7 +58,7 @@ const daysAgo = n => { const d = new Date(); d.setUTCDate(d.getUTCDate() - n); r
 
 // Périodes comparées : la période choisie (7, 28 ou 90 jours), la même période un an avant (N-1) et deux ans avant (N-2).
 // Décalage de 364 et 728 jours pour garder les mêmes jours de la semaine (samedi face à samedi).
-const SHIFT = [0, 364, 728];
+const SHIFT = [0, 364]; // N et N-1 (N-2 retiré à la demande du client)
 const LABELS = ['Période actuelle', 'N-1', 'N-2'];
 const addDays = (d, n) => { const x = new Date(d); x.setUTCDate(x.getUTCDate() - n); return x; };
 
