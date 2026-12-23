@@ -532,7 +532,6 @@
   "Le bouton « Réserver mes vélos » ouvre le site de réservation de notre partenaire Lokki, qui applique sa propre politique de cookies.": "El botón «Reservar mis bicis» abre el sitio de reservas de nuestro socio Lokki, que aplica su propia política de cookies.",
   "Vos droits": "Sus derechos",
   "Pour toute question sur vos données personnelles, écrivez-nous à <a href=\"mailto:contact@bikentour.com\">contact@bikentour.com</a>. Vous pouvez aussi adresser une réclamation à la CNIL (cnil.fr).": "Para cualquier pregunta sobre sus datos personales, escríbanos a <a href=\"mailto:contact@bikentour.com\">contact@bikentour.com</a>. También puede presentar una reclamación ante la CNIL, la autoridad francesa de protección de datos (cnil.fr).",
-  "Cookies utilisés sur bikentour.com : aucun cookie publicitaire, mesure d'audience uniquement avec votre accord. Gérer ou retirer votre consentement.": "Cookies utilizadas en bikentour.com: ninguna cookie publicitaria, medición de audiencia solo con su consentimiento. Gestione o retire su consentimiento.",
   "Accessoires": "Accesorios",
   "Louez vos accessoires de vélo à Nantes : sacoches Ortlieb étanches 2 × 20 L, sacoche de guidon, porte-smartphone, housse de selle, casque, siège bébé…": "Alquile sus accesorios de bici en Nantes: alforjas Ortlieb impermeables 2 × 20 L, bolsa de manillar, soporte para smartphone, funda de sillín, casco, silla de bebé…",
   "DAY": "DAY",
@@ -700,7 +699,11 @@
   "Choisir une balade à la journée": "Elegir una ruta de un día",
   "Retour": "Regreso",
   "Toutes les idées de balades": "Todas las ideas de rutas",
-  "Balade à la journée": "Ruta de un día"
+  "Balade à la journée": "Ruta de un día",
+  "Statistiques de fréquentation sans cookie": "Estadísticas de visitas sin cookies",
+  "Pour connaître la fréquentation du site, notre serveur compte les pages consultées, de façon anonyme et sans aucun cookie. Il ne garde que des totaux par jour : pages vues, nombre de visiteurs, site d'origine et type d'appareil.": "Para conocer la frecuentación del sitio, nuestro servidor cuenta las páginas consultadas, de forma anónima y sin ninguna cookie. Solo guarda totales diarios: páginas vistas, número de visitantes, sitio de origen y tipo de dispositivo.",
+  "Pour ne pas compter deux fois la même personne dans la journée, il calcule une empreinte à partir de l'adresse IP et du navigateur, mélangée à une clé qui change chaque jour. Cette empreinte reste en mémoire et n'est jamais enregistrée : elle ne permet ni de vous identifier, ni de vous suivre d'un jour à l'autre. Les totaux sont conservés 25 mois au plus. Conformément aux recommandations de la CNIL, cette mesure ne nécessite pas votre accord.": "Para no contar dos veces a la misma persona en un día, calcula una huella a partir de la dirección IP y del navegador, mezclada con una clave que cambia cada día. Esta huella permanece en memoria y nunca se registra: no permite identificarle ni seguirle de un día a otro. Los totales se conservan 25 meses como máximo. Según las recomendaciones de la CNIL (autoridad francesa de protección de datos), esta medición no requiere su consentimiento.",
+  "Cookies utilisés sur bikentour.com : aucun cookie publicitaire, cookies de mesure d'audience uniquement avec votre accord. Gérer ou retirer votre consentement.": "Cookies utilizadas en bikentour.com: ninguna cookie publicitaria, cookies de medición de audiencia solo con su consentimiento. Gestione o retire su consentimiento."
  },
  "t": {
   "Facile": "Fácil",

@@ -1,6 +1,6 @@
 # Cookies en bezoekersstatistieken | Bike'N Tour
 
-> Cookies op bikentour.com: geen advertentiecookies, bezoekersstatistieken alleen met jouw toestemming. Je toestemming beheren of intrekken.
+> Cookies op bikentour.com: geen advertentiecookies, cookies voor bezoekersstatistieken alleen met jouw toestemming. Je toestemming beheren of intrekken.
 
 Page : https://www.bikentour.com/nl/cookies · Bike'N Tour, 27 quai de Versailles, 44000 Nantes · 06 52 62 94 64 · contact@bikentour.com
 
@@ -22,6 +22,12 @@ Mijn cookies beheren
 | --- | --- | --- | --- | --- |
 | bnt\_consent | Bike'N Tour | Onthoudt je cookiekeuze (geaccepteerd of geweigerd). | 6 maanden | Noodzakelijk |
 | \_ga, \_ga\_\* | Google Analytics | Bezoekersmeting: bekeken pagina's, bezoekduur, herkomst. IP-adres geanonimiseerd. | 13 maanden | Met uw toestemming |
+
+## Bezoekersstatistieken zonder cookies
+
+Om te weten hoe de site wordt bezocht, telt onze server de bekeken pagina's, anoniem en zonder enige cookie. Hij bewaart alleen dagtotalen: paginaweergaven, aantal bezoekers, verwijzende site en type apparaat.
+
+Om dezelfde persoon niet twee keer per dag te tellen, berekent hij een vingerafdruk op basis van het IP-adres en de browser, gemengd met een sleutel die elke dag verandert. Deze vingerafdruk blijft in het geheugen en wordt nooit opgeslagen: hij kan u niet identificeren of van dag tot dag volgen. De totalen worden maximaal 25 maanden bewaard. Volgens de aanbevelingen van de CNIL (de Franse privacytoezichthouder) is hiervoor geen toestemming nodig.
 
 ## Online reserveren
 

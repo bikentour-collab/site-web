@@ -166,7 +166,8 @@ async function handleSeoAdmin(req, res, u, SECURITY_HEADERS) {
   if (req.method !== 'GET' || !u.pathname.endsWith('/donnees')) return json(404, { ok: false });
   const days = [7, 28, 90].includes(Number(u.searchParams.get('jours'))) ? Number(u.searchParams.get('jours')) : 28;
   if (u.searchParams.get('rafraichir') === '1') cache.delete(String(days));
-  try { return json(200, await dashboard(days)); }
+  // compteur maison : toujours frais (pas de cache, lu en mémoire)
+  try { return json(200, { ...(await dashboard(days)), visites: require('./stats').report(days) }); }
   catch (e) { console.error('Tableau SEO :', e.message); return json(500, { ok: false }); }
 }
 

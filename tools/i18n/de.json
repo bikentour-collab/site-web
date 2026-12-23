@@ -591,7 +591,6 @@
   "Le bouton « Réserver mes vélos » ouvre le site de réservation de notre partenaire Lokki, qui applique sa propre politique de cookies.": "Die Schaltfläche „Fahrräder reservieren“ öffnet die Buchungsseite unseres Partners Lokki, der eine eigene Cookie-Richtlinie anwendet.",
   "Vos droits": "Ihre Rechte",
   "Pour toute question sur vos données personnelles, écrivez-nous à <a href=\"mailto:contact@bikentour.com\">contact@bikentour.com</a>. Vous pouvez aussi adresser une réclamation à la CNIL (cnil.fr).": "Bei Fragen zu Ihren personenbezogenen Daten schreiben Sie uns an <a href=\"mailto:contact@bikentour.com\">contact@bikentour.com</a>. Sie können auch eine Beschwerde bei der CNIL (cnil.fr) einreichen.",
-  "Cookies utilisés sur bikentour.com : aucun cookie publicitaire, mesure d'audience uniquement avec votre accord. Gérer ou retirer votre consentement.": "Cookies auf bikentour.com: keine Werbe-Cookies, Reichweitenmessung nur mit Ihrer Zustimmung. Einwilligung verwalten oder widerrufen.",
   "Pourquoi visiter Nantes à vélo électrique ?": "Warum Nantes mit dem E-Bike entdecken?",
   "Le vélo est la meilleure façon de découvrir Nantes : le centre historique, l'île de Nantes et les bords de Loire sont reliés par des pistes cyclables, et l'on voit en deux heures ce qu'une journée à pied ne suffirait pas à couvrir.": "Mit dem Fahrrad entdecken Sie Nantes am besten: Die Altstadt, die Île de Nantes und die Loire-Ufer sind durch Radwege verbunden, und in zwei Stunden sehen Sie mehr als zu Fuß an einem ganzen Tag.",
   "Avec l'assistance électrique, personne ne force : les grands enfants, les grands-parents et les sportifs avancent au même rythme. Le guide règle votre vélo au départ et vous montre comment l'utiliser avant de partir.": "Dank der elektrischen Unterstützung muss sich niemand anstrengen: Jugendliche, Großeltern und Sportliche fahren im gleichen Tempo. Ihr Guide stellt das Rad vor dem Start ein und erklärt Ihnen die Bedienung.",
@@ -783,7 +782,11 @@
   "Choisir une balade à la journée": "Tagestour auswählen",
   "Retour": "Rückweg",
   "Toutes les idées de balades": "Alle Ideen für Tagestouren",
-  "Balade à la journée": "Tagestour"
+  "Balade à la journée": "Tagestour",
+  "Statistiques de fréquentation sans cookie": "Besucherstatistik ohne Cookies",
+  "Pour connaître la fréquentation du site, notre serveur compte les pages consultées, de façon anonyme et sans aucun cookie. Il ne garde que des totaux par jour : pages vues, nombre de visiteurs, site d'origine et type d'appareil.": "Um zu wissen, wie die Website genutzt wird, zählt unser Server die aufgerufenen Seiten – anonym und ohne jedes Cookie. Er speichert nur Tagessummen: Seitenaufrufe, Anzahl der Besucher, verweisende Website und Gerätetyp.",
+  "Pour ne pas compter deux fois la même personne dans la journée, il calcule une empreinte à partir de l'adresse IP et du navigateur, mélangée à une clé qui change chaque jour. Cette empreinte reste en mémoire et n'est jamais enregistrée : elle ne permet ni de vous identifier, ni de vous suivre d'un jour à l'autre. Les totaux sont conservés 25 mois au plus. Conformément aux recommandations de la CNIL, cette mesure ne nécessite pas votre accord.": "Damit dieselbe Person nicht zweimal am Tag gezählt wird, berechnet er einen Fingerabdruck aus IP-Adresse und Browser, gemischt mit einem Schlüssel, der sich täglich ändert. Dieser Fingerabdruck bleibt im Arbeitsspeicher und wird nie gespeichert: Er kann Sie weder identifizieren noch von Tag zu Tag verfolgen. Die Summen werden höchstens 25 Monate aufbewahrt. Gemäß den Empfehlungen der CNIL (französische Datenschutzbehörde) ist dafür keine Einwilligung erforderlich.",
+  "Cookies utilisés sur bikentour.com : aucun cookie publicitaire, cookies de mesure d'audience uniquement avec votre accord. Gérer ou retirer votre consentement.": "Cookies auf bikentour.com: keine Werbe-Cookies, Cookies zur Reichweitenmessung nur mit Ihrer Zustimmung. Einwilligung verwalten oder widerrufen."
  },
  "t": {
   "Location de vélo de voyage, à partir de {price} € la journée": "Reiserad mieten ab {price} € pro Tag",

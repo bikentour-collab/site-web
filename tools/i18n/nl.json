@@ -590,7 +590,6 @@
   "Le bouton « Réserver mes vélos » ouvre le site de réservation de notre partenaire Lokki, qui applique sa propre politique de cookies.": "De knop \"Fietsen reserveren\" opent de reserveringssite van onze partner Lokki, die een eigen cookiebeleid hanteert.",
   "Vos droits": "Jouw rechten",
   "Pour toute question sur vos données personnelles, écrivez-nous à <a href=\"mailto:contact@bikentour.com\">contact@bikentour.com</a>. Vous pouvez aussi adresser une réclamation à la CNIL (cnil.fr).": "Voor vragen over je persoonsgegevens kun je ons mailen op <a href=\"mailto:contact@bikentour.com\">contact@bikentour.com</a>. Je kunt ook een klacht indienen bij de CNIL (cnil.fr).",
-  "Cookies utilisés sur bikentour.com : aucun cookie publicitaire, mesure d'audience uniquement avec votre accord. Gérer ou retirer votre consentement.": "Cookies op bikentour.com: geen advertentiecookies, bezoekersstatistieken alleen met jouw toestemming. Je toestemming beheren of intrekken.",
   "<a href=\"/fr/itineraires-velo-depart-nantes\">Toutes nos idées voyages →</a>": "<a href=\"/fr/itineraires-velo-depart-nantes\">Al onze reisideeën →</a>",
   "Pourquoi visiter Nantes à vélo électrique ?": "Waarom Nantes bezoeken op een e-bike?",
   "Le vélo est la meilleure façon de découvrir Nantes : le centre historique, l'île de Nantes et les bords de Loire sont reliés par des pistes cyclables, et l'on voit en deux heures ce qu'une journée à pied ne suffirait pas à couvrir.": "Fietsen is de beste manier om Nantes te ontdekken: het historische centrum, het Île de Nantes en de Loire-oevers zijn met fietspaden verbonden, en in twee uur zie je meer dan op een hele dag te voet.",
@@ -783,7 +782,11 @@
   "Choisir une balade à la journée": "Kies een dagtocht",
   "Retour": "Terugreis",
   "Toutes les idées de balades": "Alle ideeën voor dagtochten",
-  "Balade à la journée": "Dagtocht"
+  "Balade à la journée": "Dagtocht",
+  "Statistiques de fréquentation sans cookie": "Bezoekersstatistieken zonder cookies",
+  "Pour connaître la fréquentation du site, notre serveur compte les pages consultées, de façon anonyme et sans aucun cookie. Il ne garde que des totaux par jour : pages vues, nombre de visiteurs, site d'origine et type d'appareil.": "Om te weten hoe de site wordt bezocht, telt onze server de bekeken pagina's, anoniem en zonder enige cookie. Hij bewaart alleen dagtotalen: paginaweergaven, aantal bezoekers, verwijzende site en type apparaat.",
+  "Pour ne pas compter deux fois la même personne dans la journée, il calcule une empreinte à partir de l'adresse IP et du navigateur, mélangée à une clé qui change chaque jour. Cette empreinte reste en mémoire et n'est jamais enregistrée : elle ne permet ni de vous identifier, ni de vous suivre d'un jour à l'autre. Les totaux sont conservés 25 mois au plus. Conformément aux recommandations de la CNIL, cette mesure ne nécessite pas votre accord.": "Om dezelfde persoon niet twee keer per dag te tellen, berekent hij een vingerafdruk op basis van het IP-adres en de browser, gemengd met een sleutel die elke dag verandert. Deze vingerafdruk blijft in het geheugen en wordt nooit opgeslagen: hij kan u niet identificeren of van dag tot dag volgen. De totalen worden maximaal 25 maanden bewaard. Volgens de aanbevelingen van de CNIL (de Franse privacytoezichthouder) is hiervoor geen toestemming nodig.",
+  "Cookies utilisés sur bikentour.com : aucun cookie publicitaire, cookies de mesure d'audience uniquement avec votre accord. Gérer ou retirer votre consentement.": "Cookies op bikentour.com: geen advertentiecookies, cookies voor bezoekersstatistieken alleen met jouw toestemming. Je toestemming beheren of intrekken."
  },
  "t": {
   "Location de vélo de voyage, à partir de {price} € la journée": "Trekkingfiets huren, vanaf € {price} per dag",

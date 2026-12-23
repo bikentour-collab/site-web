@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Tableau de bord SEO · Administration Bike'N Tour</title>
-<link rel="stylesheet" href="/admin/guide/guide.css?v=1796135218">
-<link rel="stylesheet" href="/admin/seo/seo.css?v=1796135218">
+<link rel="stylesheet" href="/admin/guide/guide.css?v=1798049084">
+<link rel="stylesheet" href="/admin/seo/seo.css?v=1798049084">
 </head>
 <body>
 <header class="g-top">
@@ -55,8 +55,22 @@
     </div>
   </section>
 
+  <section id="sec-visits" class="seo-sec" hidden aria-labelledby="h-visits">
+    <h2 id="h-visits">Visiteurs du site <span class="seo-src">Compteur sans cookie</span></h2>
+    <p class="seo-hint" id="visits-note"></p>
+    <div class="kpis" id="vi-kpis"></div>
+    <div class="seo-card">
+      <h3>Visiteurs par jour</h3>
+      <div class="chart" id="vi-chart"></div>
+    </div>
+    <div class="seo-grid">
+      <div class="seo-card"><h3>Pages les plus consultées</h3><div class="tbl" id="vi-pages"></div></div>
+      <div class="seo-card"><h3>D'où viennent les visiteurs</h3><div class="tbl" id="vi-sources"></div><h3 class="mt">Appareils</h3><div class="tbl" id="vi-devices"></div></div>
+    </div>
+  </section>
+
   <section id="sec-ga4" class="seo-sec" hidden aria-labelledby="h-ga4">
-    <h2 id="h-ga4">Visiteurs du site <span class="seo-src">Google Analytics</span></h2>
+    <h2 id="h-ga4">Visiteurs ayant accepté les cookies <span class="seo-src">Google Analytics</span></h2>
     <div class="kpis" id="ga-kpis"></div>
     <div class="seo-card">
       <h3>Visites par jour</h3>
@@ -73,6 +87,6 @@
   </section>
   <p class="seo-foot" id="foot"></p>
 </main>
-<script src="/admin/seo/seo-app.js?v=1796135218"></script>
+<script src="/admin/seo/seo-app.js?v=1798049084"></script>
 </body>
 </html>

@@ -590,7 +590,6 @@
   "Le bouton « Réserver mes vélos » ouvre le site de réservation de notre partenaire Lokki, qui applique sa propre politique de cookies.": "The “Book my bikes” button opens the booking site of our partner Lokki, which applies its own cookie policy.",
   "Vos droits": "Your rights",
   "Pour toute question sur vos données personnelles, écrivez-nous à <a href=\"mailto:contact@bikentour.com\">contact@bikentour.com</a>. Vous pouvez aussi adresser une réclamation à la CNIL (cnil.fr).": "For any question about your personal data, email us at <a href=\"mailto:contact@bikentour.com\">contact@bikentour.com</a>. You can also lodge a complaint with the CNIL (cnil.fr).",
-  "Cookies utilisés sur bikentour.com : aucun cookie publicitaire, mesure d'audience uniquement avec votre accord. Gérer ou retirer votre consentement.": "Cookies used on bikentour.com: no advertising cookies, audience measurement only with your consent. Manage or withdraw your consent.",
   "<a href=\"/fr/itineraires-velo-depart-nantes\">Toutes nos idées voyages →</a>": "<a href=\"/fr/itineraires-velo-depart-nantes\">All our trip ideas →</a>",
   "Pourquoi visiter Nantes à vélo électrique ?": "Why explore Nantes by e-bike?",
   "Le vélo est la meilleure façon de découvrir Nantes : le centre historique, l'île de Nantes et les bords de Loire sont reliés par des pistes cyclables, et l'on voit en deux heures ce qu'une journée à pied ne suffirait pas à couvrir.": "A bike is the best way to discover Nantes: the historic centre, the Île de Nantes and the banks of the Loire are linked by cycle paths, and in two hours you see more than a whole day on foot would allow.",
@@ -783,7 +782,11 @@
   "Choisir une balade à la journée": "Choose a day ride",
   "Retour": "Getting back",
   "Toutes les idées de balades": "All day-ride ideas",
-  "Balade à la journée": "Day ride"
+  "Balade à la journée": "Day ride",
+  "Statistiques de fréquentation sans cookie": "Cookie-free visitor statistics",
+  "Pour connaître la fréquentation du site, notre serveur compte les pages consultées, de façon anonyme et sans aucun cookie. Il ne garde que des totaux par jour : pages vues, nombre de visiteurs, site d'origine et type d'appareil.": "To understand how the site is used, our server counts the pages viewed, anonymously and without any cookie. It only keeps daily totals: page views, number of visitors, referring site and device type.",
+  "Pour ne pas compter deux fois la même personne dans la journée, il calcule une empreinte à partir de l'adresse IP et du navigateur, mélangée à une clé qui change chaque jour. Cette empreinte reste en mémoire et n'est jamais enregistrée : elle ne permet ni de vous identifier, ni de vous suivre d'un jour à l'autre. Les totaux sont conservés 25 mois au plus. Conformément aux recommandations de la CNIL, cette mesure ne nécessite pas votre accord.": "To avoid counting the same person twice in a day, it computes a fingerprint from the IP address and browser, mixed with a key that changes every day. This fingerprint stays in memory and is never stored: it cannot identify you or follow you from one day to the next. Totals are kept for 25 months at most. In line with the recommendations of the CNIL (the French data protection authority), this measurement does not require your consent.",
+  "Cookies utilisés sur bikentour.com : aucun cookie publicitaire, cookies de mesure d'audience uniquement avec votre accord. Gérer ou retirer votre consentement.": "Cookies used on bikentour.com: no advertising cookies, audience measurement cookies only with your consent. Manage or withdraw your consent."
  },
  "t": {
   "Location de vélo de voyage, à partir de {price} € la journée": "Touring bike hire, from €{price} a day",

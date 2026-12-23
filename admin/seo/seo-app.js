@@ -137,7 +137,7 @@
 
   function render(d) {
     setup(d);
-    ['sec-gsc', 'sec-ga4'].forEach((id) => { const s = $(id); s.querySelectorAll('.seo-err').forEach((x) => x.remove()); [...s.children].forEach((ch) => { ch.hidden = false; }); s.hidden = true; });
+    ['sec-gsc', 'sec-ga4', 'sec-visits'].forEach((id) => { const s = $(id); s.querySelectorAll('.seo-err').forEach((x) => x.remove()); [...s.children].forEach((ch) => { ch.hidden = false; }); s.hidden = true; });
     if (d.gsc) {
       if (d.gsc.error) err('sec-gsc', d.gsc);
       else {
@@ -179,6 +179,30 @@
         table($('ga-countries'), [{ label: 'Pays', k: 'country', f: countryName }, { label: 'Visiteurs', k: 'users', n: 1, f: (v) => nf.format(v) }], a.countries, 'users');
       }
     }
+    if (d.visites) {
+      const v = d.visites; $('sec-visits').hidden = false;
+      const since = v.since ? new Date(v.since + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : null;
+      $('visits-note').textContent = (v.stored ? '' : '⚠ Aucun volume de stockage : les chiffres repartent de zéro à chaque mise à jour du site. ')
+        + 'Compte tous les visiteurs, sans cookie ni donnée personnelle (robots et administrateurs exclus). '
+        + (since ? `Comptage depuis le ${since}.` : 'Le comptage démarre à la première visite.');
+      const P = v.periods;
+      const k = $('vi-kpis'); k.textContent = '';
+      k.append(kpi('Visiteurs', v.totals.visitors, comps(P, 'visitors'), { help: 'personnes différentes par jour' }),
+        kpi('Pages vues', v.totals.views, comps(P, 'views')),
+        kpi('Pages par visiteur', v.totals.viewsPerVisitor, comps(P, 'viewsPerVisitor'), { fmt: (x) => x.toLocaleString('fr-FR', { maximumFractionDigits: 1 }) }));
+      // part des visiteurs qui acceptent les cookies : visiteurs Google Analytics ÷ visiteurs comptés, sur les jours communs
+      if (d.ga4 && !d.ga4.error && d.ga4.periods && d.ga4.periods[0].daily) {
+        const mine = Object.fromEntries(v.daily.map((r) => [r.date, r.visitors]));
+        let ga = 0, own = 0;
+        d.ga4.periods[0].daily.forEach((r) => { if (v.since && r.date >= v.since && mine[r.date]) { ga += r.activeUsers || 0; own += mine[r.date]; } });
+        if (own >= 20) k.append(kpi('Acceptent les cookies', Math.min(1, ga / own), undefined, { fmt: pct, help: 'part des visiteurs vus par Google Analytics' }));
+      }
+      compareChart($('vi-chart'), P, 'visitors', 'Visiteurs');
+      const num = (x) => nf.format(x || 0);
+      table($('vi-pages'), [{ label: 'Page', k: 'page', f: (x) => (x === '/' ? 'Accueil' : decodeURIComponent(x)), href: (r) => r.page }, { label: 'Vues', k: 'views', n: 1, f: num }], v.pages, 'views');
+      table($('vi-sources'), [{ label: 'Source', k: 'source' }, { label: 'Visiteurs', k: 'visitors', n: 1, f: num }], v.sources, 'visitors');
+      table($('vi-devices'), [{ label: 'Appareil', k: 'device', f: (x) => DEVICES[x] || x }, { label: 'Visiteurs', k: 'visitors', n: 1, f: num }], v.devices, 'visitors');
+    }
     const when = new Date(d.generatedAt).toLocaleString('fr-FR', { hour: '2-digit', minute: '2-digit', day: 'numeric', month: 'short' });
     $('msg').className = 'seo-msg'; $('msg').textContent = d.cached ? `Données du ${when} (mises à jour toutes les 30 minutes).` : '';
   }
@@ -191,7 +215,7 @@
       const d = await r.json();
       if (d.ok === false) throw new Error();
       render(d);
-      if (!d.gsc && !d.ga4) $('msg').textContent = '';
+      if (!d.gsc && !d.ga4 && !d.visites) $('msg').textContent = '';
     } catch (e) { $('msg').className = 'seo-msg err'; $('msg').textContent = 'Le tableau de bord n\'a pas pu se charger. Réessayez dans un instant.'; }
   }
   document.querySelectorAll('.seo-seg button').forEach((b) => b.addEventListener('click', () => {

@@ -1,6 +1,6 @@
 # Cookies und Reichweitenmessung | Bike'N Tour
 
-> Cookies auf bikentour.com: keine Werbe-Cookies, Reichweitenmessung nur mit Ihrer Zustimmung. Einwilligung verwalten oder widerrufen.
+> Cookies auf bikentour.com: keine Werbe-Cookies, Cookies zur Reichweitenmessung nur mit Ihrer Zustimmung. Einwilligung verwalten oder widerrufen.
 
 Page : https://www.bikentour.com/de/cookies · Bike'N Tour, 27 quai de Versailles, 44000 Nantes · 06 52 62 94 64 · contact@bikentour.com
 
@@ -22,6 +22,12 @@ Cookie-Einstellungen
 | --- | --- | --- | --- | --- |
 | bnt\_consent | Bike'N Tour | Speichert Ihre Cookie-Auswahl (akzeptiert oder abgelehnt). | 6 Monate | Notwendig |
 | \_ga, \_ga\_\* | Google Analytics | Reichweitenmessung: aufgerufene Seiten, Besuchsdauer, Herkunft. IP-Adresse anonymisiert. | 13 Monate | Mit Ihrer Zustimmung |
+
+## Besucherstatistik ohne Cookies
+
+Um zu wissen, wie die Website genutzt wird, zählt unser Server die aufgerufenen Seiten – anonym und ohne jedes Cookie. Er speichert nur Tagessummen: Seitenaufrufe, Anzahl der Besucher, verweisende Website und Gerätetyp.
+
+Damit dieselbe Person nicht zweimal am Tag gezählt wird, berechnet er einen Fingerabdruck aus IP-Adresse und Browser, gemischt mit einem Schlüssel, der sich täglich ändert. Dieser Fingerabdruck bleibt im Arbeitsspeicher und wird nie gespeichert: Er kann Sie weder identifizieren noch von Tag zu Tag verfolgen. Die Summen werden höchstens 25 Monate aufbewahrt. Gemäß den Empfehlungen der CNIL (französische Datenschutzbehörde) ist dafür keine Einwilligung erforderlich.
 
 ## Online-Buchung
 

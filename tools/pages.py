@@ -1168,13 +1168,16 @@ def cookies():
   <p><button type="button" class="btn btn-primary" data-cc-open>Gérer mes cookies</button></p>
   <h2>Les cookies utilisés sur ce site</h2>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Tableau"><table class="data"><thead><tr><th scope="col">Nom</th><th scope="col">Éditeur</th><th scope="col">Finalité</th><th scope="col">Durée</th><th scope="col">Statut</th></tr></thead><tbody>{trs}</tbody></table></div>
+  <h2>Statistiques de fréquentation sans cookie</h2>
+  <p>Pour connaître la fréquentation du site, notre serveur compte les pages consultées, de façon anonyme et sans aucun cookie. Il ne garde que des totaux par jour : pages vues, nombre de visiteurs, site d'origine et type d'appareil.</p>
+  <p>Pour ne pas compter deux fois la même personne dans la journée, il calcule une empreinte à partir de l'adresse IP et du navigateur, mélangée à une clé qui change chaque jour. Cette empreinte reste en mémoire et n'est jamais enregistrée : elle ne permet ni de vous identifier, ni de vous suivre d'un jour à l'autre. Les totaux sont conservés 25 mois au plus. Conformément aux recommandations de la CNIL, cette mesure ne nécessite pas votre accord.</p>
   <h2>Réservation en ligne</h2>
   <p>Le bouton « Réserver mes vélos » ouvre le site de réservation de notre partenaire Lokki, qui applique sa propre politique de cookies.</p>
   <h2>Vos droits</h2>
   <p>Pour toute question sur vos données personnelles, écrivez-nous à <a href="mailto:{EMAIL}">{EMAIL}</a>. Vous pouvez aussi adresser une réclamation à la CNIL (cnil.fr).</p>
 </div></section>"""
     page('/fr/cookies', "Cookies et mesure d'audience | Bike'N Tour",
-         "Cookies utilisés sur bikentour.com : aucun cookie publicitaire, mesure d'audience uniquement avec votre accord. Gérer ou retirer votre consentement.",
+         "Cookies utilisés sur bikentour.com : aucun cookie publicitaire, cookies de mesure d'audience uniquement avec votre accord. Gérer ou retirer votre consentement.",
          [CRUMB_HOME, ('Cookies', None)], body, [], priority='0.2')
 
 

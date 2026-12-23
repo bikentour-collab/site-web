@@ -1,5 +1,6 @@
 // Serveur statique minimal pour Railway (aucune dépendance).
 const http = require('http');
+const stats = require('./stats');
 const fs = require('fs');
 const path = require('path');
 const zlib = require('zlib');
@@ -672,6 +673,8 @@ http.createServer((req, res) => {
     headers.Link = `<https://www.bikentour.com${rel === '/' ? '/' : rel.replace(/\/$/, '')}>; rel="canonical"`;
     headers['Cache-Control'] = 'no-cache';
   }
+  // compteur de visites sans cookie (pages du site uniquement, hors administrateurs connectés)
+  if (ext === '.html' && !rawPath.startsWith('/admin') && !loggedIn(req)) stats.record(req, rawPath);
   const stream = fs.createReadStream(file);
   if (COMPRESS.has(ext) && /\bbr\b/.test(req.headers['accept-encoding'] || '')) {
     res.writeHead(200, { ...headers, 'Content-Encoding': 'br', Vary: 'Accept-Encoding' });
